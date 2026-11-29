@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T21:51:36.413466+00:00",
+  "generated": "2026-11-29T03:12:24.897673+00:00",
   "article_count": 5959,
   "days_to_keep": 365,
   "latest_releases": [
@@ -1475,6 +1475,20 @@
       "title": "Security Advisories",
       "items": [
         {
+          "title": "[CRITICAL 9.6] CVE-2026-134401",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 9.6 CRITICAL<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> google<br />\n<strong>Weaknesses:</strong> CWE-20</p>\n<hr />\n<p>Improper input validation in Variations in Google Chrome prior to 158.0.8127.88 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134401",
+          "category": "security",
+          "vendor": "Major Web Browsers",
+          "product": "Web Browsers CVE",
+          "severity": "CRITICAL",
+          "cvss": "9.6",
+          "cve": "CVE-2026-134401",
+          "source": "Browser CVE",
+          "published": "2026-11-28T20:17:50+00:00"
+        },
+        {
           "title": "[MEDIUM 6.5] CVE-2026-95461",
           "version": "",
           "summary": "<p><strong>CVSS:</strong> 6.5 MEDIUM<br />\n<strong>Vector:</strong> CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H<br />\n<strong>Vendors:</strong> google<br />\n<strong>Weaknesses:</strong> CWE-400</p>\n<hr />\n<p>In HandleRxPacket of logical_link.cc, there is a possible resource exhaustion due to a missing limit on packets buffered for channels that are never opened. This could lead to remote (proximal/adjacent) denial of service with no additional execution privileges needed. User interaction is not needed for exploitation.</p>",
@@ -2019,20 +2033,6 @@
           "cve": "CVE-2026-123903",
           "source": "VMware CVE",
           "published": "2026-11-26T11:17:00+00:00"
-        },
-        {
-          "title": "[CRITICAL 9.6] CVE-2026-134401",
-          "version": "",
-          "summary": "<p><strong>CVSS:</strong> 9.6 CRITICAL<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> google<br />\n<strong>Weaknesses:</strong> CWE-20</p>\n<hr />\n<p>Improper input validation in Variations in Google Chrome prior to 158.0.8127.88 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)</p>",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134401",
-          "category": "security",
-          "vendor": "Major Web Browsers",
-          "product": "Web Browsers CVE",
-          "severity": "CRITICAL",
-          "cvss": "9.6",
-          "cve": "CVE-2026-134401",
-          "source": "Browser CVE",
-          "published": "2026-11-25T19:24:34+00:00"
         },
         {
           "title": "[CRITICAL 9.8] CVE-2026-95451",
@@ -16922,10 +16922,10 @@
           "published": "2026-08-25T14:52:05+02:00"
         },
         {
-          "title": "New - Citrix Workspace app 2603.50 for ChromeOS SDK",
+          "title": "New - Citrix Workspace app 2603.50 for ChromeOS",
           "version": "",
           "summary": "New downloads are available for Citrix Workspace app",
-          "url": "http://www.citrix.com/downloads/workspace-app/legacy-workspace-app-for-chrome/workspace-app-for-chrome-sdk-260350.html",
+          "url": "http://www.citrix.com/downloads/workspace-app/legacy-workspace-app-for-chrome/workspace-app-for-chrome-260350.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "Workspace App",
@@ -16936,10 +16936,10 @@
           "published": "2026-08-24T18:30:00+00:00"
         },
         {
-          "title": "New - Citrix Workspace app 2603.50 for ChromeOS",
+          "title": "New - Citrix Workspace app 2603.50 for ChromeOS SDK",
           "version": "",
           "summary": "New downloads are available for Citrix Workspace app",
-          "url": "http://www.citrix.com/downloads/workspace-app/legacy-workspace-app-for-chrome/workspace-app-for-chrome-260350.html",
+          "url": "http://www.citrix.com/downloads/workspace-app/legacy-workspace-app-for-chrome/workspace-app-for-chrome-sdk-260350.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "Workspace App",
@@ -17132,20 +17132,6 @@
           "published": "2026-08-18T15:59:17+02:00"
         },
         {
-          "title": "New - Citrix Virtual Apps and Desktops 7 2507 LTSR, Cumulative Update 2 – All Editions",
-          "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
-          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2507ltsr-cu2-all-editions.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Citrix DaaS",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix DaaS Local",
-          "published": "2026-08-18T04:00:00+00:00"
-        },
-        {
           "title": "New - Linux Virtual Delivery Agent 2507 LTSR, Cumulative Update 2",
           "version": "",
           "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
@@ -17164,6 +17150,20 @@
           "version": "",
           "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2507ltsr-cu2.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Citrix DaaS",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix DaaS Local",
+          "published": "2026-08-18T04:00:00+00:00"
+        },
+        {
+          "title": "New - Citrix Virtual Apps and Desktops 7 2507 LTSR, Cumulative Update 2 – All Editions",
+          "version": "",
+          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2507ltsr-cu2-all-editions.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "Citrix DaaS",
@@ -17289,7 +17289,7 @@
           "title": "New - Citrix Provisioning 2507 LTSR, Cumulative update 2",
           "version": "",
           "summary": "New downloads are available for Citrix Provisioning",
-          "url": "http://www.citrix.com/downloads/provisioning-services/product-software/provisioning-services-2507-ltsr-cu2.html",
+          "url": "http://www.citrix.com/downloads/provisioning-services/product-software/provisioning-services-25072.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "Provisioning Services",
@@ -17300,10 +17300,10 @@
           "published": "2026-08-11T04:00:00+00:00"
         },
         {
-          "title": "New - Citrix Virtual Apps and Desktops 7 2203 LTSR CU7 Update 4",
+          "title": "New - Citrix Virtual Apps and Desktops 7 2402 LTSR CU4 Update 1",
           "version": "",
           "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
-          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2203-CU7-Update4.html",
+          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2402-CU4-Update1.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "Citrix DaaS",
@@ -17314,10 +17314,10 @@
           "published": "2026-08-07T04:00:00+00:00"
         },
         {
-          "title": "New - Citrix Virtual Apps and Desktops 7 2402 LTSR CU4 Update 1",
+          "title": "New - Citrix Virtual Apps and Desktops 7 2203 LTSR CU7 Update 4",
           "version": "",
           "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
-          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2402-CU4-Update1.html",
+          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2203-CU7-Update4.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "Citrix DaaS",
@@ -17552,10 +17552,10 @@
           "published": "2026-07-17T18:30:00+00:00"
         },
         {
-          "title": "New - Citrix Workspace app for Linux - Platform Optimization SDK -2604",
+          "title": "New - Citrix Workspace app for Linux - Credential Insertion SDK - 2604",
           "version": "",
           "summary": "New downloads are available for Citrix Workspace app",
-          "url": "http://www.citrix.com/downloads/workspace-app/linux-sdks/linux-platform-optimization-sdk-2604.html",
+          "url": "http://www.citrix.com/downloads/workspace-app/linux-sdks/linux-credential-insertion-sdk-2604.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "Workspace App",
@@ -17566,10 +17566,10 @@
           "published": "2026-07-17T18:30:00+00:00"
         },
         {
-          "title": "New - Citrix Workspace app for Linux - Credential Insertion SDK - 2604",
+          "title": "New - Citrix Workspace app for Linux - Platform Optimization SDK -2604",
           "version": "",
           "summary": "New downloads are available for Citrix Workspace app",
-          "url": "http://www.citrix.com/downloads/workspace-app/linux-sdks/linux-credential-insertion-sdk-2604.html",
+          "url": "http://www.citrix.com/downloads/workspace-app/linux-sdks/linux-platform-optimization-sdk-2604.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "Workspace App",
@@ -18098,20 +18098,6 @@
           "published": "2026-05-08T04:00:00+00:00"
         },
         {
-          "title": "New - Citrix Virtual Apps and Desktops 7 2402 LTSR, Cumulative Update 4 – Premium Edition Components",
-          "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
-          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/edition-software/premium-2402-ltsr-cu4.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Citrix DaaS",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix DaaS Local",
-          "published": "2026-05-08T04:00:00+00:00"
-        },
-        {
           "title": "New - Citrix Virtual Apps and Desktops 7 2402 LTSR, Cumulative Update 4 – Advanced Edition Components",
           "version": "",
           "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
@@ -18140,6 +18126,20 @@
           "published": "2026-05-08T04:00:00+00:00"
         },
         {
+          "title": "New - Citrix Virtual Apps and Desktops 7 2402 LTSR, Cumulative Update 4 – Premium Edition Components",
+          "version": "",
+          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/edition-software/premium-2402-ltsr-cu4.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Citrix DaaS",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix DaaS Local",
+          "published": "2026-05-08T04:00:00+00:00"
+        },
+        {
           "title": "New - Citrix Virtual Apps and Desktops 7 2402 LTSR, Cumulative Update 4",
           "version": "",
           "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
@@ -18157,7 +18157,7 @@
           "title": "New - StoreFront 2402 LTSR,Cumulative Update 4",
           "version": "",
           "summary": "New downloads are available for StoreFront",
-          "url": "http://www.citrix.com/downloads/storefront/product-software/storefront-in-2402-ltsr-cu4.html",
+          "url": "http://www.citrix.com/downloads/storefront/product-software/storefront-2402-CU4.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "StoreFront",
@@ -18171,7 +18171,7 @@
           "title": "New - Citrix Provisioning 2402 LTSR, Cumulative update 4",
           "version": "",
           "summary": "New downloads are available for Citrix Provisioning",
-          "url": "http://www.citrix.com/downloads/provisioning-services/product-software/provisioning-services-24024.html",
+          "url": "http://www.citrix.com/downloads/provisioning-services/product-software/provisioning-services-2402-ltsr-cu4.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "Provisioning Services",
@@ -18364,34 +18364,6 @@
           "published": "2026-04-24T18:30:00+00:00"
         },
         {
-          "title": "New - Citrix Virtual Apps and Desktops 7 2507 LTSR CU1 Update 3",
-          "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
-          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2507-CU1-Update3.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Citrix DaaS",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix DaaS Local",
-          "published": "2026-04-20T04:00:00+00:00"
-        },
-        {
-          "title": "New - Citrix Virtual Apps and Desktops 7 2203 LTSR CU7 Update 2",
-          "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
-          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2203-CU7-Update2.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Citrix DaaS",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix DaaS Local",
-          "published": "2026-04-20T04:00:00+00:00"
-        },
-        {
           "title": "New - Citrix Virtual Apps and Desktops 7 2507 LTSR Update 2",
           "version": "",
           "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
@@ -18420,10 +18392,38 @@
           "published": "2026-04-20T04:00:00+00:00"
         },
         {
+          "title": "New - Citrix Virtual Apps and Desktops 7 2507 LTSR CU1 Update 3",
+          "version": "",
+          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2507-CU1-Update3.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Citrix DaaS",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix DaaS Local",
+          "published": "2026-04-20T04:00:00+00:00"
+        },
+        {
           "title": "New - Citrix Virtual Apps and Desktops 7 2402 LTSR CU3 Update 2",
           "version": "",
           "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2402-CU3-Update2.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Citrix DaaS",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix DaaS Local",
+          "published": "2026-04-20T04:00:00+00:00"
+        },
+        {
+          "title": "New - Citrix Virtual Apps and Desktops 7 2203 LTSR CU7 Update 2",
+          "version": "",
+          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2203-CU7-Update2.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "Citrix DaaS",
@@ -18490,10 +18490,24 @@
           "published": "2026-04-10T18:30:00+00:00"
         },
         {
-          "title": "New - Citrix Virtual Apps and Desktops 7 2402 LTSR CU3 Update 1",
+          "title": "New - Citrix Virtual Apps and Desktops 7 2507 LTSR Update 1",
           "version": "",
           "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
-          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2402-CU3-Update1.html",
+          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2507-Update1.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Citrix DaaS",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix DaaS Local",
+          "published": "2026-04-10T04:00:00+00:00"
+        },
+        {
+          "title": "New - Citrix Virtual Apps and Desktops 7 2511 Update 2",
+          "version": "",
+          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2511-Update2.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "Citrix DaaS",
@@ -18532,34 +18546,6 @@
           "published": "2026-04-10T04:00:00+00:00"
         },
         {
-          "title": "New - Citrix Virtual Apps and Desktops 7 2507 LTSR Update 1",
-          "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
-          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2507-Update1.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Citrix DaaS",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix DaaS Local",
-          "published": "2026-04-10T04:00:00+00:00"
-        },
-        {
-          "title": "New - Citrix Virtual Apps and Desktops 7 2511 Update 2",
-          "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
-          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2511-Update2.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Citrix DaaS",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix DaaS Local",
-          "published": "2026-04-10T04:00:00+00:00"
-        },
-        {
           "title": "New - Citrix Virtual Apps and Desktops 7 2203 LTSR On Demand Updates",
           "version": "",
           "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
@@ -18574,10 +18560,24 @@
           "published": "2026-04-10T04:00:00+00:00"
         },
         {
-          "title": "New - Citrix Workspace app 2603 for HTML5",
+          "title": "New - Citrix Virtual Apps and Desktops 7 2402 LTSR CU3 Update 1",
+          "version": "",
+          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2402-CU3-Update1.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Citrix DaaS",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix DaaS Local",
+          "published": "2026-04-10T04:00:00+00:00"
+        },
+        {
+          "title": "New - Citrix Workspace app 2603 for HTML5 SDK",
           "version": "",
           "summary": "New downloads are available for Citrix Workspace app",
-          "url": "http://www.citrix.com/downloads/workspace-app/legacy-workspace-app-for-html5/workspace-app-for-html5-2603.html",
+          "url": "http://www.citrix.com/downloads/workspace-app/legacy-workspace-app-for-html5/workspace-app-for-html5-sdk-2603.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "Workspace App",
@@ -18588,10 +18588,10 @@
           "published": "2026-04-06T18:30:00+00:00"
         },
         {
-          "title": "New - Citrix Workspace app 2603 for HTML5 SDK",
+          "title": "New - Citrix Workspace app 2603 for HTML5",
           "version": "",
           "summary": "New downloads are available for Citrix Workspace app",
-          "url": "http://www.citrix.com/downloads/workspace-app/legacy-workspace-app-for-html5/workspace-app-for-html5-sdk-2603.html",
+          "url": "http://www.citrix.com/downloads/workspace-app/legacy-workspace-app-for-html5/workspace-app-for-html5-2603.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "Workspace App",
@@ -18938,10 +18938,10 @@
           "published": "2026-03-05T16:00:00+00:00"
         },
         {
-          "title": "New - Citrix Workspace app for Linux - Platform Optimization SDK -2601",
+          "title": "New - Citrix Workspace app for Linux - Credential Insertion SDK - 2601",
           "version": "",
           "summary": "New downloads are available for Citrix Workspace app",
-          "url": "http://www.citrix.com/downloads/workspace-app/linux-sdks/linux-platform-optimization-sdk.html",
+          "url": "http://www.citrix.com/downloads/workspace-app/linux-sdks/linux-credential-insertion-sdk.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "Workspace App",
@@ -18952,10 +18952,10 @@
           "published": "2026-03-05T16:00:00+00:00"
         },
         {
-          "title": "New - Citrix Workspace app for Linux - Credential Insertion SDK - 2601",
+          "title": "New - Citrix Workspace app for Linux - Platform Optimization SDK -2601",
           "version": "",
           "summary": "New downloads are available for Citrix Workspace app",
-          "url": "http://www.citrix.com/downloads/workspace-app/linux-sdks/linux-credential-insertion-sdk.html",
+          "url": "http://www.citrix.com/downloads/workspace-app/linux-sdks/linux-platform-optimization-sdk.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "Workspace App",
@@ -19064,10 +19064,10 @@
           "published": "2026-02-18T18:30:00+00:00"
         },
         {
-          "title": "New - Citrix Virtual Apps and Desktops 7 2511 Update 1",
+          "title": "New - Citrix Virtual Apps and Desktops 7 2511 On Demand Updates",
           "version": "",
           "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
-          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2511-Update1.html",
+          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2511-On-Demand-Updates.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "Citrix DaaS",
@@ -19078,10 +19078,10 @@
           "published": "2026-02-06T05:00:00+00:00"
         },
         {
-          "title": "New - Citrix Virtual Apps and Desktops 7 2511 On Demand Updates",
+          "title": "New - Citrix Virtual Apps and Desktops 7 2511 Update 1",
           "version": "",
           "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
-          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2511-On-Demand-Updates.html",
+          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2511-Update1.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "Citrix DaaS",
@@ -19358,6 +19358,20 @@
           "published": "2025-12-29T05:00:00+00:00"
         },
         {
+          "title": "New - Citrix Virtual Apps and Desktops 7 2511, Advanced Edition Components",
+          "version": "",
+          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/edition-software/advanced-2511.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Citrix DaaS",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix DaaS Local",
+          "published": "2025-12-29T05:00:00+00:00"
+        },
+        {
           "title": "New - Citrix Virtual Apps and Desktops 7 2511, Premium Edition Components",
           "version": "",
           "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
@@ -19376,20 +19390,6 @@
           "version": "",
           "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/edition-software/cvd-standard-2511.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Citrix DaaS",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix DaaS Local",
-          "published": "2025-12-29T05:00:00+00:00"
-        },
-        {
-          "title": "New - Citrix Virtual Apps and Desktops 7 2511, Advanced Edition Components",
-          "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
-          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/edition-software/advanced-2511.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "Citrix DaaS",
@@ -19596,10 +19596,10 @@
           "published": "2025-12-14T16:00:00+00:00"
         },
         {
-          "title": "New - Citrix Workspace app for Linux - Platform Optimization SDK -2508.10",
+          "title": "New - Citrix Workspace app for Linux - Certificate Identity Declaration SDK -2508.10",
           "version": "",
           "summary": "New downloads are available for Citrix Workspace app",
-          "url": "http://www.citrix.com/downloads/workspace-app/linux-sdks/linux-platform-optimization-sdk2.html",
+          "url": "http://www.citrix.com/downloads/workspace-app/linux-sdks/linux-certificate-identity-declaration-sdk2.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "Workspace App",
@@ -19610,10 +19610,10 @@
           "published": "2025-12-12T18:30:00+00:00"
         },
         {
-          "title": "New - Citrix Workspace app for Linux - Certificate Identity Declaration SDK -2508.10",
+          "title": "New - Citrix Workspace app for Linux - Platform Optimization SDK -2508.10",
           "version": "",
           "summary": "New downloads are available for Citrix Workspace app",
-          "url": "http://www.citrix.com/downloads/workspace-app/linux-sdks/linux-certificate-identity-declaration-sdk2.html",
+          "url": "http://www.citrix.com/downloads/workspace-app/linux-sdks/linux-platform-optimization-sdk2.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "Workspace App",
