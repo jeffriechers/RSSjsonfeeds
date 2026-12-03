@@ -1,8 +1,64 @@
 {
-  "generated": "2026-12-02T06:06:03.023224+00:00",
-  "article_count": 5950,
+  "generated": "2026-12-03T08:06:44.643357+00:00",
+  "article_count": 5951,
   "days_to_keep": 365,
   "latest_releases": [
+    {
+      "title": "GoogleChrome",
+      "version": "159.0.8154.59",
+      "summary": "",
+      "url": "https://community.chocolatey.org/packages/GoogleChrome/159.0.8154.59",
+      "category": "releases",
+      "vendor": "Chocolatey",
+      "product": "GoogleChrome",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Chocolatey Packages",
+      "published": "2026-12-03T00:13:46+00:00"
+    },
+    {
+      "title": "vscode",
+      "version": "1.149.0",
+      "summary": "Visual Studio Code",
+      "url": "https://community.chocolatey.org/packages/vscode/1.149.0",
+      "category": "releases",
+      "vendor": "Chocolatey",
+      "product": "vscode",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Chocolatey Packages",
+      "published": "2026-12-02T18:19:11+00:00"
+    },
+    {
+      "title": "Firefox",
+      "version": "161.0.1",
+      "summary": "Bringing together all kinds of awesomeness to make browsing better for you",
+      "url": "https://community.chocolatey.org/packages/Firefox/161.0.1",
+      "category": "releases",
+      "vendor": "Chocolatey",
+      "product": "Firefox",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Chocolatey Packages",
+      "published": "2026-12-02T18:12:00+00:00"
+    },
+    {
+      "title": "Proxmox Datacenter Manager 1.2 released!",
+      "version": "",
+      "summary": "<div class=\"bbWrapper\">We are happy to announce the release of Proxmox Datacenter Manager 1.2!<br />\n<br />\nWith this release, Proxmox Datacenter Manager covers many more of the day-to-day tasks you need across multiple clusters, all from a single central interface. Version 1.2 adds remote folders with granular permissions, direct VM and container consoles, bulk guest actions, centralized APT update logs, and Ceph maintenance controls.<br />\n<br />\nProxmox Datacenter Manager 1.2 is based on Debian 13.8 &quot;Trixie&quot;, uses Linux kernel 7.0 as...<br />\n<br />\n<a class=\"link link--internal\" href=\"https://forum.proxmox.com/threads/proxmox-datacenter-manager-1-2-released.187923/\">Read more</a></div>",
+      "url": "https://forum.proxmox.com/threads/proxmox-datacenter-manager-1-2-released.187923/",
+      "category": "releases",
+      "vendor": "Proxmox",
+      "product": "Proxmox",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Proxmox Updates",
+      "published": "2026-12-02T14:03:53+00:00"
+    },
     {
       "title": "What's new in Azure Virtual Desktop? - Azure - Azure Virtual Desktop",
       "version": "",
@@ -16,6 +72,20 @@
       "cve": "",
       "source": "Microsoft FSLogix",
       "published": "2026-12-02T01:01:00+00:00"
+    },
+    {
+      "title": "OneDrive stops picking up SharePoint changes in Windows Server 2025 RemoteApp sessions with FSLogix - Microsoft Q&A",
+      "version": "",
+      "summary": "The FSLogix 26.08 release notes list several OneDrive-related fixes, which shows this area changed in that release. Microsoft references: OneDrive sync app on virtual desktops: https://learn.microsoft.com/sharepoint/sync-vdi-support OneDrive with a RemoteApp in Azure Virtual Desktop:.",
+      "url": "https://learn.microsoft.com/en-us/answers/questions/6088714/onedrive-stops-picking-up-sharepoint-changes-in-wi",
+      "category": "releases",
+      "vendor": "Microsoft",
+      "product": "FSLogix",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Microsoft FSLogix",
+      "published": "2026-12-02T00:04:05+00:00"
     },
     {
       "title": "New - Citrix Workspace app for Windows CR 2701 Technical Preview",
@@ -44,6 +114,20 @@
       "cve": "",
       "source": "Citrix Tools",
       "published": "2026-12-01T05:00:00+00:00"
+    },
+    {
+      "title": "New - Citrix VDA Cleanup Utility Tool",
+      "version": "",
+      "summary": "New downloads are available for Tools and Utilities",
+      "url": "http://www.citrix.com/downloads/citrix-tools/citrixtoolspage/CitrixVDACleanupUtilityTool.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "Citrix Tools",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix Tools",
+      "published": "2026-11-30T18:30:00+00:00"
     },
     {
       "title": "November 2026 Security Updates #5 for XCP-ng 8.3 LTS",
@@ -1318,90 +1402,6 @@
       "cve": "",
       "source": "XCP-NG Updates",
       "published": "2026-09-03T08:00:27+00:00"
-    },
-    {
-      "title": "2026-09-03: New ESXi 9.1 patch released!",
-      "version": "",
-      "summary": "For details on imageprofiles and updated VIBs follow the <a href=\"https://esxi-patches.v-front.de/ESXi-9.1.0.html#2026-09-03\">link</a>.",
-      "url": "https://esxi-patches.v-front.de/ESXi-9.1.0.html#2026-09-03",
-      "category": "releases",
-      "vendor": "Broadcom",
-      "product": "VMWare",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "VMWare Updates",
-      "published": "2026-09-03T03:12:20+00:00"
-    },
-    {
-      "title": "Proxmox announces global 24/7 enterprise support and launches Proxmox North America Inc.",
-      "version": "",
-      "summary": "<div class=\"bbWrapper\">We are pleased to share two major milestones that will help us better serve our customers and partners worldwide.<br />\n<br />\n<b>Global 24/7 enterprise support</b><br />\nStarting October 19, 2026, Proxmox Enterprise Support will be available around the clock, 365 days a year, across all time zones. Support will continue to be provided directly by Proxmox engineers, giving customers access to the people who develop and maintain our products. The expanded coverage applies to Proxmox Virtual Environment, Proxmox...<br />\n<br />\n<a class=\"link link--internal\" href=\"https://forum.proxmox.com/threads/proxmox-announces-global-24-7-enterprise-support-and-launches-proxmox-north-america-inc.186140/\">Read more</a></div>",
-      "url": "https://forum.proxmox.com/threads/proxmox-announces-global-24-7-enterprise-support-and-launches-proxmox-north-america-inc.186140/",
-      "category": "releases",
-      "vendor": "Proxmox",
-      "product": "Proxmox",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Proxmox Updates",
-      "published": "2026-09-02T16:28:18+00:00"
-    },
-    {
-      "title": "New - Linux Virtual Delivery Agent 2607",
-      "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
-      "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/linux-vda-2607.html",
-      "category": "releases",
-      "vendor": "Citrix",
-      "product": "Citrix DaaS",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Citrix DaaS Local",
-      "published": "2026-09-02T16:00:00+00:00"
-    },
-    {
-      "title": "New - NetScaler Console Release (Maintenance Phase) 14.1 Build 73.36",
-      "version": "",
-      "summary": "New downloads are available for NetScaler Console",
-      "url": "http://www.citrix.com/downloads/citrix-application-management/earlier-versions/citrix-adm-14-1-build-73-36.html",
-      "category": "releases",
-      "vendor": "Citrix",
-      "product": "NetScaler Console",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Citrix NetScaler Console",
-      "published": "2026-09-01T18:30:00+00:00"
-    },
-    {
-      "title": "New - Session Recording Agent for Endpoint Devices 2607",
-      "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
-      "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/session-recording-agent-for-endpoint-devices-2607.html",
-      "category": "releases",
-      "vendor": "Citrix",
-      "product": "Citrix DaaS",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Citrix DaaS Local",
-      "published": "2026-09-01T16:00:00+00:00"
-    },
-    {
-      "title": "New - Citrix Workspace app LTSR 2607 for Windows - Certificate Identity Declaration SDK",
-      "version": "",
-      "summary": "New downloads are available for Citrix Workspace app",
-      "url": "http://www.citrix.com/downloads/workspace-app/Windows-sdks/windows-certificate-identity-declaration-sdk-2204.html",
-      "category": "releases",
-      "vendor": "Citrix",
-      "product": "Workspace App",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Citrix Workspace App Updates",
-      "published": "2026-08-31T04:00:00+00:00"
     }
   ],
   "release_activity": [
@@ -1435,7 +1435,7 @@
     },
     {
       "product": "Proxmox",
-      "count": 10
+      "count": 11
     },
     {
       "product": "Citrix Tools",
@@ -1443,7 +1443,7 @@
     },
     {
       "product": "FSLogix",
-      "count": 7
+      "count": 8
     },
     {
       "product": "NetScaler Console",
@@ -1458,6 +1458,18 @@
       "count": 7
     },
     {
+      "product": "GoogleChrome",
+      "count": 1
+    },
+    {
+      "product": "vscode",
+      "count": 1
+    },
+    {
+      "product": "Firefox",
+      "count": 1
+    },
+    {
       "product": "Secure Private Access",
       "count": 1
     }
@@ -1467,9 +1479,331 @@
       "title": "Security Advisories",
       "items": [
         {
+          "title": "[HIGH 8.8] CVE-2026-59384",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 8.8 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> vmware<br />\n<strong>Weaknesses:</strong> CWE-502</p>\n<hr />\n<p>During parallel state execution, the state compiler pickled the __context__ dictionary without validation. Objects with malicious __reduce__ or __getstate__ methods could execute code when pickled. An authenticated attacker who can inject objects into __context__ through state files or custom modules can execute arbitrary code on a Salt master or minion.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59384",
+          "category": "security",
+          "vendor": "Broadcom",
+          "product": "VMware CVE",
+          "severity": "HIGH",
+          "cvss": "8.8",
+          "cve": "CVE-2026-59384",
+          "source": "VMware CVE",
+          "published": "2026-12-03T07:40:20+00:00"
+        },
+        {
+          "title": "[HIGH 8.1] CVE-2026-59325",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 8.1 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> vmware<br />\n<strong>Weaknesses:</strong> CWE-347</p>\n<hr />\n<p>pkg.installed and pkg.install skipped GPG signature verification for packages installed with the sources parameter on RPM-based systems (yum, dnf, dnf5, and zypper), even with the default skip_verify: False. A package installed by file path through sources was never checked for a valid signature, so an unsigned or tampered RPM could be installed even though signature verification was expected.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59325",
+          "category": "security",
+          "vendor": "Broadcom",
+          "product": "VMware CVE",
+          "severity": "HIGH",
+          "cvss": "8.1",
+          "cve": "CVE-2026-59325",
+          "source": "VMware CVE",
+          "published": "2026-12-03T07:39:53+00:00"
+        },
+        {
+          "title": "[HIGH 7.8] CVE-2026-47855",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 7.8 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> vmware<br />\n<strong>Weaknesses:</strong> CWE-306</p>\n<hr />\n<p>On Windows the minion uses TCP loopback for its local event bus, and any local process could connect and inject events without authentication. The minion acted on manage_schedule events without verifying where they came from. A low-privileged local user on Windows can add and run scheduled jobs under the minion's service account, which is typically SYSTEM, leading to local privilege escalation.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47855",
+          "category": "security",
+          "vendor": "Broadcom",
+          "product": "VMware CVE",
+          "severity": "HIGH",
+          "cvss": "7.8",
+          "cve": "CVE-2026-47855",
+          "source": "VMware CVE",
+          "published": "2026-12-03T07:39:33+00:00"
+        },
+        {
+          "title": "[HIGH 7.8] CVE-2026-47854",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 7.8 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> vmware<br />\n<strong>Weaknesses:</strong> CWE-59</p>\n<hr />\n<p>ssh.set_auth_key followed symlinks when writing a user's authorized_keys file and then changed ownership of the target. An unprivileged local user on a managed minion can plant a symlink so that the root-running minion creates a file at an arbitrary location owned by that user, leading to local privilege escalation.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47854",
+          "category": "security",
+          "vendor": "Broadcom",
+          "product": "VMware CVE",
+          "severity": "HIGH",
+          "cvss": "7.8",
+          "cve": "CVE-2026-47854",
+          "source": "VMware CVE",
+          "published": "2026-12-03T07:38:58+00:00"
+        },
+        {
+          "title": "[HIGH 8.1] CVE-2026-47824",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 8.1 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H<br />\n<strong>Vendors:</strong> vmware<br />\n<strong>Weaknesses:</strong> CWE-22</p>\n<hr />\n<p>The auth.del_token runner joined the token directory with a caller-supplied token value without validating that the result stayed inside the token directory. An eauth user with permission to call auth.del_token can delete any file accessible to the Salt master process, including PKI keys and system configuration files.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47824",
+          "category": "security",
+          "vendor": "Broadcom",
+          "product": "VMware CVE",
+          "severity": "HIGH",
+          "cvss": "8.1",
+          "cve": "CVE-2026-47824",
+          "source": "VMware CVE",
+          "published": "2026-12-03T07:38:28+00:00"
+        },
+        {
+          "title": "[HIGH 7.5] CVE-2026-47820",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 7.5 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H<br />\n<strong>Vendors:</strong> vmware<br />\n<strong>Weaknesses:</strong> CWE-770</p>\n<hr />\n<p>The Salt TCP transport created a msgpack unpacker with no size limits before any authentication took place. An unauthenticated attacker can open many concurrent connections and exhaust the master's memory, causing a denial of service.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47820",
+          "category": "security",
+          "vendor": "Broadcom",
+          "product": "VMware CVE",
+          "severity": "HIGH",
+          "cvss": "7.5",
+          "cve": "CVE-2026-47820",
+          "source": "VMware CVE",
+          "published": "2026-12-03T07:37:57+00:00"
+        },
+        {
+          "title": "[HIGH 8.8] CVE-2026-47817",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 8.8 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> vmware<br />\n<strong>Weaknesses:</strong> CWE-863</p>\n<hr />\n<p>queue.insert_runner did not record who queued a job, and queue.process_runner ran queued jobs without checking the original requester's permissions. An eauth user with only queue.insert_runner permission can queue any runner function, which then runs with the master's full privileges.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47817",
+          "category": "security",
+          "vendor": "Broadcom",
+          "product": "VMware CVE",
+          "severity": "HIGH",
+          "cvss": "8.8",
+          "cve": "CVE-2026-47817",
+          "source": "VMware CVE",
+          "published": "2026-12-03T07:33:04+00:00"
+        },
+        {
+          "title": "[HIGH 8.8] CVE-2026-47815",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 8.8 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> vmware<br />\n<strong>Weaknesses:</strong> CWE-306</p>\n<hr />\n<p>When SSDP master discovery is enabled, a minion accepted the first responder on the local network as its master without a mandatory fingerprint check. An attacker on the same network can pose as the master and gain command execution on the minion without any Salt credentials.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47815",
+          "category": "security",
+          "vendor": "Broadcom",
+          "product": "VMware CVE",
+          "severity": "HIGH",
+          "cvss": "8.8",
+          "cve": "CVE-2026-47815",
+          "source": "VMware CVE",
+          "published": "2026-12-03T07:32:16+00:00"
+        },
+        {
+          "title": "[HIGH 8.8] CVE-2026-47811",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 8.8 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> vmware<br />\n<strong>Weaknesses:</strong> CWE-88</p>\n<hr />\n<p>The salt-ssh option filter that blocks ProxyCommand used a case-sensitive check, but OpenSSH treats option names case-insensitively. An eauth user with permission to use client: ssh can bypass the filter and run arbitrary commands on the Salt master during an SSH invocation.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47811",
+          "category": "security",
+          "vendor": "Broadcom",
+          "product": "VMware CVE",
+          "severity": "HIGH",
+          "cvss": "8.8",
+          "cve": "CVE-2026-47811",
+          "source": "VMware CVE",
+          "published": "2026-12-03T07:31:37+00:00"
+        },
+        {
+          "title": "[HIGH 8.8] CVE-2026-47810",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 8.8 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> vmware<br />\n<strong>Weaknesses:</strong> CWE-942</p>\n<hr />\n<p>The CherryPy REST API reflected the request Origin header in Access-Control-Allow-Origin while also allowing credentials, and the CORS preflight handler set a session token on unauthenticated OPTIONS requests. Any website can make credentialed cross-origin requests using an authenticated administrator's browser session, and the preflight handler can bypass the authentication check.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47810",
+          "category": "security",
+          "vendor": "Broadcom",
+          "product": "VMware CVE",
+          "severity": "HIGH",
+          "cvss": "8.8",
+          "cve": "CVE-2026-47810",
+          "source": "VMware CVE",
+          "published": "2026-12-03T07:31:02+00:00"
+        },
+        {
+          "title": "[HIGH 8.1] CVE-2026-47808",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 8.1 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H<br />\n<strong>Vendors:</strong> vmware<br />\n<strong>Weaknesses:</strong> CWE-22</p>\n<hr />\n<p>wheel.key.gen_keys accepted a caller-supplied keydir with no validation that the resulting path stayed within the master's pki_dir. An authenticated eauth user with permission to call wheel.key.gen_keys can write RSA key files to arbitrary locations writable by the master process.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47808",
+          "category": "security",
+          "vendor": "Broadcom",
+          "product": "VMware CVE",
+          "severity": "HIGH",
+          "cvss": "8.1",
+          "cve": "CVE-2026-47808",
+          "source": "VMware CVE",
+          "published": "2026-12-03T07:30:32+00:00"
+        },
+        {
+          "title": "[HIGH 7.5] CVE-2026-47806",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 7.5 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> vmware<br />\n<strong>Weaknesses:</strong> CWE-863</p>\n<hr />\n<p>The runner_check and wheel_check call sites in the master passed only keyword arguments to the ACL check, so positional-argument constraints in external_auth were never evaluated. An authenticated eauth user subject to argument-level runner or wheel ACLs can bypass those restrictions.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47806",
+          "category": "security",
+          "vendor": "Broadcom",
+          "product": "VMware CVE",
+          "severity": "HIGH",
+          "cvss": "7.5",
+          "cve": "CVE-2026-47806",
+          "source": "VMware CVE",
+          "published": "2026-12-03T07:29:50+00:00"
+        },
+        {
+          "title": "[HIGH 8.8] CVE-2026-47805",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 8.8 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> vmware<br />\n<strong>Weaknesses:</strong> CWE-22</p>\n<hr />\n<p>The cache runner functions (store, fetch, list, flush) accepted caller-supplied bank and cachedir parameters with no path validation. An authenticated eauth user with any cache.* permission can read or forge eauth token data and delete arbitrary directories as the master process.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47805",
+          "category": "security",
+          "vendor": "Broadcom",
+          "product": "VMware CVE",
+          "severity": "HIGH",
+          "cvss": "8.8",
+          "cve": "CVE-2026-47805",
+          "source": "VMware CVE",
+          "published": "2026-12-03T07:29:31+00:00"
+        },
+        {
+          "title": "[HIGH 8.8] CVE-2026-47804",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 8.8 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> vmware<br />\n<strong>Weaknesses:</strong> CWE-863</p>\n<hr />\n<p>peer_run validated only the minion identity and function name. It did not restrict the arguments passed to the runner, and function names were matched by prefix. A minion authorized for one runner function can call other functions in the same runner with arbitrary arguments, which can lead to remote code execution on the master.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47804",
+          "category": "security",
+          "vendor": "Broadcom",
+          "product": "VMware CVE",
+          "severity": "HIGH",
+          "cvss": "8.8",
+          "cve": "CVE-2026-47804",
+          "source": "VMware CVE",
+          "published": "2026-12-03T07:26:16+00:00"
+        },
+        {
+          "title": "[HIGH 7.2] CVE-2026-47799",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 7.2 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> vmware<br />\n<strong>Weaknesses:</strong> CWE-22</p>\n<hr />\n<p>salt.utils.path.join normalized path components but did not verify that the joined path stayed within the intended root, so relative traversal sequences could escape the cache root. A compromised or malicious Salt master can supply a crafted destination in a file-serving response that causes a minion to write attacker-controlled content to arbitrary paths with the privileges of the salt-minion process.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47799",
+          "category": "security",
+          "vendor": "Broadcom",
+          "product": "VMware CVE",
+          "severity": "HIGH",
+          "cvss": "7.2",
+          "cve": "CVE-2026-47799",
+          "source": "VMware CVE",
+          "published": "2026-12-03T07:25:44+00:00"
+        },
+        {
+          "title": "[HIGH 8.8] CVE-2026-47798",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 8.8 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> vmware<br />\n<strong>Weaknesses:</strong> CWE-732</p>\n<hr />\n<p>The eauth token directory was created world-listable (mode 0755). Each token file is named with the bearer token value, so the directory listing exposes valid tokens. Any local user on the Salt master can enumerate valid eauth tokens and use them to authenticate to the Salt API with the permissions of the token's original owner.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47798",
+          "category": "security",
+          "vendor": "Broadcom",
+          "product": "VMware CVE",
+          "severity": "HIGH",
+          "cvss": "8.8",
+          "cve": "CVE-2026-47798",
+          "source": "VMware CVE",
+          "published": "2026-12-03T07:25:01+00:00"
+        },
+        {
+          "title": "[HIGH 7.2] CVE-2026-47797",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 7.2 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> vmware<br />\n<strong>Weaknesses:</strong> CWE-78</p>\n<hr />\n<p>rpm_lowpkg.diff interpolated the package_path and path parameters directly into a shell command without sanitization. An authenticated user with Salt master access or eauth permission for rpm_lowpkg.diff can run arbitrary shell commands with the privileges of the salt-minion process.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47797",
+          "category": "security",
+          "vendor": "Broadcom",
+          "product": "VMware CVE",
+          "severity": "HIGH",
+          "cvss": "7.2",
+          "cve": "CVE-2026-47797",
+          "source": "VMware CVE",
+          "published": "2026-12-03T07:24:26+00:00"
+        },
+        {
+          "title": "[HIGH 7.2] CVE-2026-47796",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 7.2 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> vmware<br />\n<strong>Weaknesses:</strong> CWE-78</p>\n<hr />\n<p>network.get_route, network.get_bufsize, and network.mod_bufsize built shell commands by interpolating user-supplied arguments (ip, iface). An authenticated user with Salt master access or eauth permission for network.* functions can run arbitrary shell commands with the privileges of the salt-minion process.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47796",
+          "category": "security",
+          "vendor": "Broadcom",
+          "product": "VMware CVE",
+          "severity": "HIGH",
+          "cvss": "7.2",
+          "cve": "CVE-2026-47796",
+          "source": "VMware CVE",
+          "published": "2026-12-03T07:23:32+00:00"
+        },
+        {
+          "title": "[MEDIUM 6.5] CVE-2026-41868",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 6.5 MEDIUM<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N<br />\n<strong>Vendors:</strong> vmware<br />\n<strong>Weaknesses:</strong> CWE-22</p>\n<hr />\n<p>A request to the minionfs fileserver backend containing a double slash (for example salt://minionfs/&lt;minion&gt;//etc/shadow) was treated as an absolute path, which discarded the intended cache directory prefix. An authenticated minion can read arbitrary files from the master's filesystem.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41868",
+          "category": "security",
+          "vendor": "Broadcom",
+          "product": "VMware CVE",
+          "severity": "MEDIUM",
+          "cvss": "6.5",
+          "cve": "CVE-2026-41868",
+          "source": "VMware CVE",
+          "published": "2026-12-03T07:22:45+00:00"
+        },
+        {
+          "title": "[HIGH 8.8] CVE-2026-41867",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 8.8 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> vmware<br />\n<strong>Weaknesses:</strong> CWE-94</p>\n<hr />\n<p>clean_path() normalized paths before resolving symlinks, which let a symlink survive and bypass the directory boundary check. virtualenv.get_distribution_path() guarded its distribution parameter with a keyword blocklist that could be bypassed. An authenticated eauth user with permission to call virtualenv functions can inject and execute arbitrary Python code as the salt-minion process user.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41867",
+          "category": "security",
+          "vendor": "Broadcom",
+          "product": "VMware CVE",
+          "severity": "HIGH",
+          "cvss": "8.8",
+          "cve": "CVE-2026-41867",
+          "source": "VMware CVE",
+          "published": "2026-12-03T07:21:57+00:00"
+        },
+        {
+          "title": "[HIGH 8.8] CVE-2026-41866",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 8.8 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> vmware<br />\n<strong>Weaknesses:</strong> CWE-22, CWE-59</p>\n<hr />\n<p>Symlink entries in a ZIP archive were created by archive.unzip without validating that their targets stayed inside the extraction directory. An eauth user with permission to call archive.unzip or archive.extracted and who can supply a crafted ZIP file can create arbitrary symlinks on a minion, which can lead to file reads or writes outside the extraction directory.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41866",
+          "category": "security",
+          "vendor": "Broadcom",
+          "product": "VMware CVE",
+          "severity": "HIGH",
+          "cvss": "8.8",
+          "cve": "CVE-2026-41866",
+          "source": "VMware CVE",
+          "published": "2026-12-03T07:21:03+00:00"
+        },
+        {
+          "title": "[MEDIUM 6.5] CVE-2026-41865",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 6.5 MEDIUM<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N<br />\n<strong>Vendors:</strong> vmware<br />\n<strong>Weaknesses:</strong> CWE-862</p>\n<hr />\n<p>The salt-api event stream endpoints (/events and the websocket endpoints) only checked that an eauth token existed and had not expired, so any authenticated user could subscribe to the full master event bus regardless of their configured permissions. A low-privileged eauth user can read job results, minion return values, and other infrastructure details from the event bus.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41865",
+          "category": "security",
+          "vendor": "Broadcom",
+          "product": "VMware CVE",
+          "severity": "MEDIUM",
+          "cvss": "6.5",
+          "cve": "CVE-2026-41865",
+          "source": "VMware CVE",
+          "published": "2026-12-03T07:20:17+00:00"
+        },
+        {
+          "title": "[HIGH 7.5] CVE-2026-123905",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 7.5 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H<br />\n<strong>Vendors:</strong> vmware<br />\n<strong>Weaknesses:</strong> CWE-400</p>\n<hr />\n<p>VMware vCenter contains multiple denial-of-service vulnerabilities in the VMware Directory Service. Broadcom has evaluated the severity of these issues to be in the Important severity range with a maximum CVSSv3 base score of 7.5.\nAffected versions:\nVMware vCenter Server 9.1.x.x: fixed in 9.1.2\nVMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300\nVMware vCenter Server 8.0: fixed in 8.0 U3m\nVMware Cloud Foundation 5.x: fixed in 5.2.5\nVMware Telco Cloud Platform 3.0: fixed in KB463501\nVMware Telco Cloud Platform 4.x: fixed in KB463501\nVMware Telco Cloud Platform 5.0.x: fixed in KB463501\nVMware Telco Cloud Platform 5.1.x: fixed in KB463501\nVMware Telco Cloud Platform 5.2: fixed in KB463501\nVMware Telco Cloud Infrastructure 3.0: fixed in KB463501</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123905",
+          "category": "security",
+          "vendor": "Broadcom",
+          "product": "VMware CVE",
+          "severity": "HIGH",
+          "cvss": "7.5",
+          "cve": "CVE-2026-123905",
+          "source": "VMware CVE",
+          "published": "2026-12-02T20:20:22+00:00"
+        },
+        {
           "title": "[CRITICAL 10.0] CVE-2026-85259",
           "version": "",
-          "summary": "<p><strong>CVSS:</strong> 10.0 CRITICAL<br />\n<strong>Vector:</strong> CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/U:Amber<br />\n<strong>Vendors:</strong> google<br />\n<strong>Weaknesses:</strong> CWE-78</p>\n<hr />\n<p>A Code Injection vulnerability in automated triage workflows in Google Gemini CLI and run-gemini-cli GitHub Action versions prior to 2026-05-12 on GitHub Actions allows an unauthenticated remote attacker to execute arbitrary commands or read sensitive files using crafted GitHub issue inputs.</p>",
+          "summary": "<p><strong>CVSS:</strong> 10.0 CRITICAL<br />\n<strong>Vector:</strong> CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:Amber<br />\n<strong>Vendors:</strong> google<br />\n<strong>Weaknesses:</strong> CWE-78</p>\n<hr />\n<p>A Code Injection vulnerability in automated triage workflows in Google Gemini CLI and run-gemini-cli GitHub Action versions prior to 2026-05-12 on GitHub Actions allows an unauthenticated remote attacker to execute arbitrary commands or read sensitive files using crafted GitHub issue inputs.</p>",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85259",
           "category": "security",
           "vendor": "Major Web Browsers",
@@ -1478,63 +1812,259 @@
           "cvss": "10.0",
           "cve": "CVE-2026-85259",
           "source": "Browser CVE",
-          "published": "2026-12-01T20:22:16+00:00"
+          "published": "2026-12-02T19:52:01+00:00"
         },
         {
-          "title": "[MEDIUM 6.5] CVE-2026-95459",
+          "title": "[HIGH 7.6] CVE-2026-132784",
           "version": "",
-          "summary": "<p><strong>CVSS:</strong> 6.5 MEDIUM<br />\n<strong>Vector:</strong> CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H<br />\n<strong>Vendors:</strong> google<br />\n<strong>Weaknesses:</strong> CWE-20</p>\n<hr />\n<p>In OnRxLeCreditBasedConnectionRequest of le_dynamic_channel.cc, there is a possible assertion failure due to improper input validation. This could lead to remote (proximal/adjacent) denial of service with no additional execution privileges needed. User interaction is not needed for exploitation.</p>",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95459",
+          "summary": "<p><strong>CVSS:</strong> 7.6 HIGH<br />\n<strong>Vector:</strong> CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X<br />\n<strong>Vendors:</strong> google<br />\n<strong>Weaknesses:</strong> CWE-287, CWE-295</p>\n<hr />\n<p>Improper Certificate Validation (CWE-295) and Improper Authentication (CWE-287) in server TLS session resumption (ServerSessionContext and NativeSsl) in Google Conscrypt versions prior to 2.10.0 (Maven packages org.conscrypt:conscrypt-openjdk-uber, org.conscrypt:conscrypt-openjdk, and org.conscrypt:conscrypt-android) allow a remote client to bypass per-connection client certificate trust verification or mTLS client-authentication requirements via TLS 1.2 session resumption (session IDs or session tickets) or TLS 1.3 session tickets when a server shares a single SSLContext across SSLEngine or SSLSocket connections with distinct trust policies. Previously, all server connections created from the same SSLContext inherited a single static session ID context, permitting BoringSSL to resume sessions across connections with different SNI hostnames, client-authentication modes (NONE, WANT, NEED), or endpoint identification algorithms without re-invoking TrustManager verification. Conscrypt 2.10.0 resolves this by binding a SHA-256 digest of the connection's canonicalized SNI hostname, enforced client-authentication mode, and endpoint identification algorithm via SSL_set_session_id_context; servers whose client trust policy varies on other attributes (such as port, source IP, or ALPN) must use separate SSLContext instances.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132784",
+          "category": "security",
+          "vendor": "Major Web Browsers",
+          "product": "Web Browsers CVE",
+          "severity": "HIGH",
+          "cvss": "7.6",
+          "cve": "CVE-2026-132784",
+          "source": "Browser CVE",
+          "published": "2026-12-02T19:52:01+00:00"
+        },
+        {
+          "title": "CVE-2026-112732 Microsoft Office Visio Remote Code Execution Vulnerability",
+          "version": "",
+          "summary": "Updated FAQ information. This is an informational change only.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-112732",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2026-112732",
+          "source": "Microsoft CVE",
+          "published": "2026-12-02T16:00:00+00:00"
+        },
+        {
+          "title": "[MEDIUM 4.4] CVE-2026-58987",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 4.4 MEDIUM<br />\n<strong>Vector:</strong> CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H<br />\n<strong>Vendors:</strong> google<br />\n<strong>Weaknesses:</strong> CWE-20</p>\n<hr />\n<p>In multiple locations, there is a possible denial of service due to improper input validation. This could lead to local denial of service with System execution privileges needed. User interaction is not needed for exploitation.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58987",
+          "category": "security",
+          "vendor": "Major Web Browsers",
+          "product": "Web Browsers CVE",
+          "severity": "MEDIUM",
+          "cvss": "4.4",
+          "cve": "CVE-2026-58987",
+          "source": "Browser CVE",
+          "published": "2026-12-02T15:17:27+00:00"
+        },
+        {
+          "title": "[MEDIUM 6.5] CVE-2026-135608",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 6.5 MEDIUM<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N<br />\n<strong>Vendors:</strong> mozilla<br />\n<strong>Weaknesses:</strong> CWE-451</p>\n<hr />\n<p>Frame poisoning in the Layout component. This vulnerability was fixed in Firefox 161, Firefox ESR 153.8, Thunderbird 161, and Thunderbird 153.8.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135608",
           "category": "security",
           "vendor": "Major Web Browsers",
           "product": "Web Browsers CVE",
           "severity": "MEDIUM",
           "cvss": "6.5",
-          "cve": "CVE-2026-95459",
+          "cve": "CVE-2026-135608",
           "source": "Browser CVE",
-          "published": "2026-12-01T20:19:26+00:00"
+          "published": "2026-12-02T15:17:19+00:00"
         },
         {
-          "title": "CVE-2026-58992",
+          "title": "[MEDIUM 6.5] CVE-2026-135607",
           "version": "",
-          "summary": "<p><strong>Vendors:</strong> google</p>\n<hr />\n<p>In checkQueryPermission of TelephonyProvider.java, there is a possible permission bypass due to a missing permission check. This could lead to local information disclosure with no additional execution privileges needed. User interaction is not needed for exploitation.</p>",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58992",
+          "summary": "<p><strong>CVSS:</strong> 6.5 MEDIUM<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N<br />\n<strong>Vendors:</strong> mozilla<br />\n<strong>Weaknesses:</strong> CWE-119</p>\n<hr />\n<p>Other issue in the Graphics: WebGPU component. This vulnerability was fixed in Firefox 161 and Thunderbird 161.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135607",
           "category": "security",
           "vendor": "Major Web Browsers",
           "product": "Web Browsers CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-58992",
+          "severity": "MEDIUM",
+          "cvss": "6.5",
+          "cve": "CVE-2026-135607",
           "source": "Browser CVE",
-          "published": "2026-12-01T20:19:11+00:00"
+          "published": "2026-12-02T15:17:18+00:00"
         },
         {
-          "title": "CVE-2026-58991",
+          "title": "[MEDIUM 6.5] CVE-2026-135606",
           "version": "",
-          "summary": "<p><strong>Vendors:</strong> google</p>\n<hr />\n<p>In deleteInternal of SmsProvider.java, there is a possible permission bypass due to a logic error in the code. This could lead to local information disclosure with no additional execution privileges needed. User interaction is not needed for exploitation.</p>",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58991",
+          "summary": "<p><strong>CVSS:</strong> 6.5 MEDIUM<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N<br />\n<strong>Vendors:</strong> mozilla<br />\n<strong>Weaknesses:</strong> CWE-326</p>\n<hr />\n<p>Cryptographic issue in the Security: PSM component. This vulnerability was fixed in Firefox 161, Firefox ESR 153.8, Thunderbird 161, and Thunderbird 153.8.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135606",
           "category": "security",
           "vendor": "Major Web Browsers",
           "product": "Web Browsers CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-58991",
+          "severity": "MEDIUM",
+          "cvss": "6.5",
+          "cve": "CVE-2026-135606",
           "source": "Browser CVE",
-          "published": "2026-12-01T20:19:11+00:00"
+          "published": "2026-12-02T15:17:18+00:00"
         },
         {
-          "title": "CVE-2026-58987",
+          "title": "[MEDIUM 6.5] CVE-2026-135605",
           "version": "",
-          "summary": "<p><strong>Vendors:</strong> google</p>\n<hr />\n<p>In multiple locations, there is a possible denial of service due to improper input validation. This could lead to local denial of service with System execution privileges needed. User interaction is not needed for exploitation.</p>",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58987",
+          "summary": "<p><strong>CVSS:</strong> 6.5 MEDIUM<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N<br />\n<strong>Vendors:</strong> mozilla<br />\n<strong>Weaknesses:</strong> CWE-693</p>\n<hr />\n<p>Mitigation bypass in the Enterprise Policies component. This vulnerability was fixed in Firefox 161, Firefox ESR 153.8, Thunderbird 161, and Thunderbird 153.8.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135605",
           "category": "security",
           "vendor": "Major Web Browsers",
           "product": "Web Browsers CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-58987",
+          "severity": "MEDIUM",
+          "cvss": "6.5",
+          "cve": "CVE-2026-135605",
           "source": "Browser CVE",
-          "published": "2026-12-01T20:19:10+00:00"
+          "published": "2026-12-02T15:17:18+00:00"
+        },
+        {
+          "title": "[MEDIUM 6.5] CVE-2026-135603",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 6.5 MEDIUM<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N<br />\n<strong>Vendors:</strong> mozilla<br />\n<strong>Weaknesses:</strong> CWE-20</p>\n<hr />\n<p>Other issue in the Internationalization component. This vulnerability was fixed in Firefox 161, Firefox ESR 153.8, Thunderbird 161, and Thunderbird 153.8.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135603",
+          "category": "security",
+          "vendor": "Major Web Browsers",
+          "product": "Web Browsers CVE",
+          "severity": "MEDIUM",
+          "cvss": "6.5",
+          "cve": "CVE-2026-135603",
+          "source": "Browser CVE",
+          "published": "2026-12-02T15:17:18+00:00"
+        },
+        {
+          "title": "[MEDIUM 6.5] CVE-2026-135602",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 6.5 MEDIUM<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N<br />\n<strong>Vendors:</strong> mozilla<br />\n<strong>Weaknesses:</strong> CWE-119</p>\n<hr />\n<p>Other issue in the Audio/Video: GMP component. This vulnerability was fixed in Firefox 161 and Thunderbird 161.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135602",
+          "category": "security",
+          "vendor": "Major Web Browsers",
+          "product": "Web Browsers CVE",
+          "severity": "MEDIUM",
+          "cvss": "6.5",
+          "cve": "CVE-2026-135602",
+          "source": "Browser CVE",
+          "published": "2026-12-02T15:17:18+00:00"
+        },
+        {
+          "title": "[MEDIUM 6.5] CVE-2026-135601",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 6.5 MEDIUM<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N<br />\n<strong>Vendors:</strong> mozilla<br />\n<strong>Weaknesses:</strong> CWE-284</p>\n<hr />\n<p>Other issue in the Enterprise Policies component. This vulnerability was fixed in Firefox 161, Firefox ESR 153.8, Thunderbird 161, and Thunderbird 153.8.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135601",
+          "category": "security",
+          "vendor": "Major Web Browsers",
+          "product": "Web Browsers CVE",
+          "severity": "MEDIUM",
+          "cvss": "6.5",
+          "cve": "CVE-2026-135601",
+          "source": "Browser CVE",
+          "published": "2026-12-02T15:17:18+00:00"
+        },
+        {
+          "title": "[HIGH 8.4] CVE-2026-59041",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 8.4 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> google<br />\n<strong>Weaknesses:</strong> CWE-441</p>\n<hr />\n<p>In setRequestedApplicationGrammaticalGender of GrammaticalInflectionService.java, there is a possible permission bypass due to a confused deputy. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59041",
+          "category": "security",
+          "vendor": "Major Web Browsers",
+          "product": "Web Browsers CVE",
+          "severity": "HIGH",
+          "cvss": "8.4",
+          "cve": "CVE-2026-59041",
+          "source": "Browser CVE",
+          "published": "2026-12-02T05:18:44+00:00"
+        },
+        {
+          "title": "[HIGH 8.4] CVE-2026-59040",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 8.4 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> google<br />\n<strong>Weaknesses:</strong> CWE-693</p>\n<hr />\n<p>In multiple functions of RemoteViews.java, there is a possible permission bypass due to a logic error in the code. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59040",
+          "category": "security",
+          "vendor": "Major Web Browsers",
+          "product": "Web Browsers CVE",
+          "severity": "HIGH",
+          "cvss": "8.4",
+          "cve": "CVE-2026-59040",
+          "source": "Browser CVE",
+          "published": "2026-12-02T05:18:44+00:00"
+        },
+        {
+          "title": "[HIGH 8.4] CVE-2026-59038",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 8.4 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> google<br />\n<strong>Weaknesses:</strong> CWE-693</p>\n<hr />\n<p>In setCompoundButtonChecked of RemoteViews.java, there is a possible permission bypass due to a logic error in the code. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59038",
+          "category": "security",
+          "vendor": "Major Web Browsers",
+          "product": "Web Browsers CVE",
+          "severity": "HIGH",
+          "cvss": "8.4",
+          "cve": "CVE-2026-59038",
+          "source": "Browser CVE",
+          "published": "2026-12-02T05:18:44+00:00"
+        },
+        {
+          "title": "[HIGH 8.4] CVE-2026-59036",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 8.4 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> google<br />\n<strong>Weaknesses:</strong> CWE-441</p>\n<hr />\n<p>In postNotification of ServiceRecord.java, there is a possible permission bypass due to a confused deputy. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59036",
+          "category": "security",
+          "vendor": "Major Web Browsers",
+          "product": "Web Browsers CVE",
+          "severity": "HIGH",
+          "cvss": "8.4",
+          "cve": "CVE-2026-59036",
+          "source": "Browser CVE",
+          "published": "2026-12-02T05:18:43+00:00"
+        },
+        {
+          "title": "[HIGH 7.4] CVE-2026-59030",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 7.4 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> google<br />\n<strong>Weaknesses:</strong> CWE-362</p>\n<hr />\n<p>In multiple functions of HostEmulationManager.java, there is a possible permission bypass due to a race condition. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59030",
+          "category": "security",
+          "vendor": "Major Web Browsers",
+          "product": "Web Browsers CVE",
+          "severity": "HIGH",
+          "cvss": "7.4",
+          "cve": "CVE-2026-59030",
+          "source": "Browser CVE",
+          "published": "2026-12-02T05:18:43+00:00"
+        },
+        {
+          "title": "[HIGH 8.4] CVE-2026-59026",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 8.4 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> google<br />\n<strong>Weaknesses:</strong> CWE-693</p>\n<hr />\n<p>In multiple locations, there is a possible permission bypass due to a logic error in the code. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59026",
+          "category": "security",
+          "vendor": "Major Web Browsers",
+          "product": "Web Browsers CVE",
+          "severity": "HIGH",
+          "cvss": "8.4",
+          "cve": "CVE-2026-59026",
+          "source": "Browser CVE",
+          "published": "2026-12-02T05:18:43+00:00"
+        },
+        {
+          "title": "[HIGH 8.4] CVE-2026-59025",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 8.4 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> google<br />\n<strong>Weaknesses:</strong> CWE-441</p>\n<hr />\n<p>In multiple functions of ConnectionServiceWrapper.java, there is a possible permission bypass due to a confused deputy. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is needed for exploitation.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59025",
+          "category": "security",
+          "vendor": "Major Web Browsers",
+          "product": "Web Browsers CVE",
+          "severity": "HIGH",
+          "cvss": "8.4",
+          "cve": "CVE-2026-59025",
+          "source": "Browser CVE",
+          "published": "2026-12-02T05:18:43+00:00"
+        },
+        {
+          "title": "[HIGH 8.4] CVE-2026-58999",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 8.4 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> google<br />\n<strong>Weaknesses:</strong> CWE-441</p>\n<hr />\n<p>In multiple locations, there is a possible permission bypass due to a confused deputy. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58999",
+          "category": "security",
+          "vendor": "Major Web Browsers",
+          "product": "Web Browsers CVE",
+          "severity": "HIGH",
+          "cvss": "8.4",
+          "cve": "CVE-2026-58999",
+          "source": "Browser CVE",
+          "published": "2026-12-02T05:18:43+00:00"
         },
         {
           "title": "[CRITICAL 9.8] CVE-2026-58983",
@@ -1548,7 +2078,7 @@
           "cvss": "9.8",
           "cve": "CVE-2026-58983",
           "source": "Browser CVE",
-          "published": "2026-12-01T20:19:10+00:00"
+          "published": "2026-12-02T05:18:42+00:00"
         },
         {
           "title": "[CRITICAL 9.8] CVE-2026-58982",
@@ -1562,7 +2092,7 @@
           "cvss": "9.8",
           "cve": "CVE-2026-58982",
           "source": "Browser CVE",
-          "published": "2026-12-01T20:19:10+00:00"
+          "published": "2026-12-02T05:18:42+00:00"
         },
         {
           "title": "[HIGH 8.1] CVE-2026-58981",
@@ -1576,49 +2106,7 @@
           "cvss": "8.1",
           "cve": "CVE-2026-58981",
           "source": "Browser CVE",
-          "published": "2026-12-01T20:19:10+00:00"
-        },
-        {
-          "title": "CVE-2026-58980",
-          "version": "",
-          "summary": "<p><strong>Vendors:</strong> google</p>\n<hr />\n<p>In VerifyResTableEntry of LoadedArsc.cpp, there is a possible out-of-bounds read due to an incorrect bounds check. This could lead to local denial of service with no additional execution privileges needed. User interaction is not needed for exploitation.</p>",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58980",
-          "category": "security",
-          "vendor": "Major Web Browsers",
-          "product": "Web Browsers CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-58980",
-          "source": "Browser CVE",
-          "published": "2026-12-01T20:19:10+00:00"
-        },
-        {
-          "title": "CVE-2026-58967",
-          "version": "",
-          "summary": "<p><strong>Vendors:</strong> google</p>\n<hr />\n<p>In load_and_verify_vbmeta of avb_slot_verify.c, there is a possible permission bypass due to a logic error in the code. This could lead to physical escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.</p>",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58967",
-          "category": "security",
-          "vendor": "Major Web Browsers",
-          "product": "Web Browsers CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-58967",
-          "source": "Browser CVE",
-          "published": "2026-12-01T20:19:10+00:00"
-        },
-        {
-          "title": "CVE-2026-58952",
-          "version": "",
-          "summary": "<p><strong>Vendors:</strong> google</p>\n<hr />\n<p>In onDownloadComplete of CarrierKeyDownloadManager.java, there is a possible denial of service due to an uncaught exception. This could lead to remote denial of service with no additional execution privileges needed. User interaction is not needed for exploitation.</p>",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58952",
-          "category": "security",
-          "vendor": "Major Web Browsers",
-          "product": "Web Browsers CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-58952",
-          "source": "Browser CVE",
-          "published": "2026-12-01T20:19:10+00:00"
+          "published": "2026-12-02T05:18:42+00:00"
         },
         {
           "title": "[HIGH 8.1] CVE-2026-58950",
@@ -1632,7 +2120,7 @@
           "cvss": "8.1",
           "cve": "CVE-2026-58950",
           "source": "Browser CVE",
-          "published": "2026-12-01T20:19:10+00:00"
+          "published": "2026-12-02T05:18:42+00:00"
         },
         {
           "title": "[HIGH 8.4] CVE-2026-58948",
@@ -1646,7 +2134,7 @@
           "cvss": "8.4",
           "cve": "CVE-2026-58948",
           "source": "Browser CVE",
-          "published": "2026-12-01T20:19:10+00:00"
+          "published": "2026-12-02T05:18:41+00:00"
         },
         {
           "title": "[HIGH 8.4] CVE-2026-58947",
@@ -1660,7 +2148,7 @@
           "cvss": "8.4",
           "cve": "CVE-2026-58947",
           "source": "Browser CVE",
-          "published": "2026-12-01T20:19:09+00:00"
+          "published": "2026-12-02T05:18:41+00:00"
         },
         {
           "title": "[HIGH 8.4] CVE-2026-58940",
@@ -1674,7 +2162,7 @@
           "cvss": "8.4",
           "cve": "CVE-2026-58940",
           "source": "Browser CVE",
-          "published": "2026-12-01T20:19:09+00:00"
+          "published": "2026-12-02T05:18:41+00:00"
         },
         {
           "title": "[HIGH 8.4] CVE-2026-58939",
@@ -1688,7 +2176,7 @@
           "cvss": "8.4",
           "cve": "CVE-2026-58939",
           "source": "Browser CVE",
-          "published": "2026-12-01T20:19:09+00:00"
+          "published": "2026-12-02T05:18:41+00:00"
         },
         {
           "title": "[HIGH 8.4] CVE-2026-58932",
@@ -1702,7 +2190,7 @@
           "cvss": "8.4",
           "cve": "CVE-2026-58932",
           "source": "Browser CVE",
-          "published": "2026-12-01T20:19:09+00:00"
+          "published": "2026-12-02T05:18:41+00:00"
         },
         {
           "title": "[HIGH 8.4] CVE-2026-58931",
@@ -1716,7 +2204,7 @@
           "cvss": "8.4",
           "cve": "CVE-2026-58931",
           "source": "Browser CVE",
-          "published": "2026-12-01T20:19:09+00:00"
+          "published": "2026-12-02T05:18:41+00:00"
         },
         {
           "title": "[CRITICAL 9.8] CVE-2026-58897",
@@ -1730,7 +2218,7 @@
           "cvss": "9.8",
           "cve": "CVE-2026-58897",
           "source": "Browser CVE",
-          "published": "2026-12-01T20:19:09+00:00"
+          "published": "2026-12-02T05:18:40+00:00"
         },
         {
           "title": "[CRITICAL 9.8] CVE-2026-58896",
@@ -1744,54 +2232,12 @@
           "cvss": "9.8",
           "cve": "CVE-2026-58896",
           "source": "Browser CVE",
-          "published": "2026-12-01T20:19:09+00:00"
-        },
-        {
-          "title": "CVE-2026-58891",
-          "version": "",
-          "summary": "<p><strong>Vendors:</strong> google</p>\n<hr />\n<p>In multiple locations, there is a possible denial of service due to a precondition check failure. This could lead to local denial of service with no additional execution privileges needed. User interaction is not needed for exploitation.</p>",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58891",
-          "category": "security",
-          "vendor": "Major Web Browsers",
-          "product": "Web Browsers CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-58891",
-          "source": "Browser CVE",
-          "published": "2026-12-01T20:19:09+00:00"
-        },
-        {
-          "title": "CVE-2026-58890",
-          "version": "",
-          "summary": "<p><strong>Vendors:</strong> google</p>\n<hr />\n<p>In ptksa_cache_expire of ptksa_cache.c, there is a possible use-after-free due to a logic error in the code. This could lead to remote denial of service with no additional execution privileges needed. User interaction is not needed for exploitation.</p>",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58890",
-          "category": "security",
-          "vendor": "Major Web Browsers",
-          "product": "Web Browsers CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-58890",
-          "source": "Browser CVE",
-          "published": "2026-12-01T20:19:09+00:00"
-        },
-        {
-          "title": "CVE-2026-58889",
-          "version": "",
-          "summary": "<p><strong>Vendors:</strong> google</p>\n<hr />\n<p>In sae_pk_set_password of sae_pk.c, there is a possible out-of-bounds write due to a missing bounds check. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.</p>",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58889",
-          "category": "security",
-          "vendor": "Major Web Browsers",
-          "product": "Web Browsers CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-58889",
-          "source": "Browser CVE",
-          "published": "2026-12-01T20:19:09+00:00"
+          "published": "2026-12-02T05:18:40+00:00"
         },
         {
           "title": "[CRITICAL 9.8] CVE-2026-58888",
           "version": "",
-          "summary": "<p><strong>CVSS:</strong> 9.8 CRITICAL<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> google<br />\n<strong>Weaknesses:</strong> CWE-693, CWE-416</p>\n<hr />\n<p>In wpa_bss_update of bss.c, there is a possible use-after-free due to a logic error in the code. This could lead to remote escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.</p>",
+          "summary": "<p><strong>CVSS:</strong> 9.8 CRITICAL<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> google<br />\n<strong>Weaknesses:</strong> CWE-416, CWE-693</p>\n<hr />\n<p>In wpa_bss_update of bss.c, there is a possible use-after-free due to a logic error in the code. This could lead to remote escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.</p>",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58888",
           "category": "security",
           "vendor": "Major Web Browsers",
@@ -1800,7 +2246,7 @@
           "cvss": "9.8",
           "cve": "CVE-2026-58888",
           "source": "Browser CVE",
-          "published": "2026-12-01T20:19:08+00:00"
+          "published": "2026-12-02T05:18:40+00:00"
         },
         {
           "title": "[HIGH 8.4] CVE-2026-58887",
@@ -1814,7 +2260,7 @@
           "cvss": "8.4",
           "cve": "CVE-2026-58887",
           "source": "Browser CVE",
-          "published": "2026-12-01T20:19:08+00:00"
+          "published": "2026-12-02T05:18:40+00:00"
         },
         {
           "title": "[HIGH 7.8] CVE-2026-58864",
@@ -1828,21 +2274,7 @@
           "cvss": "7.8",
           "cve": "CVE-2026-58864",
           "source": "Browser CVE",
-          "published": "2026-12-01T20:19:08+00:00"
-        },
-        {
-          "title": "CVE-2026-58863",
-          "version": "",
-          "summary": "<p><strong>Vendors:</strong> google</p>\n<hr />\n<p>In requestLoadAllAdnLike of AdnRecordCache.java, there is a possible denial of service due to a logic error in the code. This could lead to local denial of service with no additional execution privileges needed. User interaction is not needed for exploitation.</p>",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58863",
-          "category": "security",
-          "vendor": "Major Web Browsers",
-          "product": "Web Browsers CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-58863",
-          "source": "Browser CVE",
-          "published": "2026-12-01T20:19:08+00:00"
+          "published": "2026-12-02T05:18:40+00:00"
         },
         {
           "title": "[MEDIUM 6.7] CVE-2026-58862",
@@ -1856,7 +2288,7 @@
           "cvss": "6.7",
           "cve": "CVE-2026-58862",
           "source": "Browser CVE",
-          "published": "2026-12-01T20:19:08+00:00"
+          "published": "2026-12-02T05:18:39+00:00"
         },
         {
           "title": "CVE-2026-58861",
@@ -1870,7 +2302,7 @@
           "cvss": "",
           "cve": "CVE-2026-58861",
           "source": "Browser CVE",
-          "published": "2026-12-01T20:19:08+00:00"
+          "published": "2026-12-02T05:18:39+00:00"
         },
         {
           "title": "[HIGH 8.4] CVE-2026-58858",
@@ -1884,21 +2316,7 @@
           "cvss": "8.4",
           "cve": "CVE-2026-58858",
           "source": "Browser CVE",
-          "published": "2026-12-01T20:19:08+00:00"
-        },
-        {
-          "title": "CVE-2026-58855",
-          "version": "",
-          "summary": "<p><strong>Vendors:</strong> google</p>\n<hr />\n<p>In getLaunchOptions of RemoteViews.java, there is a possible permission bypass due to a confused deputy. This could lead to local information disclosure with no additional execution privileges needed. User interaction is not needed for exploitation.</p>",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58855",
-          "category": "security",
-          "vendor": "Major Web Browsers",
-          "product": "Web Browsers CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-58855",
-          "source": "Browser CVE",
-          "published": "2026-12-01T20:19:08+00:00"
+          "published": "2026-12-02T05:18:39+00:00"
         },
         {
           "title": "[HIGH 8.4] CVE-2026-58852",
@@ -1912,21 +2330,7 @@
           "cvss": "8.4",
           "cve": "CVE-2026-58852",
           "source": "Browser CVE",
-          "published": "2026-12-01T20:19:08+00:00"
-        },
-        {
-          "title": "CVE-2026-58851",
-          "version": "",
-          "summary": "<p><strong>Vendors:</strong> google</p>\n<hr />\n<p>In isTargetSdkLessThanROrPrivileged of WifiServiceImpl.java, there is a possible permission bypass due to a confused deputy. This could lead to local information disclosure with no additional execution privileges needed. User interaction is not needed for exploitation.</p>",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58851",
-          "category": "security",
-          "vendor": "Major Web Browsers",
-          "product": "Web Browsers CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-58851",
-          "source": "Browser CVE",
-          "published": "2026-12-01T20:19:07+00:00"
+          "published": "2026-12-02T05:18:39+00:00"
         },
         {
           "title": "[HIGH 8.4] CVE-2026-58850",
@@ -1940,7 +2344,7 @@
           "cvss": "8.4",
           "cve": "CVE-2026-58850",
           "source": "Browser CVE",
-          "published": "2026-12-01T20:19:07+00:00"
+          "published": "2026-12-02T05:18:39+00:00"
         },
         {
           "title": "[HIGH 8.4] CVE-2026-58849",
@@ -1954,77 +2358,7 @@
           "cvss": "8.4",
           "cve": "CVE-2026-58849",
           "source": "Browser CVE",
-          "published": "2026-12-01T20:19:07+00:00"
-        },
-        {
-          "title": "CVE-2026-58843",
-          "version": "",
-          "summary": "<p><strong>Vendors:</strong> google</p>\n<hr />\n<p>In parseRecursively of cppbor_parse.cpp, there is a possible denial of service due to an incorrect bounds check. This could lead to local denial of service with System execution privileges needed. User interaction is not needed for exploitation.</p>",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58843",
-          "category": "security",
-          "vendor": "Major Web Browsers",
-          "product": "Web Browsers CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-58843",
-          "source": "Browser CVE",
-          "published": "2026-12-01T20:19:07+00:00"
-        },
-        {
-          "title": "CVE-2026-58842",
-          "version": "",
-          "summary": "<p><strong>Vendors:</strong> google</p>\n<hr />\n<p>In parseRecursively of cppbor_parse.cpp, there is a possible denial of service due to improper input validation. This could lead to local denial of service with no additional execution privileges needed. User interaction is not needed for exploitation.</p>",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58842",
-          "category": "security",
-          "vendor": "Major Web Browsers",
-          "product": "Web Browsers CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-58842",
-          "source": "Browser CVE",
-          "published": "2026-12-01T20:19:07+00:00"
-        },
-        {
-          "title": "CVE-2026-58840",
-          "version": "",
-          "summary": "<p><strong>Vendors:</strong> google</p>\n<hr />\n<p>In validate_camera_metadata_structure of camera_metadata.c, there is a possible out-of-bounds write due to an integer overflow. This could lead to local denial of service with no additional execution privileges needed. User interaction is not needed for exploitation.</p>",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58840",
-          "category": "security",
-          "vendor": "Major Web Browsers",
-          "product": "Web Browsers CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-58840",
-          "source": "Browser CVE",
-          "published": "2026-12-01T20:19:07+00:00"
-        },
-        {
-          "title": "CVE-2026-58833",
-          "version": "",
-          "summary": "<p><strong>Vendors:</strong> google</p>\n<hr />\n<p>In multiple locations, there is a possible permission bypass due to a confused deputy. This could lead to local denial of service with no additional execution privileges needed. User interaction is not needed for exploitation.</p>",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58833",
-          "category": "security",
-          "vendor": "Major Web Browsers",
-          "product": "Web Browsers CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-58833",
-          "source": "Browser CVE",
-          "published": "2026-12-01T20:19:07+00:00"
-        },
-        {
-          "title": "CVE-2026-58832",
-          "version": "",
-          "summary": "<p><strong>Vendors:</strong> google</p>\n<hr />\n<p>In multiple locations, there is a possible denial of service due to improper input validation. This could lead to local denial of service with no additional execution privileges needed. User interaction is not needed for exploitation.</p>",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58832",
-          "category": "security",
-          "vendor": "Major Web Browsers",
-          "product": "Web Browsers CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-58832",
-          "source": "Browser CVE",
-          "published": "2026-12-01T20:19:07+00:00"
+          "published": "2026-12-02T05:18:38+00:00"
         },
         {
           "title": "[CRITICAL 9.8] CVE-2026-58831",
@@ -2038,7 +2372,7 @@
           "cvss": "9.8",
           "cve": "CVE-2026-58831",
           "source": "Browser CVE",
-          "published": "2026-12-01T20:19:07+00:00"
+          "published": "2026-12-02T05:18:38+00:00"
         },
         {
           "title": "[HIGH 8.4] CVE-2026-58830",
@@ -2052,7 +2386,7 @@
           "cvss": "8.4",
           "cve": "CVE-2026-58830",
           "source": "Browser CVE",
-          "published": "2026-12-01T20:19:06+00:00"
+          "published": "2026-12-02T05:18:38+00:00"
         },
         {
           "title": "[HIGH 7.8] CVE-2026-58819",
@@ -2066,7 +2400,7 @@
           "cvss": "7.8",
           "cve": "CVE-2026-58819",
           "source": "Browser CVE",
-          "published": "2026-12-01T20:19:06+00:00"
+          "published": "2026-12-02T05:18:38+00:00"
         },
         {
           "title": "[HIGH 7.8] CVE-2026-58818",
@@ -2080,21 +2414,7 @@
           "cvss": "7.8",
           "cve": "CVE-2026-58818",
           "source": "Browser CVE",
-          "published": "2026-12-01T20:19:06+00:00"
-        },
-        {
-          "title": "CVE-2026-58816",
-          "version": "",
-          "summary": "<p><strong>Vendors:</strong> google</p>\n<hr />\n<p>In setSimOperatorNameForPhone of TelephonyManager.java, there is a possible denial of service due to improper input validation. This could lead to physical denial of service with no additional execution privileges needed. User interaction is not needed for exploitation.</p>",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58816",
-          "category": "security",
-          "vendor": "Major Web Browsers",
-          "product": "Web Browsers CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-58816",
-          "source": "Browser CVE",
-          "published": "2026-12-01T20:19:06+00:00"
+          "published": "2026-12-02T05:18:38+00:00"
         },
         {
           "title": "[HIGH 8.4] CVE-2026-55296",
@@ -2108,21 +2428,7 @@
           "cvss": "8.4",
           "cve": "CVE-2026-55296",
           "source": "Browser CVE",
-          "published": "2026-12-01T20:19:05+00:00"
-        },
-        {
-          "title": "CVE-2026-55295",
-          "version": "",
-          "summary": "<p><strong>Vendors:</strong> google</p>\n<hr />\n<p>In multiple locations, there is a possible denial of service due to a confused deputy. This could lead to local denial of service with no additional execution privileges needed. User interaction is not needed for exploitation.</p>",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-55295",
-          "category": "security",
-          "vendor": "Major Web Browsers",
-          "product": "Web Browsers CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-55295",
-          "source": "Browser CVE",
-          "published": "2026-12-01T20:19:05+00:00"
+          "published": "2026-12-02T05:18:37+00:00"
         },
         {
           "title": "[HIGH 8.4] CVE-2026-55293",
@@ -2136,7 +2442,7 @@
           "cvss": "8.4",
           "cve": "CVE-2026-55293",
           "source": "Browser CVE",
-          "published": "2026-12-01T20:19:05+00:00"
+          "published": "2026-12-02T05:18:37+00:00"
         },
         {
           "title": "[HIGH 8.4] CVE-2026-55291",
@@ -2150,7 +2456,7 @@
           "cvss": "8.4",
           "cve": "CVE-2026-55291",
           "source": "Browser CVE",
-          "published": "2026-12-01T20:19:05+00:00"
+          "published": "2026-12-02T05:18:37+00:00"
         },
         {
           "title": "[HIGH 8.4] CVE-2026-55267",
@@ -2164,7 +2470,49 @@
           "cvss": "8.4",
           "cve": "CVE-2026-55267",
           "source": "Browser CVE",
-          "published": "2026-12-01T20:19:04+00:00"
+          "published": "2026-12-02T05:18:37+00:00"
+        },
+        {
+          "title": "[CRITICAL 9.8] CVE-2026-49929",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 9.8 CRITICAL<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> google<br />\n<strong>Weaknesses:</strong> CWE-119, CWE-787</p>\n<hr />\n<p>In hostapd_process_ml_assoc_req of ieee802_11_eht.c, there is a possible out-of-bounds write due to an incorrect bounds check. This could lead to remote escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49929",
+          "category": "security",
+          "vendor": "Major Web Browsers",
+          "product": "Web Browsers CVE",
+          "severity": "CRITICAL",
+          "cvss": "9.8",
+          "cve": "CVE-2026-49929",
+          "source": "Browser CVE",
+          "published": "2026-12-02T05:18:37+00:00"
+        },
+        {
+          "title": "[HIGH 8.8] CVE-2026-49928",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 8.8 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> google<br />\n<strong>Weaknesses:</strong> CWE-190</p>\n<hr />\n<p>In multiple locations, there is a possible out-of-bounds write due to an integer overflow. This could lead to remote (proximal/adjacent) code execution with no additional execution privileges needed. User interaction is not needed for exploitation.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49928",
+          "category": "security",
+          "vendor": "Major Web Browsers",
+          "product": "Web Browsers CVE",
+          "severity": "HIGH",
+          "cvss": "8.8",
+          "cve": "CVE-2026-49928",
+          "source": "Browser CVE",
+          "published": "2026-12-02T05:18:36+00:00"
+        },
+        {
+          "title": "[HIGH 8.4] CVE-2026-45530",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 8.4 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> google<br />\n<strong>Weaknesses:</strong> CWE-20</p>\n<hr />\n<p>In ParseManifest of apex_manifest.cpp, there is a possible permission bypass due to improper input validation. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45530",
+          "category": "security",
+          "vendor": "Major Web Browsers",
+          "product": "Web Browsers CVE",
+          "severity": "HIGH",
+          "cvss": "8.4",
+          "cve": "CVE-2026-45530",
+          "source": "Browser CVE",
+          "published": "2026-12-02T05:18:36+00:00"
         },
         {
           "title": "[MEDIUM 6.5] CVE-2021-21983",
@@ -2503,20 +2851,6 @@
           "published": "2026-11-30T15:36:01+00:00"
         },
         {
-          "title": "[HIGH 7.5] CVE-2026-123905",
-          "version": "",
-          "summary": "<p><strong>CVSS:</strong> 7.5 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H<br />\n<strong>Vendors:</strong> vmware<br />\n<strong>Weaknesses:</strong> CWE-400</p>\n<hr />\n<p>VMware vCenter contains multiple denial-of-service vulnerabilities in the VMware Directory Service. Broadcom has evaluated the severity of these issues to be in the Important severity range with a maximum CVSSv3 base score of 7.5.\nAffected versions:\nVMware vCenter Server 9.1.x.x: fixed in 9.1.2\nVMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300\nVMware vCenter Server 8.0: fixed in 8.0 U3m\nVMware Cloud Foundation 5.x: fixed in 5.2.5\nVMware Telco Cloud Platform 3.0: fixed in KB463501\nVMware Telco Cloud Platform 4.x: fixed in KB463501\nVMware Telco Cloud Platform 5.0.x: fixed in KB463501\nVMware Telco Cloud Platform 5.1.x: fixed in KB463501\nVMware Telco Cloud Platform 5.2: fixed in KB463501\nVMware Telco Cloud Infrastructure 3.0: fixed in KB463501</p>",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123905",
-          "category": "security",
-          "vendor": "Broadcom",
-          "product": "VMware CVE",
-          "severity": "HIGH",
-          "cvss": "7.5",
-          "cve": "CVE-2026-123905",
-          "source": "VMware CVE",
-          "published": "2026-11-30T15:36:01+00:00"
-        },
-        {
           "title": "[HIGH 7.5] CVE-2026-123904",
           "version": "",
           "summary": "<p><strong>CVSS:</strong> 7.5 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> vmware<br />\n<strong>Weaknesses:</strong> CWE-22</p>\n<hr />\n<p>VMware vCenter contains an arbitrary file write vulnerability while processing certain archives. Broadcom has evaluated the severity of this issue to be in the Important severity range with a maximum CVSSv3 base score of 7.5.\nAffected versions:\nVMware vCenter Server 9.1.x.x: fixed in 9.1.2\nVMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300\nVMware vCenter Server 8.0: fixed in 8.0 U3m\nVMware Cloud Foundation 5.x: fixed in 5.2.5\nVMware Telco Cloud Platform 3.0: fixed in KB463501\nVMware Telco Cloud Platform 4.x: fixed in KB463501\nVMware Telco Cloud Platform 5.0.x: fixed in KB463501\nVMware Telco Cloud Platform 5.1.x: fixed in KB463501\nVMware Telco Cloud Platform 5.2: fixed in KB463501\nVMware Telco Cloud Infrastructure 3.0: fixed in KB463501</p>",
@@ -2557,20 +2891,6 @@
           "cve": "CVE-2026-62840",
           "source": "Microsoft CVE",
           "published": "2026-11-27T09:10:39+00:00"
-        },
-        {
-          "title": "CVE-2026-112732 Microsoft Office Visio Remote Code Execution Vulnerability",
-          "version": "",
-          "summary": "Information published. This CVE was addressed by updates that were released in November 2026, but the CVE was inadvertently omitted from the November 2026 Security Updates. This is an informational change only. Customers who have already installed the November 2026 updates do not need to take any further action.",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-112732",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-112732",
-          "source": "Microsoft CVE",
-          "published": "2026-11-24T16:00:00+00:00"
         },
         {
           "title": "CVE-2026-69291 Windows Volume Manager Extension Driver Remote Code Execution Vulnerability",
@@ -2767,20 +3087,6 @@
           "cve": "CVE-2026-123891",
           "source": "VMware CVE",
           "published": "2026-11-23T15:41:07+00:00"
-        },
-        {
-          "title": "[CRITICAL 9.8] CVE-2026-123890",
-          "version": "",
-          "summary": "<p><strong>CVSS:</strong> 9.8 CRITICAL<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> vmware<br />\n<strong>Weaknesses:</strong> CWE-288</p>\n<hr />\n<p>VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service.\nAffected versions: 9.1.x (fixed in 9.1.1.0200); 9.0.x (fixed in 9.0.2.0200); 8.0 (fixed in 8.0 U3m); 5.x (fixed in 5.2.5).\nTelco Cloud Platform 3.0, 4.x, 5.0.x, 5.1.x, 5.2 and Telco Cloud Infrastructure 3.0 are also affected (see KB463116).</p>",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123890",
-          "category": "security",
-          "vendor": "Broadcom",
-          "product": "VMware CVE",
-          "severity": "CRITICAL",
-          "cvss": "9.8",
-          "cve": "CVE-2026-123890",
-          "source": "VMware CVE",
-          "published": "2026-11-21T05:18:10+00:00"
         },
         {
           "title": "Chromium: CVE-2024-7533 Use after free in Sharing",
@@ -15171,306 +15477,68 @@
           "cve": "CVE-2026-119990",
           "source": "Microsoft CVE",
           "published": "2026-11-10T16:00:00+00:00"
-        },
-        {
-          "title": "CVE-2026-120782 Visual Studio Code Security Feature Bypass Vulnerability",
-          "version": "",
-          "summary": "<p>Improper control of generation of code ('code injection') in Visual Studio Code allows an unauthorized attacker to bypass a security feature locally.</p>",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-120782",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-120782",
-          "source": "Microsoft CVE",
-          "published": "2026-11-10T16:00:00+00:00"
-        },
-        {
-          "title": "CVE-2026-80094 Remote Desktop Gateway Service Elevation of Privilege Vulnerability",
-          "version": "",
-          "summary": "<p>Use after free in Remote Desktop Gateway Service allows an authorized attacker to elevate privileges over a network.</p>",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-80094",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-80094",
-          "source": "Microsoft CVE",
-          "published": "2026-11-10T16:00:00+00:00"
-        },
-        {
-          "title": "CVE-2026-122984 Windows Universal Disk Format File System Driver (UDFS) Elevation of Privilege Vulnerability",
-          "version": "",
-          "summary": "<p>Heap-based buffer overflow in Windows Universal Disk Format File System Driver (UDFS) allows an authorized attacker to elevate privileges locally.</p>",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122984",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-122984",
-          "source": "Microsoft CVE",
-          "published": "2026-11-10T16:00:00+00:00"
-        },
-        {
-          "title": "CVE-2026-124224 PowerShell Elevation of Privilege Vulnerability",
-          "version": "",
-          "summary": "<p>Improper link resolution before file access ('link following') in Windows PowerShell allows an authorized attacker to elevate privileges locally.</p>",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124224",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-124224",
-          "source": "Microsoft CVE",
-          "published": "2026-11-10T16:00:00+00:00"
-        },
-        {
-          "title": "CVE-2026-124225 Windows PowerShell Remote Code Execution Vulnerability",
-          "version": "",
-          "summary": "Improper control of generation of code ('code injection') in Windows PowerShell allows an unauthorized attacker to execute code locally.",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124225",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-124225",
-          "source": "Microsoft CVE",
-          "published": "2026-11-10T16:00:00+00:00"
-        },
-        {
-          "title": "CVE-2026-124226 Microsoft PowerShell Security Feature Bypass Vulnerability",
-          "version": "",
-          "summary": "<p>Execution with unnecessary privileges in Windows PowerShell allows an authorized attacker to bypass a security feature locally.</p>",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124226",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-124226",
-          "source": "Microsoft CVE",
-          "published": "2026-11-10T16:00:00+00:00"
-        },
-        {
-          "title": "CVE-2026-125135 HID Parser Library Elevation of Privilege Vulnerability",
-          "version": "",
-          "summary": "<p>Out-of-bounds read in HID Parser Library allows an unauthorized attacker to elevate privileges with a physical attack.</p>",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125135",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-125135",
-          "source": "Microsoft CVE",
-          "published": "2026-11-10T16:00:00+00:00"
-        },
-        {
-          "title": "CVE-2026-125136 Windows Network Connected Devices Auto-Setup Service Remote Code Execution Vulnerability",
-          "version": "",
-          "summary": "<p>Heap-based buffer overflow in Windows Network Connected Devices Auto-Setup Service allows an unauthorized attacker to execute code over an adjacent network.</p>",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125136",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-125136",
-          "source": "Microsoft CVE",
-          "published": "2026-11-10T16:00:00+00:00"
-        },
-        {
-          "title": "CVE-2026-125137 Windows Graphics Kernel Elevation of Privilege Vulnerability",
-          "version": "",
-          "summary": "<p>Heap-based buffer overflow in Windows Graphics Kernel allows an authorized attacker to elevate privileges locally.</p>",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125137",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-125137",
-          "source": "Microsoft CVE",
-          "published": "2026-11-10T16:00:00+00:00"
-        },
-        {
-          "title": "ADV990001 Latest Servicing Stack Updates",
-          "version": "",
-          "summary": "Advisory updated to announce new versions of Servicing Stack Updates are available.  Please see the FAQ for details.",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/ADV990001",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Microsoft CVE",
-          "published": "2026-11-10T16:00:00+00:00"
-        },
-        {
-          "title": "CVE-2026-118149 Microsoft Exchange Server Remote Code Execution Vulnerability",
-          "version": "",
-          "summary": "<p>Improper control of generation of code ('code injection') in Microsoft Exchange Server allows an authorized attacker to execute code over a network.</p>",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118149",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-118149",
-          "source": "Microsoft CVE",
-          "published": "2026-11-10T16:00:00+00:00"
-        },
-        {
-          "title": "CVE-2026-118150 Microsoft Exchange Server Elevation of Privilege Vulnerability",
-          "version": "",
-          "summary": "<p>Authorization bypass through user-controlled key in Microsoft Exchange Server allows an authorized attacker to elevate privileges over a network.</p>",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118150",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-118150",
-          "source": "Microsoft CVE",
-          "published": "2026-11-10T16:00:00+00:00"
-        },
-        {
-          "title": "CVE-2026-118151 Microsoft Exchange Server Elevation of Privilege Vulnerability",
-          "version": "",
-          "summary": "<p>External control of file name or path in Microsoft Exchange Server allows an authorized attacker to elevate privileges over a network.</p>",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118151",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-118151",
-          "source": "Microsoft CVE",
-          "published": "2026-11-10T16:00:00+00:00"
-        },
-        {
-          "title": "CVE-2026-118152 Microsoft Exchange Server Spoofing Vulnerability",
-          "version": "",
-          "summary": "<p>Cross-site request forgery (csrf) in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.</p>",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118152",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-118152",
-          "source": "Microsoft CVE",
-          "published": "2026-11-10T16:00:00+00:00"
-        },
-        {
-          "title": "CVE-2026-118153 Microsoft Exchange Server Denial of Service Vulnerability",
-          "version": "",
-          "summary": "<p>Inefficient algorithmic complexity in Microsoft Exchange Server allows an unauthorized attacker to deny service over a network.</p>",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118153",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-118153",
-          "source": "Microsoft CVE",
-          "published": "2026-11-10T16:00:00+00:00"
-        },
-        {
-          "title": "CVE-2026-118154 Microsoft Exchange Server Elevation of Privilege Vulnerability",
-          "version": "",
-          "summary": "<p>Reliance on untrusted inputs in a security decision in Microsoft Exchange Server allows an authorized attacker to elevate privileges over a network.</p>",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118154",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-118154",
-          "source": "Microsoft CVE",
-          "published": "2026-11-10T16:00:00+00:00"
-        },
-        {
-          "title": "CVE-2026-118157 Microsoft Exchange Server Elevation of Privilege Vulnerability",
-          "version": "",
-          "summary": "<p>Weak authentication in Microsoft Exchange Server allows an authorized attacker to elevate privileges over a network.</p>",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118157",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-118157",
-          "source": "Microsoft CVE",
-          "published": "2026-11-10T16:00:00+00:00"
-        },
-        {
-          "title": "CVE-2026-118207 Microsoft Exchange Server Remote Code Execution Vulnerability",
-          "version": "",
-          "summary": "<p>Improper input validation in Microsoft Exchange Server allows an authorized attacker to execute code over a network.</p>",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118207",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-118207",
-          "source": "Microsoft CVE",
-          "published": "2026-11-10T16:00:00+00:00"
-        },
-        {
-          "title": "CVE-2026-118208 Microsoft Exchange Server Spoofing Vulnerability",
-          "version": "",
-          "summary": "<p>Improper access control in Microsoft Exchange Server allows an authorized attacker to perform spoofing over a network.</p>",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118208",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-118208",
-          "source": "Microsoft CVE",
-          "published": "2026-11-10T16:00:00+00:00"
-        },
-        {
-          "title": "CVE-2026-118739 Windows DHCP Client Denial of Service Vulnerability",
-          "version": "",
-          "summary": "<p>Missing release of memory after effective lifetime in Windows DHCP Client allows an unauthorized attacker to deny service over an adjacent network.</p>",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118739",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-118739",
-          "source": "Microsoft CVE",
-          "published": "2026-11-10T16:00:00+00:00"
-        },
-        {
-          "title": "CVE-2026-84010 Microsoft SQL Server Elevation of Privilege Vulnerability",
-          "version": "",
-          "summary": "<p>Exposed dangerous method or function in SQL Server allows an authorized attacker to elevate privileges over a network.</p>",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-84010",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-84010",
-          "source": "Microsoft CVE",
-          "published": "2026-11-10T16:00:00+00:00"
         }
       ]
     },
     "releases": {
       "title": "Product Releases & Updates",
       "items": [
+        {
+          "title": "GoogleChrome",
+          "version": "159.0.8154.59",
+          "summary": "",
+          "url": "https://community.chocolatey.org/packages/GoogleChrome/159.0.8154.59",
+          "category": "releases",
+          "vendor": "Chocolatey",
+          "product": "GoogleChrome",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Chocolatey Packages",
+          "published": "2026-12-03T00:13:46+00:00"
+        },
+        {
+          "title": "vscode",
+          "version": "1.149.0",
+          "summary": "Visual Studio Code",
+          "url": "https://community.chocolatey.org/packages/vscode/1.149.0",
+          "category": "releases",
+          "vendor": "Chocolatey",
+          "product": "vscode",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Chocolatey Packages",
+          "published": "2026-12-02T18:19:11+00:00"
+        },
+        {
+          "title": "Firefox",
+          "version": "161.0.1",
+          "summary": "Bringing together all kinds of awesomeness to make browsing better for you",
+          "url": "https://community.chocolatey.org/packages/Firefox/161.0.1",
+          "category": "releases",
+          "vendor": "Chocolatey",
+          "product": "Firefox",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Chocolatey Packages",
+          "published": "2026-12-02T18:12:00+00:00"
+        },
+        {
+          "title": "Proxmox Datacenter Manager 1.2 released!",
+          "version": "",
+          "summary": "<div class=\"bbWrapper\">We are happy to announce the release of Proxmox Datacenter Manager 1.2!<br />\n<br />\nWith this release, Proxmox Datacenter Manager covers many more of the day-to-day tasks you need across multiple clusters, all from a single central interface. Version 1.2 adds remote folders with granular permissions, direct VM and container consoles, bulk guest actions, centralized APT update logs, and Ceph maintenance controls.<br />\n<br />\nProxmox Datacenter Manager 1.2 is based on Debian 13.8 &quot;Trixie&quot;, uses Linux kernel 7.0 as...<br />\n<br />\n<a class=\"link link--internal\" href=\"https://forum.proxmox.com/threads/proxmox-datacenter-manager-1-2-released.187923/\">Read more</a></div>",
+          "url": "https://forum.proxmox.com/threads/proxmox-datacenter-manager-1-2-released.187923/",
+          "category": "releases",
+          "vendor": "Proxmox",
+          "product": "Proxmox",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Proxmox Updates",
+          "published": "2026-12-02T14:03:53+00:00"
+        },
         {
           "title": "What's new in Azure Virtual Desktop? - Azure - Azure Virtual Desktop",
           "version": "",
@@ -15484,6 +15552,20 @@
           "cve": "",
           "source": "Microsoft FSLogix",
           "published": "2026-12-02T01:01:00+00:00"
+        },
+        {
+          "title": "OneDrive stops picking up SharePoint changes in Windows Server 2025 RemoteApp sessions with FSLogix - Microsoft Q&A",
+          "version": "",
+          "summary": "The FSLogix 26.08 release notes list several OneDrive-related fixes, which shows this area changed in that release. Microsoft references: OneDrive sync app on virtual desktops: https://learn.microsoft.com/sharepoint/sync-vdi-support OneDrive with a RemoteApp in Azure Virtual Desktop:.",
+          "url": "https://learn.microsoft.com/en-us/answers/questions/6088714/onedrive-stops-picking-up-sharepoint-changes-in-wi",
+          "category": "releases",
+          "vendor": "Microsoft",
+          "product": "FSLogix",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Microsoft FSLogix",
+          "published": "2026-12-02T00:04:05+00:00"
         },
         {
           "title": "New - Citrix Workspace app for Windows CR 2701 Technical Preview",
@@ -15512,6 +15594,20 @@
           "cve": "",
           "source": "Citrix Tools",
           "published": "2026-12-01T05:00:00+00:00"
+        },
+        {
+          "title": "New - Citrix VDA Cleanup Utility Tool",
+          "version": "",
+          "summary": "New downloads are available for Tools and Utilities",
+          "url": "http://www.citrix.com/downloads/citrix-tools/citrixtoolspage/CitrixVDACleanupUtilityTool.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Citrix Tools",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix Tools",
+          "published": "2026-11-30T18:30:00+00:00"
         },
         {
           "title": "November 2026 Security Updates #5 for XCP-ng 8.3 LTS",
@@ -17295,7 +17391,7 @@
           "title": "New - Citrix Provisioning 2507 LTSR, Cumulative update 2",
           "version": "",
           "summary": "New downloads are available for Citrix Provisioning",
-          "url": "http://www.citrix.com/downloads/provisioning-services/product-software/provisioning-services-2507-ltsr-cu2.html",
+          "url": "http://www.citrix.com/downloads/provisioning-services/product-software/provisioning-services-25072.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "Provisioning Services",
@@ -17359,7 +17455,7 @@
           "cvss": "",
           "cve": "",
           "source": "Nutanix Product Updates",
-          "published": "2026-08-03T19:21:13+02:00"
+          "published": "2026-08-03T17:21:13+00:00"
         },
         {
           "title": "2026-08-03: New ESXi 8.0 patch (Update 2f) released!",
@@ -17992,20 +18088,6 @@
           "published": "2026-05-21T18:30:00+00:00"
         },
         {
-          "title": "New - Citrix VDA Cleanup Utility Tool",
-          "version": "",
-          "summary": "New downloads are available for Tools and Utilities",
-          "url": "http://www.citrix.com/downloads/citrix-tools/citrixtoolspage/CitrixVDACleanupUtilityTool.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Citrix Tools",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix Tools",
-          "published": "2026-05-21T18:30:00+00:00"
-        },
-        {
           "title": "New - Screen Sharing Viewer",
           "version": "",
           "summary": "New downloads are available for Tools and Utilities",
@@ -18076,20 +18158,6 @@
           "published": "2026-05-08T18:30:00+00:00"
         },
         {
-          "title": "New - Linux Virtual Delivery Agent 2402 LTSR, Cumulative Update 4",
-          "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
-          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/linux-vda-2402-ltsr-cu4.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Citrix DaaS",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix DaaS Local",
-          "published": "2026-05-08T04:00:00+00:00"
-        },
-        {
           "title": "New - Citrix Virtual Apps and Desktops 7 2402 LTSR, Cumulative Update 4 – All Editions",
           "version": "",
           "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
@@ -18150,6 +18218,20 @@
           "version": "",
           "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2402ltsr-cu4.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Citrix DaaS",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix DaaS Local",
+          "published": "2026-05-08T04:00:00+00:00"
+        },
+        {
+          "title": "New - Linux Virtual Delivery Agent 2402 LTSR, Cumulative Update 4",
+          "version": "",
+          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/linux-vda-2402-ltsr-cu4.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "Citrix DaaS",
@@ -18370,34 +18452,6 @@
           "published": "2026-04-24T18:30:00+00:00"
         },
         {
-          "title": "New - Citrix Virtual Apps and Desktops 7 2507 LTSR Update 2",
-          "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
-          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2507-Update2.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Citrix DaaS",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix DaaS Local",
-          "published": "2026-04-20T04:00:00+00:00"
-        },
-        {
-          "title": "New - Citrix Virtual Apps and Desktops 7 2511 Update 3",
-          "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
-          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2511-Update3.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Citrix DaaS",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix DaaS Local",
-          "published": "2026-04-20T04:00:00+00:00"
-        },
-        {
           "title": "New - Citrix Virtual Apps and Desktops 7 2507 LTSR CU1 Update 3",
           "version": "",
           "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
@@ -18458,6 +18512,34 @@
           "version": "",
           "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2203-CU7-Update3.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Citrix DaaS",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix DaaS Local",
+          "published": "2026-04-20T04:00:00+00:00"
+        },
+        {
+          "title": "New - Citrix Virtual Apps and Desktops 7 2507 LTSR Update 2",
+          "version": "",
+          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2507-Update2.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Citrix DaaS",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix DaaS Local",
+          "published": "2026-04-20T04:00:00+00:00"
+        },
+        {
+          "title": "New - Citrix Virtual Apps and Desktops 7 2511 Update 3",
+          "version": "",
+          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2511-Update3.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "Citrix DaaS",
@@ -18944,10 +19026,10 @@
           "published": "2026-03-05T16:00:00+00:00"
         },
         {
-          "title": "New - Citrix Workspace app for Linux - Platform Optimization SDK -2601",
+          "title": "New - Citrix Workspace app for Linux - Credential Insertion SDK - 2601",
           "version": "",
           "summary": "New downloads are available for Citrix Workspace app",
-          "url": "http://www.citrix.com/downloads/workspace-app/linux-sdks/linux-platform-optimization-sdk.html",
+          "url": "http://www.citrix.com/downloads/workspace-app/linux-sdks/linux-credential-insertion-sdk.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "Workspace App",
@@ -18958,10 +19040,10 @@
           "published": "2026-03-05T16:00:00+00:00"
         },
         {
-          "title": "New - Citrix Workspace app for Linux - Credential Insertion SDK - 2601",
+          "title": "New - Citrix Workspace app for Linux - Platform Optimization SDK -2601",
           "version": "",
           "summary": "New downloads are available for Citrix Workspace app",
-          "url": "http://www.citrix.com/downloads/workspace-app/linux-sdks/linux-credential-insertion-sdk.html",
+          "url": "http://www.citrix.com/downloads/workspace-app/linux-sdks/linux-platform-optimization-sdk.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "Workspace App",
@@ -19602,10 +19684,10 @@
           "published": "2025-12-14T16:00:00+00:00"
         },
         {
-          "title": "New - Citrix Workspace app for Linux - Platform Optimization SDK -2508.10",
+          "title": "New - Citrix Workspace app for Linux - Certificate Identity Declaration SDK -2508.10",
           "version": "",
           "summary": "New downloads are available for Citrix Workspace app",
-          "url": "http://www.citrix.com/downloads/workspace-app/linux-sdks/linux-platform-optimization-sdk2.html",
+          "url": "http://www.citrix.com/downloads/workspace-app/linux-sdks/linux-certificate-identity-declaration-sdk2.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "Workspace App",
@@ -19616,10 +19698,10 @@
           "published": "2025-12-12T18:30:00+00:00"
         },
         {
-          "title": "New - Citrix Workspace app for Linux - Certificate Identity Declaration SDK -2508.10",
+          "title": "New - Citrix Workspace app for Linux - Platform Optimization SDK -2508.10",
           "version": "",
           "summary": "New downloads are available for Citrix Workspace app",
-          "url": "http://www.citrix.com/downloads/workspace-app/linux-sdks/linux-certificate-identity-declaration-sdk2.html",
+          "url": "http://www.citrix.com/downloads/workspace-app/linux-sdks/linux-platform-optimization-sdk2.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "Workspace App",
@@ -19844,6 +19926,20 @@
     "cloud": {
       "title": "Cloud Platform Updates",
       "items": [
+        {
+          "title": "[In preview] Public Preview: Shared capacity in Azure Virtual Network routing appliance",
+          "version": "",
+          "summary": "Shared capacity\nfor Azure Virtual Network routing appliance is now available in public\npreview, enabling customers to share provisioned network bandwidth across\nmultiple routing appliances within the same Azure region. Instead of reserving\ndedicated bandw",
+          "url": "https://azure.microsoft.com/updates?id=582395",
+          "category": "cloud",
+          "vendor": "Microsoft",
+          "product": "Azure Tech Zone",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Azure Updates",
+          "published": "2026-12-02T17:19:07+00:00"
+        },
         {
           "title": "[Launched] Generally Available: Azure Database for MySQL Flexible Server in India South Central",
           "version": "",
@@ -20403,20 +20499,6 @@
           "cve": "",
           "source": "Azure Updates",
           "published": "2026-11-24T16:49:39+00:00"
-        },
-        {
-          "title": "[In preview] Public Preview: Native A2A passthrough for hosted agents in Foundry Agent Service",
-          "version": "",
-          "summary": "Bring your existing Agent2Agent (A2A) agents to Agent Service without a protocol conversion layer.Previously, Agent Service converted incoming A2A requests to the Responses protocol. With A2A passthrough, Agent Service forwards native A2A requests directl",
-          "url": "https://azure.microsoft.com/updates?id=581313",
-          "category": "cloud",
-          "vendor": "Microsoft",
-          "product": "Azure Tech Zone",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Azure Updates",
-          "published": "2026-11-24T16:48:25+00:00"
         },
         {
           "title": "[In preview] Public Preview: Azure Developer CLI extension for Azure Document Intelligence and Content Understanding in Foundry Tools",
@@ -26752,6 +26834,20 @@
       "title": "Product Blogs & Vendor News",
       "items": [
         {
+          "title": "Proxmox Datacenter Manager 1.2 streamlines multi-cluster operations with remote folders, guest consoles, and bulk actions",
+          "version": "",
+          "summary": "",
+          "url": "https://www.proxmox.com/en/about/company-details/press-releases/proxmox-datacenter-manager-1-2",
+          "category": "blogs",
+          "vendor": "Proxmox",
+          "product": "Proxmox",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Proxmox Press Releases",
+          "published": "2026-12-02T12:58:46+00:00"
+        },
+        {
           "title": "What is an agentic endpoint? A guide for IT leaders",
           "version": "",
           "summary": "What is an agentic endpoint? A guide for IT leaders",
@@ -29774,20 +29870,6 @@
           "cve": "",
           "source": "Omnissa Tech Zone Blogs",
           "published": "2025-12-03T12:48:20+00:00"
-        },
-        {
-          "title": "Horizon Cloud for OpenStack private clouds",
-          "version": "",
-          "summary": "Horizon Cloud for OpenStack private clouds",
-          "url": "https://www.omnissa.com/insights/blog/horizon-cloud-now-supports-openstack-based-infrastructure",
-          "category": "blogs",
-          "vendor": "Omnissa",
-          "product": "Tech Zone",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Omnissa Tech Zone Blogs",
-          "published": "2025-12-02T16:30:15+00:00"
         }
       ]
     }
