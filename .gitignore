@@ -1,0 +1,13 @@
+# Runtime data
+cache/
+
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs
+logs/
+*.log
