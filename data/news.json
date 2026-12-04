@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T18:39:18.741823+00:00",
-  "article_count": 5608,
+  "generated": "2026-12-04T18:54:15.695630+00:00",
+  "article_count": 5607,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -2988,7 +2988,7 @@
     {
       "title": "Prerequisites for FSLogix - FSLogix",
       "version": "",
-      "summary": "Prerequisites Summarize this article for me In this article Important An upcoming change to Windows, included in the April 2026 Windows Server update, the default Kerberos encryption type is changing from RC4 to AES-SHA1. Note We recommend customers upgrade to the latest version of FSLogix as quickly as... FSLogix provides hotfix releases that.",
+      "summary": "Prerequisites Summarize this article for me In this article Important An upcoming change to Windows, included in the April 2026 Windows Server update, the default Kerberos encryption type is changing from RC4 to AES-SHA1.  ...rs upgrade to the latest version of FSLogix as quickly as their deployment processFSLogix provides hotfix releases that.",
       "url": "https://learn.microsoft.com/en-us/fslogix/overview-prerequisites",
       "category": "releases",
       "vendor": "Microsoft",
@@ -75906,7 +75906,7 @@
         {
           "title": "Prerequisites for FSLogix - FSLogix",
           "version": "",
-          "summary": "Prerequisites Summarize this article for me In this article Important An upcoming change to Windows, included in the April 2026 Windows Server update, the default Kerberos encryption type is changing from RC4 to AES-SHA1. Note We recommend customers upgrade to the latest version of FSLogix as quickly as... FSLogix provides hotfix releases that.",
+          "summary": "Prerequisites Summarize this article for me In this article Important An upcoming change to Windows, included in the April 2026 Windows Server update, the default Kerberos encryption type is changing from RC4 to AES-SHA1.  ...rs upgrade to the latest version of FSLogix as quickly as their deployment processFSLogix provides hotfix releases that.",
           "url": "https://learn.microsoft.com/en-us/fslogix/overview-prerequisites",
           "category": "releases",
           "vendor": "Microsoft",
@@ -82576,20 +82576,6 @@
           "cve": "",
           "source": "Omnissa Tech Zone Blogs",
           "published": "2025-12-05T23:22:31+00:00"
-        },
-        {
-          "title": "Red Hat partnership brings Horizon 8 flexibility",
-          "version": "",
-          "summary": "Red Hat partnership brings Horizon 8 flexibility",
-          "url": "https://www.omnissa.com/insights/blog/omnissa-red-hat-partnership-expands-horizon-flexibility",
-          "category": "blogs",
-          "vendor": "Omnissa",
-          "product": "Tech Zone",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Omnissa Tech Zone Blogs",
-          "published": "2025-12-04T18:41:21+00:00"
         }
       ]
     }
