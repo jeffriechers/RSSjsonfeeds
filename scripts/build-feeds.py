@@ -1134,13 +1134,23 @@ def to_json_article(item):
             item["published"].isoformat(),
     }
     
-def build_release_summary(articles, max_items):
+def build_release_summary(articles):
 
-    releases = [x for x in articles if x["category"] == "releases"]
+    releases = [
+        x
+        for x in articles
+        if x["category"] == "releases"
+    ]
 
-    releases.sort(key=lambda x: x["published"], reverse=True)
+    releases.sort(
+        key=lambda x: x["published"],
+        reverse=True
+    )
 
-    return [to_json_article(x) for x in releases[:max_items]]
+    return [
+        to_json_article(x)
+        for x in releases
+    ]
 
 
 def build_release_activity(articles):
