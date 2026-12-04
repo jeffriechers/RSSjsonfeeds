@@ -17,6 +17,7 @@ from collections import Counter
 
 CONFIG_FILE = "config/feeds.yaml"
 OUTPUT_FILE = "data/news.json"
+CACHE_DIR = "cache"
 
 MONTH_PATTERN = re.compile(
     r"^(January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{4}$"
@@ -25,6 +26,102 @@ MONTH_ID_PATTERN = re.compile(
     r'^(january|february|march|april|may|june|july|august|september|october|november|december)-\d{4}$',
     re.IGNORECASE
 )
+
+def load_cache(name):
+
+    path = Path(
+        CACHE_DIR,
+        f"{name}.json"
+    )
+
+    if not path.exists():
+
+        return []
+
+    with open(
+        path,
+        "r",
+        encoding="utf-8"
+    ) as f:
+
+        data = json.load(f)
+
+    for item in data:
+
+        if "published" in item:
+
+            item["published"] = (
+                datetime.fromisoformat(
+                    item["published"]
+                )
+            )
+
+    return data
+
+def save_cache(name, articles):
+
+    Path(CACHE_DIR).mkdir(
+        exist_ok=True
+    )
+
+    path = Path(
+        CACHE_DIR,
+        f"{name}.json"
+    )
+
+    output = []
+
+    for article in articles:
+
+        item = article.copy()
+
+        if isinstance(
+            item["published"],
+            datetime
+        ):
+
+            item["published"] = (
+                item["published"]
+                .isoformat()
+            )
+
+        output.append(item)
+
+    with open(
+        path,
+        "w",
+        encoding="utf-8"
+    ) as f:
+
+        json.dump(
+            output,
+            f,
+            indent=2,
+            ensure_ascii=False
+        )
+
+def merge_articles(
+    existing,
+    new
+):
+
+    merged = {}
+
+    for article in existing:
+
+        merged[
+            article["url"]
+        ] = article
+
+    for article in new:
+
+        merged[
+            article["url"]
+        ] = article
+
+    return list(
+        merged.values()
+    )
 
 def fetch_chocolatey_feed(feed):
 
@@ -1061,7 +1158,7 @@ def build_release_activity(articles):
     return output
 
 
-def build_categories(categories, articles, max_items_per_category):
+def build_categories(categories,articles):
 
     output = {}
 
@@ -1069,13 +1166,26 @@ def build_categories(categories, articles, max_items_per_category):
 
         cat_id = category["id"]
 
-        entries = [x for x in articles if x["category"] == cat_id]
+        entries = [
+            x
+            for x in articles
+            if x["category"] == cat_id
+        ]
 
-        entries.sort(key=lambda x: x["published"], reverse=True)
+        entries.sort(
+            key=lambda x: x["published"],
+            reverse=True
+        )
 
         output[cat_id] = {
-            "title": category["title"],
-            "items": [to_json_article(x) for x in entries[:max_items_per_category]],
+
+            "title":
+                category["title"],
+
+            "items": [
+                to_json_article(x)
+                for x in entries
+            ]
         }
 
     return output
@@ -1087,79 +1197,192 @@ def main():
 
     settings = config.get("settings", {})
 
-    days_to_keep = settings.get("days_to_keep", 180)
-
-    max_items_per_category = settings.get("max_items_per_category", 20)
-
-    max_release_summary = settings.get("max_release_summary", 10)
+    days_to_keep = settings.get(
+        "days_to_keep",
+        180
+    )
 
     categories = config["categories"]
 
     feeds = config["feeds"]
 
-    cutoff = datetime.now(timezone.utc) - timedelta(days=days_to_keep)
+    cutoff = (
+        datetime.now(timezone.utc)
+        - timedelta(days=days_to_keep)
+    )
 
     articles = []
 
-
     for feed in feeds:
 
-        feed_type = feed.get("type", "rss")
+        feed_type = feed.get(
+            "type",
+            "rss"
+        )
+
+        #
+        # Collect latest articles
+        #
 
         if feed_type == "rss":
 
-            feed_articles = fetch_rss_feed(feed)
+            new_articles = fetch_rss_feed(feed)
 
         elif feed_type == "whatsnew":
 
-            feed_articles = fetch_whatsnew_feed(feed)
+            new_articles = fetch_whatsnew_feed(feed)
+
         elif feed_type == "chocolatey":
 
-            feed_articles = fetch_chocolatey_feed(feed)
+            new_articles = fetch_chocolatey_feed(feed)
+
         elif feed_type == "nerdio":
 
-            feed_articles = fetch_nerdio_feed(feed)
+            new_articles = fetch_nerdio_feed(feed)
 
-        elif feed["type"] == "nutanix":
+        elif feed_type == "nutanix":
 
-            articles.extend(fetch_nutanix_feed(feed))
-
+            new_articles = fetch_nutanix_feed(feed)
 
         else:
 
-            print(f"Unsupported feed type: {feed_type}")
+            print(
+                f"Unsupported feed type: "
+                f"{feed_type}"
+            )
 
             continue
 
+        #
+        # Load existing cache
+        #
+
+        cache_name = (
+            feed["name"]
+            .lower()
+            .replace(" ", "-")
+        )
+
+        cached_articles = load_cache(
+            cache_name
+        )
+
+        #
+        # Merge cache + latest feed
+        #
+
+        feed_articles = merge_articles(
+            cached_articles,
+            new_articles
+        )
+
+        cache_cutoff = (
+            datetime.now(timezone.utc)
+            - timedelta(days=365)
+        )
+
+        feed_articles = [
+            article
+            for article in feed_articles
+            if article["published"] >= cache_cutoff
+        ]
+
+        save_cache(
+            cache_name,
+            feed_articles
+        )
+
+        print(
+            f"{feed['name']}: "
+            f"{len(new_articles)} new, "
+            f"{len(feed_articles)} cached"
+        )
+
+        #
+        # Apply retention to news.json
+        #
+
         for article in feed_articles:
 
-            if article["published"] >= cutoff:
+            if (
+                article["published"]
+                >= cutoff
+            ):
 
-                articles.append(article)
+                articles.append(
+                    article
+                )
 
-    articles = deduplicate(articles)
+    #
+    # Final cleanup
+    #
 
-    articles.sort(key=lambda x: x["published"], reverse=True)
+    articles = deduplicate(
+        articles
+    )
+
+    articles.sort(
+        key=lambda x: x["published"],
+        reverse=True
+    )
 
     output = {
-        "generated": datetime.now(timezone.utc).isoformat(),
-        "article_count": len(articles),
-        "days_to_keep": days_to_keep,
-        "latest_releases": build_release_summary(articles, max_release_summary),
-        "release_activity": build_release_activity(articles),
-        "categories": build_categories(categories, articles, max_items_per_category),
+
+        "generated":
+            datetime.now(
+                timezone.utc
+            ).isoformat(),
+
+        "article_count":
+            len(articles),
+
+        "days_to_keep":
+            days_to_keep,
+
+        "latest_releases":
+            build_release_summary(
+                articles
+            ),
+
+        "release_activity":
+            build_release_activity(
+                articles
+            ),
+
+        "categories":
+            build_categories(
+                categories,
+                articles
+            ),
     }
 
-    Path(OUTPUT_FILE).parent.mkdir(parents=True, exist_ok=True)
+    Path(
+        OUTPUT_FILE
+    ).parent.mkdir(
+        parents=True,
+        exist_ok=True
+    )
 
-    with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
+    with open(
+        OUTPUT_FILE,
+        "w",
+        encoding="utf-8"
+    ) as f:
 
         json.dump(
-    output,
-    f,
-    indent=2,
-    ensure_ascii=False
-)
+            output,
+            f,
+            indent=2,
+            ensure_ascii=False
+        )
+
+    print(
+        f"Generated {OUTPUT_FILE}"
+    )
+
+    print(
+        f"Articles: {len(articles)}"
+    )
 
     print(f"Generated {OUTPUT_FILE}")
 
