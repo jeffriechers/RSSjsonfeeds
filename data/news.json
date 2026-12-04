@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T19:24:17.929611+00:00",
+  "generated": "2026-12-04T19:39:22.582824+00:00",
   "article_count": 5607,
   "days_to_keep": 365,
   "latest_releases": [
@@ -79792,9 +79792,9 @@
       "title": "Product Blogs & Vendor News",
       "items": [
         {
-          "title": "Horizon Agent for macOS: now in Limited Availability",
+          "title": "Horizon Agent for macOS: Apple silicon access in Horizon 8",
           "version": "",
-          "summary": "Horizon Agent for macOS: now in Limited Availability",
+          "summary": "Horizon Agent for macOS: Apple silicon access in Horizon 8",
           "url": "https://www.omnissa.com/newsroom/blog/horizon-agent-macos-now-limited-availability",
           "category": "blogs",
           "vendor": "Omnissa",
