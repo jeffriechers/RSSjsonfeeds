@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T14:24:17.305683+00:00",
-  "article_count": 5607,
+  "generated": "2026-12-04T14:39:19.707494+00:00",
+  "article_count": 5608,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -8,6 +8,20 @@
       "version": "",
       "summary": "New downloads are available for Citrix Workspace app",
       "url": "http://www.citrix.com/downloads/workspace-app/betas-and-tech-previews/workspace-app-tp-iwa.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "Workspace App",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix Workspace App Updates",
+      "published": "2026-12-04T23:30:00+00:00"
+    },
+    {
+      "title": "New - Citrix Workspace App for HTML5 - Tech Preview",
+      "version": "",
+      "summary": "New downloads are available for Citrix Workspace app",
+      "url": "http://www.citrix.com/downloads/workspace-app/betas-and-tech-previews/workspace-app-tp-for-html5.html",
       "category": "releases",
       "vendor": "Citrix",
       "product": "Workspace App",
@@ -3983,7 +3997,7 @@
   "release_activity": [
     {
       "product": "Workspace App",
-      "count": 75
+      "count": 76
     },
     {
       "product": "NetScaler",
@@ -72912,6 +72926,20 @@
           "version": "",
           "summary": "New downloads are available for Citrix Workspace app",
           "url": "http://www.citrix.com/downloads/workspace-app/betas-and-tech-previews/workspace-app-tp-iwa.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Workspace App",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix Workspace App Updates",
+          "published": "2026-12-04T23:30:00+00:00"
+        },
+        {
+          "title": "New - Citrix Workspace App for HTML5 - Tech Preview",
+          "version": "",
+          "summary": "New downloads are available for Citrix Workspace app",
+          "url": "http://www.citrix.com/downloads/workspace-app/betas-and-tech-previews/workspace-app-tp-for-html5.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "Workspace App",
