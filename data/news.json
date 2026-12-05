@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-05T07:54:39.751352+00:00",
-  "article_count": 5615,
+  "generated": "2026-12-05T08:09:37.644885+00:00",
+  "article_count": 5616,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -4064,6 +4064,20 @@
     "security": {
       "title": "Security Advisories",
       "items": [
+        {
+          "title": "Chromium: CVE-2025-6558 Incorrect validation of untrusted input in ANGLE and GPU",
+          "version": "",
+          "summary": "Information published.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-6558",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2025-6558",
+          "source": "Microsoft CVE",
+          "published": "2026-12-05T14:14:58+00:00"
+        },
         {
           "title": "[MEDIUM 4.0] CVE-2026-58996",
           "version": "",
