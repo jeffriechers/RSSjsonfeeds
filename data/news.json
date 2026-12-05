@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-05T23:09:16.140052+00:00",
-  "article_count": 5616,
+  "generated": "2026-12-05T23:24:21.726914+00:00",
+  "article_count": 5615,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -82688,20 +82688,6 @@
           "cve": "",
           "source": "Omnissa Tech Zone Blogs",
           "published": "2025-12-16T00:09:31+00:00"
-        },
-        {
-          "title": "Why IT teams resist change despite clear benefits",
-          "version": "",
-          "summary": "Why IT teams resist change despite clear benefits",
-          "url": "https://www.omnissa.com/insights/blog/why-it-teams-resist-change-and-ways-to-overcome-it",
-          "category": "blogs",
-          "vendor": "Omnissa",
-          "product": "Tech Zone",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Omnissa Tech Zone Blogs",
-          "published": "2025-12-05T23:22:31+00:00"
         }
       ]
     }
