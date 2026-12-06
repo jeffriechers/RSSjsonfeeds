@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T07:54:14.554877+00:00",
-  "article_count": 5615,
+  "generated": "2026-12-06T08:09:18.162679+00:00",
+  "article_count": 5620,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -4064,6 +4064,76 @@
     "security": {
       "title": "Security Advisories",
       "items": [
+        {
+          "title": "Chromium: CVE-2024-4558 Use after free in ANGLE",
+          "version": "",
+          "summary": "Information published.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-4558",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2024-4558",
+          "source": "Microsoft CVE",
+          "published": "2026-12-06T14:14:56+00:00"
+        },
+        {
+          "title": "Chromium: CVE-2024-4058 Type Confusion in ANGLE",
+          "version": "",
+          "summary": "Information published.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-4058",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2024-4058",
+          "source": "Microsoft CVE",
+          "published": "2026-12-06T14:14:37+00:00"
+        },
+        {
+          "title": "Chromium: CVE-2026-1220 Race in V8",
+          "version": "",
+          "summary": "Information published.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-1220",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2026-1220",
+          "source": "Microsoft CVE",
+          "published": "2026-12-06T14:11:29+00:00"
+        },
+        {
+          "title": "CVE-2024-21907 VulnCheck: CVE-2024-21907 Improper Handling of Exceptional Conditions in Newtonsoft.Json",
+          "version": "",
+          "summary": "Information published.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21907",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2024-21907",
+          "source": "Microsoft CVE",
+          "published": "2026-12-06T14:10:11+00:00"
+        },
+        {
+          "title": "CVE-2024-21626 GitHub: CVE-2024-21626 Container breakout through process.cwd trickery and leaked fds",
+          "version": "",
+          "summary": "Information published.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21626",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2024-21626",
+          "source": "Microsoft CVE",
+          "published": "2026-12-06T14:10:05+00:00"
+        },
         {
           "title": "[HIGH 8.8] CVE-2026-59384",
           "version": "",
