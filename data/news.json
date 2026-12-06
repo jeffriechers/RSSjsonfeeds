@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T08:09:18.162679+00:00",
-  "article_count": 5620,
+  "generated": "2026-12-06T08:24:14.559702+00:00",
+  "article_count": 5622,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -4065,6 +4065,20 @@
       "title": "Security Advisories",
       "items": [
         {
+          "title": "CVE-2021-24112 .NET Core Remote Code Execution Vulnerability",
+          "version": "",
+          "summary": "Information published.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2021-24112",
+          "source": "Microsoft CVE",
+          "published": "2026-12-06T14:18:01+00:00"
+        },
+        {
           "title": "Chromium: CVE-2024-4558 Use after free in ANGLE",
           "version": "",
           "summary": "Information published.",
@@ -4133,6 +4147,20 @@
           "cve": "CVE-2024-21626",
           "source": "Microsoft CVE",
           "published": "2026-12-06T14:10:05+00:00"
+        },
+        {
+          "title": "CVE-2023-50387 MITRE: CVE-2023-50387 DNSSEC verification complexity can be exploited to exhaust CPU resources and stall DNS resolvers",
+          "version": "",
+          "summary": "Information published.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-50387",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2023-50387",
+          "source": "Microsoft CVE",
+          "published": "2026-12-06T14:07:57+00:00"
         },
         {
           "title": "[HIGH 8.8] CVE-2026-59384",
