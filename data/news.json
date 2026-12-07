@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-07T22:54:17.401837+00:00",
-  "article_count": 5660,
+  "generated": "2026-12-07T23:09:17.433619+00:00",
+  "article_count": 5662,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -4079,15 +4079,15 @@
       "title": "Security Advisories",
       "items": [
         {
-          "title": "CVE-2026-95408",
+          "title": "[MEDIUM 6.8] CVE-2026-95408",
           "version": "",
-          "summary": "<p><strong>Vendors:</strong> google</p>\n<hr />\n<p>In multiple files, there is a possible failure to wipe eSE credentials during factory reset due to a logic error. This could lead to physical escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.</p>",
+          "summary": "<p><strong>CVSS:</strong> 6.8 MEDIUM<br />\n<strong>Vector:</strong> CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> google<br />\n<strong>Weaknesses:</strong> CWE-693</p>\n<hr />\n<p>In multiple files, there is a possible failure to wipe eSE credentials during factory reset due to a logic error. This could lead to physical escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.</p>",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95408",
           "category": "security",
           "vendor": "Major Web Browsers",
           "product": "Web Browsers CVE",
-          "severity": "",
-          "cvss": "",
+          "severity": "MEDIUM",
+          "cvss": "6.8",
           "cve": "CVE-2026-95408",
           "source": "Browser CVE",
           "published": "2026-12-08T01:54:03+00:00"
@@ -4133,6 +4133,20 @@
           "cve": "CVE-2026-95406",
           "source": "Browser CVE",
           "published": "2026-12-08T01:11:26+00:00"
+        },
+        {
+          "title": "[HIGH 7.8] CVE-2026-58820",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 7.8 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> google<br />\n<strong>Weaknesses:</strong> CWE-122</p>\n<hr />\n<p>In multiple locations, there is a possible way to cause an out of bounds read and write due to an integer overflow. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58820",
+          "category": "security",
+          "vendor": "Major Web Browsers",
+          "product": "Web Browsers CVE",
+          "severity": "HIGH",
+          "cvss": "7.8",
+          "cve": "CVE-2026-58820",
+          "source": "Browser CVE",
+          "published": "2026-12-08T00:17:42+00:00"
         },
         {
           "title": "[MEDIUM 4.4] CVE-2026-58929",
@@ -4483,6 +4497,20 @@
           "cve": "CVE-2026-104156",
           "source": "Browser CVE",
           "published": "2026-12-07T23:53:46+00:00"
+        },
+        {
+          "title": "[HIGH 7.2] CVE-2020-26269",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 7.2 HIGH<br />\n<strong>Vector:</strong> CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X<br />\n<strong>Vendors:</strong> google<br />\n<strong>Weaknesses:</strong> CWE-125</p>\n<hr />\n<p>In TensorFlow release candidate versions 2.4.0rc*, the general implementation for matching filesystem paths to globbing pattern is vulnerable to an access out of bounds of the array holding the directories. There are multiple invariants and preconditions that are assumed by the parallel implementation of GetMatchingPaths but are not verified by the PRs introducing it (#40861 and #44310). Thus, we are completely rewriting the implementation to fully specify and validate these. This is patched in version 2.4.0. This issue only impacts master branch and the release candidates for TF version 2.4. The final release of the 2.4 release will be patched.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-26269",
+          "category": "security",
+          "vendor": "Major Web Browsers",
+          "product": "Web Browsers CVE",
+          "severity": "HIGH",
+          "cvss": "7.2",
+          "cve": "CVE-2020-26269",
+          "source": "Browser CVE",
+          "published": "2026-12-07T22:17:36+00:00"
         },
         {
           "title": "CVE-2024-39684 Github: CVE-2024-39684 TenCent RapidJSON Elevation of Privilege Vulnerability",
