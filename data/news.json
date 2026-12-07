@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-07T16:39:24.924706+00:00",
-  "article_count": 5627,
+  "generated": "2026-12-07T16:54:24.101173+00:00",
+  "article_count": 5628,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -77224,6 +77224,20 @@
     "cloud": {
       "title": "Cloud Platform Updates",
       "items": [
+        {
+          "title": "[Launched] Generally Available: Terraform support for Azure HorizonDB",
+          "version": "",
+          "summary": "Azure HorizonDB adds native support in the Azure Provider for Terraform, enabling you to provision and manage HorizonDB resources using declarative infrastructure-as-code workflows.  With this support, you can:  Define supported Azure HorizonDB resources",
+          "url": "https://azure.microsoft.com/updates?id=578291",
+          "category": "cloud",
+          "vendor": "Microsoft",
+          "product": "Azure Tech Zone",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Azure Updates",
+          "published": "2026-12-07T21:52:26+00:00"
+        },
         {
           "title": "[Launched] Generally Available: Configure server information exposure in Azure Application Gateway",
           "version": "",
