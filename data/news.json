@@ -1,8 +1,22 @@
 {
-  "generated": "2026-12-07T06:39:17.903435+00:00",
+  "generated": "2026-12-07T06:54:18.949919+00:00",
   "article_count": 5622,
   "days_to_keep": 365,
   "latest_releases": [
+    {
+      "title": "New - Citrix Workspace App 2611 Technology Preview for macOS",
+      "version": "",
+      "summary": "New downloads are available for Citrix Workspace app",
+      "url": "http://www.citrix.com/downloads/workspace-app/betas-and-tech-previews/workspace-app-tp-for-mac.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "Workspace App",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix Workspace App Updates",
+      "published": "2026-12-07T23:30:00+00:00"
+    },
     {
       "title": "New - Citrix Workspace app 2611 for Mac",
       "version": "",
@@ -338,20 +352,6 @@
       "cve": "",
       "source": "Citrix UniconOS",
       "published": "2026-11-14T04:00:00+00:00"
-    },
-    {
-      "title": "New - Citrix Workspace App 2611 Technology Preview for macOS",
-      "version": "",
-      "summary": "New downloads are available for Citrix Workspace app",
-      "url": "http://www.citrix.com/downloads/workspace-app/betas-and-tech-previews/workspace-app-tp-for-mac.html",
-      "category": "releases",
-      "vendor": "Citrix",
-      "product": "Workspace App",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Citrix Workspace App Updates",
-      "published": "2026-11-13T23:30:00+00:00"
     },
     {
       "title": "New - NetScaler VPX FIPS Release 13.1 Build 37.293",
@@ -2988,7 +2988,7 @@
     {
       "title": "Prerequisites for FSLogix - FSLogix",
       "version": "",
-      "summary": "Prerequisites Summarize this article for me In this article Important An upcoming change to Windows, included in the April 2026 Windows Server update, the default Kerberos encryption type is changing from RC4 to AES-SHA1. Note We recommend customers upgrade to the latest version of FSLogix as quickly as... FSLogix provides hotfix releases that.",
+      "summary": "Prerequisites Summarize this article for me In this article Important An upcoming change to Windows, included in the April 2026 Windows Server update, the default Kerberos encryption type is changing from RC4 to AES-SHA1.  ...rs upgrade to the latest version of FSLogix as quickly as their deployment processFSLogix provides hotfix releases that.",
       "url": "https://learn.microsoft.com/en-us/fslogix/overview-prerequisites",
       "category": "releases",
       "vendor": "Microsoft",
@@ -73146,6 +73146,20 @@
       "title": "Product Releases & Updates",
       "items": [
         {
+          "title": "New - Citrix Workspace App 2611 Technology Preview for macOS",
+          "version": "",
+          "summary": "New downloads are available for Citrix Workspace app",
+          "url": "http://www.citrix.com/downloads/workspace-app/betas-and-tech-previews/workspace-app-tp-for-mac.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Workspace App",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix Workspace App Updates",
+          "published": "2026-12-07T23:30:00+00:00"
+        },
+        {
           "title": "New - Citrix Workspace app 2611 for Mac",
           "version": "",
           "summary": "New downloads are available for Citrix Workspace app",
@@ -73480,20 +73494,6 @@
           "cve": "",
           "source": "Citrix UniconOS",
           "published": "2026-11-14T04:00:00+00:00"
-        },
-        {
-          "title": "New - Citrix Workspace App 2611 Technology Preview for macOS",
-          "version": "",
-          "summary": "New downloads are available for Citrix Workspace app",
-          "url": "http://www.citrix.com/downloads/workspace-app/betas-and-tech-previews/workspace-app-tp-for-mac.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Workspace App",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix Workspace App Updates",
-          "published": "2026-11-13T23:30:00+00:00"
         },
         {
           "title": "New - NetScaler VPX FIPS Release 13.1 Build 37.293",
@@ -76130,7 +76130,7 @@
         {
           "title": "Prerequisites for FSLogix - FSLogix",
           "version": "",
-          "summary": "Prerequisites Summarize this article for me In this article Important An upcoming change to Windows, included in the April 2026 Windows Server update, the default Kerberos encryption type is changing from RC4 to AES-SHA1. Note We recommend customers upgrade to the latest version of FSLogix as quickly as... FSLogix provides hotfix releases that.",
+          "summary": "Prerequisites Summarize this article for me In this article Important An upcoming change to Windows, included in the April 2026 Windows Server update, the default Kerberos encryption type is changing from RC4 to AES-SHA1.  ...rs upgrade to the latest version of FSLogix as quickly as their deployment processFSLogix provides hotfix releases that.",
           "url": "https://learn.microsoft.com/en-us/fslogix/overview-prerequisites",
           "category": "releases",
           "vendor": "Microsoft",
