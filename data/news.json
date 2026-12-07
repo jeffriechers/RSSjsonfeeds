@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-07T20:24:18.182911+00:00",
-  "article_count": 5655,
+  "generated": "2026-12-07T20:39:20.509165+00:00",
+  "article_count": 5659,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -4078,6 +4078,48 @@
     "security": {
       "title": "Security Advisories",
       "items": [
+        {
+          "title": "CVE-2026-95465",
+          "version": "",
+          "summary": "<p><strong>Vendors:</strong> google</p>\n<hr />\n<p>In send_cmd_thread_fn of drivers/edgetpu/edgetpu-ikv.c, there is a possible Logic error due to a logic error in the code. This could lead to local escalation of privilege with User execution privileges needed. User interaction is not needed for exploitation.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95465",
+          "category": "security",
+          "vendor": "Major Web Browsers",
+          "product": "Web Browsers CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2026-95465",
+          "source": "Browser CVE",
+          "published": "2026-12-08T01:11:28+00:00"
+        },
+        {
+          "title": "CVE-2026-95407",
+          "version": "",
+          "summary": "<p><strong>Vendors:</strong> google</p>\n<hr />\n<p>In kvm_iommu_detach_dev_nested of common/ack/arch/arm64/kvm/hyp/nvhe/iommu/iommu.c, there is a possible Use After Free due to a use after free. This could lead to local escalation of privilege with System execution privileges needed. User interaction is not needed for exploitation.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95407",
+          "category": "security",
+          "vendor": "Major Web Browsers",
+          "product": "Web Browsers CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2026-95407",
+          "source": "Browser CVE",
+          "published": "2026-12-08T01:11:27+00:00"
+        },
+        {
+          "title": "CVE-2026-95406",
+          "version": "",
+          "summary": "<p><strong>Vendors:</strong> google</p>\n<hr />\n<p>In kvm_iommu_free_domain of arch/arm64/kvm/hyp/nvhe/iommu/iommu.c, there is a possible Use After Free due to a use after free. This could lead to local escalation of privilege with System execution privileges needed. User interaction is not needed for exploitation.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95406",
+          "category": "security",
+          "vendor": "Major Web Browsers",
+          "product": "Web Browsers CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2026-95406",
+          "source": "Browser CVE",
+          "published": "2026-12-08T01:11:26+00:00"
+        },
         {
           "title": "CVE-2026-58929",
           "version": "",
@@ -80491,6 +80533,20 @@
     "blogs": {
       "title": "Product Blogs & Vendor News",
       "items": [
+        {
+          "title": "Plan ahead: NetScaler security bulletin arrives December 10",
+          "version": "",
+          "summary": "On Thursday, December 10, at 12:00 UTC, we will publish the second planned security bulletin under our new NetScaler security release program. Please plan a maintenance window now so your teams are ready to review the bulletin and apply the applicable updates when they become available.  This is also an opportunity to highlight two important resources: our Security Release and Disclosure Policy and our Pre-Notification Program. Here is how these resources can help with your planning.   A more predictable security release cadence As explained in the Cloud Software Group Security Release and Disclosure Policy, standard security updates follow a scheduled monthly cadence, with release dates published in advance. Whenever possible, those dates align with Patch Tuesday (the second Tuesday of each month) to support your existing patch management cycles. Dates are targets and may change. For example, our December release is planned for Thursday, December 10, rather than Tuesday, December 8.  A scheduled cadence does not mean waiting when circumstances call for faster action. The policy allows out-of-band releases, meaning updates issued outside the monthly schedule. These may be triggered by active exploits, zero-days, or vulnerabilities listed in the CISA Known Exploited Vulnerabilities Catalog.   Get familiar with the Pre-Notification Program Our Citrix Pre-Notification Program is designed to help participating customers prepare by sharing pre-release information on certain product vulnerabilities. Advance notice is not guaranteed and may be shortened or withheld in certain instances, including where following the normal process would increase customer risk.  If your team is not familiar with the program, please contact your Account Technology Specialist (ATS) who can assist you with your application to the Pre-Notification Program.   What to do now to prepare Step 1: Reserve a Maintenance Window - Schedule downtime/maintenance starting Thursday, December 10, 2026, for your NetScaler environments.  Step 2: Coordinate Teams - Align your security, network, and operations teams to review the incoming bulletin immediately upon release.    Our planned release time on December 10 is 12:00 UTC. We will use this blog to communicate any further changes to this plan as well as provide additional details about the upcoming security bulletin.    Note: As part of our commitment to continuous product security, Cloud Software Group has expanded its secure development lifecycle by integrating advanced, AI-assisted code analysis to proactively identify and remediate potential vulnerabilities. The security updates included in this release reflect these deeper reviews across our codebase, enabling our teams to uncover vulnerabilities and harden the products ahead of emerging threats.    Last Updated on: December 7, 2026.",
+          "url": "https://community.citrix.com/techzone-blogs/110_security-updates/plan-ahead-netscaler-security-bulletin-arrives-december-10-r1668/",
+          "category": "blogs",
+          "vendor": "Citrix",
+          "product": "Tech Zone",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix Tech Zone Blogs",
+          "published": "2026-12-08T01:32:20+00:00"
+        },
         {
           "title": "Horizon Agent for macOS: Apple silicon access in Horizon 8",
           "version": "",
