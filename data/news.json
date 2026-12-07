@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-07T12:39:19.502067+00:00",
-  "article_count": 5626,
+  "generated": "2026-12-07T12:54:16.416492+00:00",
+  "article_count": 5627,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -22,6 +22,20 @@
       "version": "",
       "summary": "New downloads are available for Citrix Workspace app",
       "url": "http://www.citrix.com/downloads/workspace-app/mac/workspace-app-for-mac-latest.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "Workspace App",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix Workspace App Updates",
+      "published": "2026-12-07T23:30:00+00:00"
+    },
+    {
+      "title": "New - Citrix Workspace App for ChromeOS - Tech Preview",
+      "version": "",
+      "summary": "New downloads are available for Citrix Workspace app",
+      "url": "http://www.citrix.com/downloads/workspace-app/betas-and-tech-previews/workspace-app-tp-for-Chrome.html",
       "category": "releases",
       "vendor": "Citrix",
       "product": "Workspace App",
@@ -3997,7 +4011,7 @@
   "release_activity": [
     {
       "product": "Workspace App",
-      "count": 76
+      "count": 77
     },
     {
       "product": "NetScaler",
@@ -73220,6 +73234,20 @@
           "version": "",
           "summary": "New downloads are available for Citrix Workspace app",
           "url": "http://www.citrix.com/downloads/workspace-app/mac/workspace-app-for-mac-latest.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Workspace App",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix Workspace App Updates",
+          "published": "2026-12-07T23:30:00+00:00"
+        },
+        {
+          "title": "New - Citrix Workspace App for ChromeOS - Tech Preview",
+          "version": "",
+          "summary": "New downloads are available for Citrix Workspace app",
+          "url": "http://www.citrix.com/downloads/workspace-app/betas-and-tech-previews/workspace-app-tp-for-Chrome.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "Workspace App",
