@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T11:24:18.422811+00:00",
-  "article_count": 5675,
+  "generated": "2026-12-08T11:39:14.486910+00:00",
+  "article_count": 5676,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -1206,6 +1206,20 @@
       "cve": "",
       "source": "Citrix Workspace App Updates",
       "published": "2026-09-17T23:30:00+00:00"
+    },
+    {
+      "title": "New - Citrix Workspace app 2609 for Mac",
+      "version": "",
+      "summary": "New downloads are available for Citrix Workspace app",
+      "url": "http://www.citrix.com/downloads/workspace-app/mac/workspace-app-for-mac-latest2609.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "Workspace App",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix Workspace App Updates",
+      "published": "2026-09-15T23:30:00+00:00"
     },
     {
       "title": "New - Citrix Always on Tracing  Log Server",
@@ -4011,7 +4025,7 @@
   "release_activity": [
     {
       "product": "Workspace App",
-      "count": 77
+      "count": 78
     },
     {
       "product": "NetScaler",
@@ -75034,6 +75048,20 @@
           "cve": "",
           "source": "Citrix Workspace App Updates",
           "published": "2026-09-17T23:30:00+00:00"
+        },
+        {
+          "title": "New - Citrix Workspace app 2609 for Mac",
+          "version": "",
+          "summary": "New downloads are available for Citrix Workspace app",
+          "url": "http://www.citrix.com/downloads/workspace-app/mac/workspace-app-for-mac-latest2609.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Workspace App",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix Workspace App Updates",
+          "published": "2026-09-15T23:30:00+00:00"
         },
         {
           "title": "New - Citrix Always on Tracing  Log Server",
