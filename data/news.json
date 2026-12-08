@@ -1,8 +1,22 @@
 {
-  "generated": "2026-12-08T01:24:17.613936+00:00",
+  "generated": "2026-12-08T01:39:19.701009+00:00",
   "article_count": 5662,
   "days_to_keep": 365,
   "latest_releases": [
+    {
+      "title": "What's new in Azure Virtual Desktop? - Azure - Azure Virtual Desktop",
+      "version": "",
+      "summary": "May 2026 Here's what changed in May 2026: FSLogix support for cloud-only and external identities is now generally available You can now provide FSLogix profile containers for both cloud-only and external identities. With this functionality, you can provide the same user experience on a pooled ... November 2025 Here's what changed in November 2025:.",
+      "url": "https://learn.microsoft.com/en-us/azure/virtual-desktop/whats-new",
+      "category": "releases",
+      "vendor": "Microsoft",
+      "product": "FSLogix",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Microsoft FSLogix",
+      "published": "2026-12-08T05:53:00+00:00"
+    },
     {
       "title": "New - Citrix Workspace App 2611 Technology Preview for macOS",
       "version": "",
@@ -170,20 +184,6 @@
       "cve": "",
       "source": "Chocolatey Packages",
       "published": "2026-12-02T23:12:00+00:00"
-    },
-    {
-      "title": "What's new in Azure Virtual Desktop? - Azure - Azure Virtual Desktop",
-      "version": "",
-      "summary": "May 2026 Here's what changed in May 2026: FSLogix support for cloud-only and external identities is now generally available You can now provide FSLogix profile containers for both cloud-only and external identities. With this functionality, you can provide the same user experience on a pooled ... November 2025 Here's what changed in November 2025:.",
-      "url": "https://learn.microsoft.com/en-us/azure/virtual-desktop/whats-new",
-      "category": "releases",
-      "vendor": "Microsoft",
-      "product": "FSLogix",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Microsoft FSLogix",
-      "published": "2026-12-02T06:01:00+00:00"
     },
     {
       "title": "OneDrive stops picking up SharePoint changes in Windows Server 2025 RemoteApp sessions with FSLogix - Microsoft Q&A",
@@ -73650,6 +73650,20 @@
       "title": "Product Releases & Updates",
       "items": [
         {
+          "title": "What's new in Azure Virtual Desktop? - Azure - Azure Virtual Desktop",
+          "version": "",
+          "summary": "May 2026 Here's what changed in May 2026: FSLogix support for cloud-only and external identities is now generally available You can now provide FSLogix profile containers for both cloud-only and external identities. With this functionality, you can provide the same user experience on a pooled ... November 2025 Here's what changed in November 2025:.",
+          "url": "https://learn.microsoft.com/en-us/azure/virtual-desktop/whats-new",
+          "category": "releases",
+          "vendor": "Microsoft",
+          "product": "FSLogix",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Microsoft FSLogix",
+          "published": "2026-12-08T05:53:00+00:00"
+        },
+        {
           "title": "New - Citrix Workspace App 2611 Technology Preview for macOS",
           "version": "",
           "summary": "New downloads are available for Citrix Workspace app",
@@ -73816,20 +73830,6 @@
           "cve": "",
           "source": "Chocolatey Packages",
           "published": "2026-12-02T23:12:00+00:00"
-        },
-        {
-          "title": "What's new in Azure Virtual Desktop? - Azure - Azure Virtual Desktop",
-          "version": "",
-          "summary": "May 2026 Here's what changed in May 2026: FSLogix support for cloud-only and external identities is now generally available You can now provide FSLogix profile containers for both cloud-only and external identities. With this functionality, you can provide the same user experience on a pooled ... November 2025 Here's what changed in November 2025:.",
-          "url": "https://learn.microsoft.com/en-us/azure/virtual-desktop/whats-new",
-          "category": "releases",
-          "vendor": "Microsoft",
-          "product": "FSLogix",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Microsoft FSLogix",
-          "published": "2026-12-02T06:01:00+00:00"
         },
         {
           "title": "OneDrive stops picking up SharePoint changes in Windows Server 2025 RemoteApp sessions with FSLogix - Microsoft Q&A",
