@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T21:54:19.154779+00:00",
-  "article_count": 7052,
+  "generated": "2026-12-08T22:09:19.000331+00:00",
+  "article_count": 7054,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -4092,6 +4092,20 @@
     "security": {
       "title": "Security Advisories",
       "items": [
+        {
+          "title": "[MEDIUM 4.3] CVE-2026-124925",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 4.3 MEDIUM<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N<br />\n<strong>Vendors:</strong> mozilla<br />\n<strong>Weaknesses:</strong> CWE-200</p>\n<hr />\n<p>Information disclosure in the Layout component. This vulnerability was fixed in Firefox 160, Thunderbird 160, Firefox ESR 153.9, and Thunderbird 153.9.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124925",
+          "category": "security",
+          "vendor": "Major Web Browsers",
+          "product": "Web Browsers CVE",
+          "severity": "MEDIUM",
+          "cvss": "4.3",
+          "cve": "CVE-2026-124925",
+          "source": "Browser CVE",
+          "published": "2026-12-09T01:17:44+00:00"
+        },
         {
           "title": "CVE-2026-133300 Azure Center for SAP Solutions Remote Code Execution Vulnerability",
           "version": "",
@@ -22669,6 +22683,20 @@
           "cve": "CVE-2026-134144",
           "source": "Microsoft CVE",
           "published": "2026-12-08T21:00:00+00:00"
+        },
+        {
+          "title": "[HIGH 8.8] CVE-2026-124866",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 8.8 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> mozilla<br />\n<strong>Weaknesses:</strong> CWE-416</p>\n<hr />\n<p>Use-after-free in the Layout component. This vulnerability was fixed in Firefox 160, Firefox ESR 153.7, Thunderbird 160, Thunderbird 153.7, and Firefox ESR 115.47.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124866",
+          "category": "security",
+          "vendor": "Major Web Browsers",
+          "product": "Web Browsers CVE",
+          "severity": "HIGH",
+          "cvss": "8.8",
+          "cve": "CVE-2026-124866",
+          "source": "Browser CVE",
+          "published": "2026-12-08T19:18:55+00:00"
         },
         {
           "title": "[MEDIUM 6.5] CVE-2026-147141",
