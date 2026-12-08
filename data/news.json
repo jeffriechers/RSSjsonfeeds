@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T18:39:30.217067+00:00",
-  "article_count": 7050,
+  "generated": "2026-12-08T18:54:27.165494+00:00",
+  "article_count": 7051,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -97104,6 +97104,20 @@
     "cloud": {
       "title": "Cloud Platform Updates",
       "items": [
+        {
+          "title": "[Launched] Generally Available: Microsoft Azure now available from new cloud region in Taiwan",
+          "version": "",
+          "summary": "Microsoft announces the opening of its cloud region in Taiwan to accelerate digital transformation and AI innovation. The Taiwan North region provides Taiwanese customers with local, secure cloud infrastructure, supporting local data residency, low latenc",
+          "url": "https://azure.microsoft.com/updates?id=582662",
+          "category": "cloud",
+          "vendor": "Microsoft",
+          "product": "Azure Tech Zone",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Azure Updates",
+          "published": "2026-12-08T23:30:10+00:00"
+        },
         {
           "title": "[Launched] Generally Available: Post-quantum TLS key exchange for Azure App Service and Azure Functions",
           "version": "",
