@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T19:09:18.285846+00:00",
-  "article_count": 7051,
+  "generated": "2026-12-08T19:24:19.554716+00:00",
+  "article_count": 7052,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -100035,6 +100035,20 @@
     "blogs": {
       "title": "Product Blogs & Vendor News",
       "items": [
+        {
+          "title": "AI accelerates Linux vulnerability discovery",
+          "version": "",
+          "summary": "AI accelerates Linux vulnerability discovery",
+          "url": "https://www.omnissa.com/newsroom/blog/ai-accelerates-linux-vulnerability-discovery",
+          "category": "blogs",
+          "vendor": "Omnissa",
+          "product": "Tech Zone",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Omnissa Tech Zone Blogs",
+          "published": "2026-12-08T22:29:55+00:00"
+        },
         {
           "title": "Plan ahead: NetScaler security bulletin arrives December 10",
           "version": "",
