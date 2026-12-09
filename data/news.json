@@ -1,8 +1,36 @@
 {
-  "generated": "2026-12-09T21:24:20.632957+00:00",
-  "article_count": 7364,
+  "generated": "2026-12-09T21:39:19.439074+00:00",
+  "article_count": 7366,
   "days_to_keep": 365,
   "latest_releases": [
+    {
+      "title": "New - Download UniconOS Management (Scout)",
+      "version": "",
+      "summary": "New downloads are available for Citrix UniconOS Download",
+      "url": "http://www.citrix.com/downloads/Elux-Download-Pages/Scout-Elias/Scout.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "UniconOS",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix UniconOS",
+      "published": "2026-12-10T04:00:00+00:00"
+    },
+    {
+      "title": "New - Download Elias 18 to UniconOS Management Tool",
+      "version": "",
+      "summary": "New downloads are available for Citrix UniconOS Download",
+      "url": "http://www.citrix.com/downloads/Elux-Download-Pages/Elux-Scout-Tool/ELIAS18-to-UniconOS-Management.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "UniconOS",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix UniconOS",
+      "published": "2026-12-10T04:00:00+00:00"
+    },
     {
       "title": "What's new in Azure Virtual Desktop? - Azure - Azure Virtual Desktop",
       "version": "",
@@ -106,6 +134,20 @@
       "version": "",
       "summary": "New downloads are available for Citrix UniconOS Download",
       "url": "http://www.citrix.com/downloads/Elux-Download-Pages/Elux-Software-Packages/eLux-Software-Packages-2611.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "UniconOS",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix UniconOS",
+      "published": "2026-12-04T04:00:00+00:00"
+    },
+    {
+      "title": "New - Download UniconOS 2611.1 LTSR",
+      "version": "",
+      "summary": "New downloads are available for Citrix UniconOS Download",
+      "url": "http://www.citrix.com/downloads/Elux-Download-Pages/Elux-Software-Packages/eLux-Software-Packages-2611-1-LTSR.html",
       "category": "releases",
       "vendor": "Citrix",
       "product": "UniconOS",
@@ -716,20 +758,6 @@
       "cve": "",
       "source": "Citrix NetScaler Console",
       "published": "2026-11-12T23:30:00+00:00"
-    },
-    {
-      "title": "New - Download UniconOS Management (Scout)",
-      "version": "",
-      "summary": "New downloads are available for Citrix UniconOS Download",
-      "url": "http://www.citrix.com/downloads/Elux-Download-Pages/Scout-Elias/Scout.html",
-      "category": "releases",
-      "vendor": "Citrix",
-      "product": "UniconOS",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Citrix UniconOS",
-      "published": "2026-11-12T04:00:00+00:00"
     },
     {
       "title": "FSLogix Release Notes - FSLogix",
@@ -4017,7 +4045,7 @@
     },
     {
       "product": "UniconOS",
-      "count": 12
+      "count": 14
     },
     {
       "product": "Citrix Tools",
@@ -4331,15 +4359,15 @@
           "published": "2026-12-09T05:07:29+00:00"
         },
         {
-          "title": "CVE-2026-148063",
+          "title": "[MEDIUM 4.3] CVE-2026-148063",
           "version": "",
-          "summary": "<p><strong>Vendors:</strong> google</p>\n<hr />\n<p>Observable discrepancy in Animation in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to leak cross-origin data via a crafted HTML page. (Chromium security severity: Low)</p>",
+          "summary": "<p><strong>CVSS:</strong> 4.3 MEDIUM<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N<br />\n<strong>Vendors:</strong> google</p>\n<hr />\n<p>Observable discrepancy in Animation in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to leak cross-origin data via a crafted HTML page. (Chromium security severity: Low)</p>",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148063",
           "category": "security",
           "vendor": "Major Web Browsers",
           "product": "Web Browsers CVE",
-          "severity": "",
-          "cvss": "",
+          "severity": "MEDIUM",
+          "cvss": "4.3",
           "cve": "CVE-2026-148063",
           "source": "Browser CVE",
           "published": "2026-12-09T05:07:29+00:00"
@@ -4373,15 +4401,15 @@
           "published": "2026-12-09T05:07:29+00:00"
         },
         {
-          "title": "CVE-2026-147985",
+          "title": "[LOW 3.4] CVE-2026-147985",
           "version": "",
-          "summary": "<p><strong>Vendors:</strong> google</p>\n<hr />\n<p>Out of bounds read in Instrumentation in Google Chrome prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to read memory outside the sandbox via a crafted HTML page. (Chromium security severity: Low)</p>",
+          "summary": "<p><strong>CVSS:</strong> 3.4 LOW<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:N/A:N<br />\n<strong>Vendors:</strong> google</p>\n<hr />\n<p>Out of bounds read in Instrumentation in Google Chrome prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to read memory outside the sandbox via a crafted HTML page. (Chromium security severity: Low)</p>",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147985",
           "category": "security",
           "vendor": "Major Web Browsers",
           "product": "Web Browsers CVE",
-          "severity": "",
-          "cvss": "",
+          "severity": "LOW",
+          "cvss": "3.4",
           "cve": "CVE-2026-147985",
           "source": "Browser CVE",
           "published": "2026-12-09T05:07:29+00:00"
@@ -4401,15 +4429,15 @@
           "published": "2026-12-09T05:07:29+00:00"
         },
         {
-          "title": "CVE-2026-147908",
+          "title": "[MEDIUM 6.5] CVE-2026-147908",
           "version": "",
-          "summary": "<p><strong>Vendors:</strong> google</p>\n<hr />\n<p>Information leak in Autofill in Google Chrome prior to 159.0.8154.58 allowed a remote attacker leveraging social engineering to leak sensitive information via a crafted HTML page. (Chromium security severity: Low)</p>",
+          "summary": "<p><strong>CVSS:</strong> 6.5 MEDIUM<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N<br />\n<strong>Vendors:</strong> google</p>\n<hr />\n<p>Information leak in Autofill in Google Chrome prior to 159.0.8154.58 allowed a remote attacker leveraging social engineering to leak sensitive information via a crafted HTML page. (Chromium security severity: Low)</p>",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147908",
           "category": "security",
           "vendor": "Major Web Browsers",
           "product": "Web Browsers CVE",
-          "severity": "",
-          "cvss": "",
+          "severity": "MEDIUM",
+          "cvss": "6.5",
           "cve": "CVE-2026-147908",
           "source": "Browser CVE",
           "published": "2026-12-09T05:07:29+00:00"
@@ -4527,15 +4555,15 @@
           "published": "2026-12-09T05:07:28+00:00"
         },
         {
-          "title": "CVE-2026-147958",
+          "title": "[MEDIUM 6.5] CVE-2026-147958",
           "version": "",
-          "summary": "<p><strong>Vendors:</strong> google</p>\n<hr />\n<p>Incorrect authorization in Interstitials in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to leak sensitive information via a crafted HTML page. (Chromium security severity: Low)</p>",
+          "summary": "<p><strong>CVSS:</strong> 6.5 MEDIUM<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N<br />\n<strong>Vendors:</strong> google</p>\n<hr />\n<p>Incorrect authorization in Interstitials in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to leak sensitive information via a crafted HTML page. (Chromium security severity: Low)</p>",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147958",
           "category": "security",
           "vendor": "Major Web Browsers",
           "product": "Web Browsers CVE",
-          "severity": "",
-          "cvss": "",
+          "severity": "MEDIUM",
+          "cvss": "6.5",
           "cve": "CVE-2026-147958",
           "source": "Browser CVE",
           "published": "2026-12-09T05:07:28+00:00"
@@ -4611,15 +4639,15 @@
           "published": "2026-12-09T05:07:27+00:00"
         },
         {
-          "title": "CVE-2026-148070",
+          "title": "[MEDIUM 4.3] CVE-2026-148070",
           "version": "",
-          "summary": "<p><strong>Vendors:</strong> google</p>\n<hr />\n<p>Missing authorization in Frames in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to obtain cross-origin data via a crafted HTML page. (Chromium security severity: Low)</p>",
+          "summary": "<p><strong>CVSS:</strong> 4.3 MEDIUM<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N<br />\n<strong>Vendors:</strong> google</p>\n<hr />\n<p>Missing authorization in Frames in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to obtain cross-origin data via a crafted HTML page. (Chromium security severity: Low)</p>",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148070",
           "category": "security",
           "vendor": "Major Web Browsers",
           "product": "Web Browsers CVE",
-          "severity": "",
-          "cvss": "",
+          "severity": "MEDIUM",
+          "cvss": "4.3",
           "cve": "CVE-2026-148070",
           "source": "Browser CVE",
           "published": "2026-12-09T05:07:27+00:00"
@@ -4681,15 +4709,15 @@
           "published": "2026-12-09T05:07:27+00:00"
         },
         {
-          "title": "CVE-2026-147948",
+          "title": "[MEDIUM 4.3] CVE-2026-147948",
           "version": "",
-          "summary": "<p><strong>Vendors:</strong> google</p>\n<hr />\n<p>Observable discrepancy in Privacy in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to obtain cross-origin data via a crafted HTML page. (Chromium security severity: Low)</p>",
+          "summary": "<p><strong>CVSS:</strong> 4.3 MEDIUM<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N<br />\n<strong>Vendors:</strong> google</p>\n<hr />\n<p>Observable discrepancy in Privacy in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to obtain cross-origin data via a crafted HTML page. (Chromium security severity: Low)</p>",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147948",
           "category": "security",
           "vendor": "Major Web Browsers",
           "product": "Web Browsers CVE",
-          "severity": "",
-          "cvss": "",
+          "severity": "MEDIUM",
+          "cvss": "4.3",
           "cve": "CVE-2026-147948",
           "source": "Browser CVE",
           "published": "2026-12-09T05:07:27+00:00"
@@ -4709,15 +4737,15 @@
           "published": "2026-12-09T05:07:27+00:00"
         },
         {
-          "title": "CVE-2026-147893",
+          "title": "[MEDIUM 4.3] CVE-2026-147893",
           "version": "",
-          "summary": "<p><strong>Vendors:</strong> google</p>\n<hr />\n<p>Incorrect authorization in DevTools in Google Chrome prior to 159.0.8154.58 allowed a remote attacker leveraging social engineering to leak cross-origin data via a crafted HTML page. (Chromium security severity: Low)</p>",
+          "summary": "<p><strong>CVSS:</strong> 4.3 MEDIUM<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N<br />\n<strong>Vendors:</strong> google</p>\n<hr />\n<p>Incorrect authorization in DevTools in Google Chrome prior to 159.0.8154.58 allowed a remote attacker leveraging social engineering to leak cross-origin data via a crafted HTML page. (Chromium security severity: Low)</p>",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147893",
           "category": "security",
           "vendor": "Major Web Browsers",
           "product": "Web Browsers CVE",
-          "severity": "",
-          "cvss": "",
+          "severity": "MEDIUM",
+          "cvss": "4.3",
           "cve": "CVE-2026-147893",
           "source": "Browser CVE",
           "published": "2026-12-09T05:07:27+00:00"
@@ -97422,6 +97450,34 @@
       "title": "Product Releases & Updates",
       "items": [
         {
+          "title": "New - Download UniconOS Management (Scout)",
+          "version": "",
+          "summary": "New downloads are available for Citrix UniconOS Download",
+          "url": "http://www.citrix.com/downloads/Elux-Download-Pages/Scout-Elias/Scout.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "UniconOS",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix UniconOS",
+          "published": "2026-12-10T04:00:00+00:00"
+        },
+        {
+          "title": "New - Download Elias 18 to UniconOS Management Tool",
+          "version": "",
+          "summary": "New downloads are available for Citrix UniconOS Download",
+          "url": "http://www.citrix.com/downloads/Elux-Download-Pages/Elux-Scout-Tool/ELIAS18-to-UniconOS-Management.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "UniconOS",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix UniconOS",
+          "published": "2026-12-10T04:00:00+00:00"
+        },
+        {
           "title": "What's new in Azure Virtual Desktop? - Azure - Azure Virtual Desktop",
           "version": "",
           "summary": "May 2026 Here's what changed in May 2026: FSLogix support for cloud-only and external identities is now generally available You can now provide FSLogix profile containers for both cloud-only and external identities. With this functionality, you can provide the same user experience on a pooled ... November 2025 Here's what changed in November 2025:.",
@@ -97524,6 +97580,20 @@
           "version": "",
           "summary": "New downloads are available for Citrix UniconOS Download",
           "url": "http://www.citrix.com/downloads/Elux-Download-Pages/Elux-Software-Packages/eLux-Software-Packages-2611.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "UniconOS",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix UniconOS",
+          "published": "2026-12-04T04:00:00+00:00"
+        },
+        {
+          "title": "New - Download UniconOS 2611.1 LTSR",
+          "version": "",
+          "summary": "New downloads are available for Citrix UniconOS Download",
+          "url": "http://www.citrix.com/downloads/Elux-Download-Pages/Elux-Software-Packages/eLux-Software-Packages-2611-1-LTSR.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "UniconOS",
@@ -98134,20 +98204,6 @@
           "cve": "",
           "source": "Citrix NetScaler Console",
           "published": "2026-11-12T23:30:00+00:00"
-        },
-        {
-          "title": "New - Download UniconOS Management (Scout)",
-          "version": "",
-          "summary": "New downloads are available for Citrix UniconOS Download",
-          "url": "http://www.citrix.com/downloads/Elux-Download-Pages/Scout-Elias/Scout.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "UniconOS",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix UniconOS",
-          "published": "2026-11-12T04:00:00+00:00"
         },
         {
           "title": "FSLogix Release Notes - FSLogix",
