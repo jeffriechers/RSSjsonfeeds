@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-09T20:09:20.361152+00:00",
-  "article_count": 7363,
+  "generated": "2026-12-09T20:24:22.243018+00:00",
+  "article_count": 7364,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -4064,6 +4064,34 @@
     "security": {
       "title": "Security Advisories",
       "items": [
+        {
+          "title": "[HIGH 8.4] CVE-2026-0020",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 8.4 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> google<br />\n<strong>Weaknesses:</strong> CWE-639</p>\n<hr />\n<p>In parsePermissionGroup of ParsedPermissionUtils.java, there is a possible way to bypass a consent dialog to obtain permissions due to a permissions bypass. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0020",
+          "category": "security",
+          "vendor": "Major Web Browsers",
+          "product": "Web Browsers CVE",
+          "severity": "HIGH",
+          "cvss": "8.4",
+          "cve": "CVE-2026-0020",
+          "source": "Browser CVE",
+          "published": "2026-12-09T21:16:41+00:00"
+        },
+        {
+          "title": "[CRITICAL 9.2] CVE-2026-111497",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 9.2 CRITICAL<br />\n<strong>Vector:</strong> CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X<br />\n<strong>Vendors:</strong> siemens, nodejs, debian, envoyproxy, microsoft, duckdb, apache, istio, tianocore, clickhouse, google, anthropic, python-hyper, andybalholm, mcmilk, 7-zip-project<br />\n<strong>Weaknesses:</strong> CWE-252, CWE-787</p>\n<hr />\n<p>A buffer overflow vulnerability in the Brotli decoder (c/dec/decode.c) in Google Brotli versions 1.0.3 through 1.2.0 on all platforms allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream.\n\n\n\n\n\nUsers need to update any Brotli libraries or binaries between 1.0.3 through 1.2.0 to the latest available version: 1.0.10 or 1.1.1 or 1.2.1.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497",
+          "category": "security",
+          "vendor": "Major Web Browsers",
+          "product": "Web Browsers CVE",
+          "severity": "CRITICAL",
+          "cvss": "9.2",
+          "cve": "CVE-2026-111497",
+          "source": "Browser CVE",
+          "published": "2026-12-09T20:03:42+00:00"
+        },
         {
           "title": "CVE-2026-148055",
           "version": "",
@@ -28913,20 +28941,6 @@
           "cve": "CVE-2026-132784",
           "source": "Browser CVE",
           "published": "2026-12-04T02:17:57+00:00"
-        },
-        {
-          "title": "[CRITICAL 9.2] CVE-2026-111497",
-          "version": "",
-          "summary": "<p><strong>CVSS:</strong> 9.2 CRITICAL<br />\n<strong>Vector:</strong> CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X<br />\n<strong>Vendors:</strong> siemens, nodejs, debian, envoyproxy, microsoft, duckdb, apache, istio, tianocore, clickhouse, google, anthropic, python-hyper, andybalholm, 7-zip, mcmilk<br />\n<strong>Weaknesses:</strong> CWE-252, CWE-787</p>\n<hr />\n<p>A buffer overflow vulnerability in the Brotli decoder (c/dec/decode.c) in Google Brotli versions 1.0.3 through 1.2.0 on all platforms allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream.\n\n\n\n\n\nUsers need to update any Brotli libraries or binaries between 1.0.3 through 1.2.0 to the latest available version: 1.0.10 or 1.1.1 or 1.2.1.</p>",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497",
-          "category": "security",
-          "vendor": "Major Web Browsers",
-          "product": "Web Browsers CVE",
-          "severity": "CRITICAL",
-          "cvss": "9.2",
-          "cve": "CVE-2026-111497",
-          "source": "Browser CVE",
-          "published": "2026-12-04T02:17:53+00:00"
         },
         {
           "title": "[HIGH 8.4] CVE-2026-59026",
