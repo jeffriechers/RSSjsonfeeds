@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-09T18:09:17.980431+00:00",
-  "article_count": 7362,
+  "generated": "2026-12-09T18:24:20.798464+00:00",
+  "article_count": 7363,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -101402,6 +101402,20 @@
     "cloud": {
       "title": "Cloud Platform Updates",
       "items": [
+        {
+          "title": "[In preview] Public Preview: PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL",
+          "version": "",
+          "summary": "We’re excited to announce PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL Flexible Server: azure_ai, pg_diskann, Apache AGE, and pgvector. Together, these extensions help you connect to AI models, generate and work with e",
+          "url": "https://azure.microsoft.com/updates?id=582477",
+          "category": "cloud",
+          "vendor": "Microsoft",
+          "product": "Azure Tech Zone",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Azure Updates",
+          "published": "2026-12-09T23:13:23+00:00"
+        },
         {
           "title": "[Launched] Generally Available: Microsoft Azure now available from new cloud region in Taiwan",
           "version": "",
