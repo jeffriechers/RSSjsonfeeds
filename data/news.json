@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T02:09:20.010481+00:00",
+  "generated": "2026-12-09T02:24:18.165836+00:00",
   "article_count": 7361,
   "days_to_keep": 365,
   "latest_releases": [
@@ -5463,6 +5463,34 @@
           "cve": "CVE-2026-141682",
           "source": "Browser CVE",
           "published": "2026-12-09T04:46:01+00:00"
+        },
+        {
+          "title": "[HIGH 8.1] CVE-2026-47824",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 8.1 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H<br />\n<strong>Vendors:</strong> vmware<br />\n<strong>Weaknesses:</strong> CWE-22</p>\n<hr />\n<p>The auth.del_token runner joined the token directory with a caller-supplied token value without validating that the result stayed inside the token directory. An eauth user with permission to call auth.del_token can delete any file accessible to the Salt master process, including PKI keys and system configuration files.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47824",
+          "category": "security",
+          "vendor": "Broadcom",
+          "product": "VMware CVE",
+          "severity": "HIGH",
+          "cvss": "8.1",
+          "cve": "CVE-2026-47824",
+          "source": "VMware CVE",
+          "published": "2026-12-09T01:18:35+00:00"
+        },
+        {
+          "title": "[HIGH 7.5] CVE-2026-47820",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 7.5 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H<br />\n<strong>Vendors:</strong> vmware<br />\n<strong>Weaknesses:</strong> CWE-770</p>\n<hr />\n<p>The Salt TCP transport created a msgpack unpacker with no size limits before any authentication took place. An unauthenticated attacker can open many concurrent connections and exhaust the master's memory, causing a denial of service.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47820",
+          "category": "security",
+          "vendor": "Broadcom",
+          "product": "VMware CVE",
+          "severity": "HIGH",
+          "cvss": "7.5",
+          "cve": "CVE-2026-47820",
+          "source": "VMware CVE",
+          "published": "2026-12-09T01:18:35+00:00"
         },
         {
           "title": "[MEDIUM 6.5] CVE-2026-135602",
@@ -28871,34 +28899,6 @@
           "cve": "CVE-2026-59024",
           "source": "Browser CVE",
           "published": "2026-12-04T19:57:00+00:00"
-        },
-        {
-          "title": "[HIGH 8.1] CVE-2026-47824",
-          "version": "",
-          "summary": "<p><strong>CVSS:</strong> 8.1 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H<br />\n<strong>Vendors:</strong> vmware<br />\n<strong>Weaknesses:</strong> CWE-22</p>\n<hr />\n<p>The auth.del_token runner joined the token directory with a caller-supplied token value without validating that the result stayed inside the token directory. An eauth user with permission to call auth.del_token can delete any file accessible to the Salt master process, including PKI keys and system configuration files.</p>",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47824",
-          "category": "security",
-          "vendor": "Broadcom",
-          "product": "VMware CVE",
-          "severity": "HIGH",
-          "cvss": "8.1",
-          "cve": "CVE-2026-47824",
-          "source": "VMware CVE",
-          "published": "2026-12-04T02:29:51+00:00"
-        },
-        {
-          "title": "[HIGH 7.5] CVE-2026-47820",
-          "version": "",
-          "summary": "<p><strong>CVSS:</strong> 7.5 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H<br />\n<strong>Vendors:</strong> vmware<br />\n<strong>Weaknesses:</strong> CWE-770</p>\n<hr />\n<p>The Salt TCP transport created a msgpack unpacker with no size limits before any authentication took place. An unauthenticated attacker can open many concurrent connections and exhaust the master's memory, causing a denial of service.</p>",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47820",
-          "category": "security",
-          "vendor": "Broadcom",
-          "product": "VMware CVE",
-          "severity": "HIGH",
-          "cvss": "7.5",
-          "cve": "CVE-2026-47820",
-          "source": "VMware CVE",
-          "published": "2026-12-04T02:29:51+00:00"
         },
         {
           "title": "[HIGH 7.6] CVE-2026-132784",
