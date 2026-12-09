@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T19:09:17.424607+00:00",
+  "generated": "2026-12-09T19:24:21.459907+00:00",
   "article_count": 7363,
   "days_to_keep": 365,
   "latest_releases": [
@@ -4121,15 +4121,15 @@
           "published": "2026-12-09T05:07:31+00:00"
         },
         {
-          "title": "CVE-2026-147912",
+          "title": "[MEDIUM 4.7] CVE-2026-147912",
           "version": "",
-          "summary": "<p><strong>Vendors:</strong> google</p>\n<hr />\n<p>Out of bounds read in Fonts in Google Chrome prior to 159.0.8154.58 allowed a remote attacker leveraging social engineering to read memory outside the sandbox via a crafted HTML page. (Chromium security severity: Low)</p>",
+          "summary": "<p><strong>CVSS:</strong> 4.7 MEDIUM<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:N/A:N<br />\n<strong>Vendors:</strong> google</p>\n<hr />\n<p>Out of bounds read in Fonts in Google Chrome prior to 159.0.8154.58 allowed a remote attacker leveraging social engineering to read memory outside the sandbox via a crafted HTML page. (Chromium security severity: Low)</p>",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147912",
           "category": "security",
           "vendor": "Major Web Browsers",
           "product": "Web Browsers CVE",
-          "severity": "",
-          "cvss": "",
+          "severity": "MEDIUM",
+          "cvss": "4.7",
           "cve": "CVE-2026-147912",
           "source": "Browser CVE",
           "published": "2026-12-09T05:07:31+00:00"
@@ -4163,15 +4163,15 @@
           "published": "2026-12-09T05:07:30+00:00"
         },
         {
-          "title": "CVE-2026-148082",
+          "title": "[MEDIUM 5.4] CVE-2026-148082",
           "version": "",
-          "summary": "<p><strong>Vendors:</strong> google</p>\n<hr />\n<p>UI misrepresentation in Browser in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to spoof UI elements via a crafted HTML page. (Chromium security severity: Low)</p>",
+          "summary": "<p><strong>CVSS:</strong> 5.4 MEDIUM<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:L<br />\n<strong>Vendors:</strong> google</p>\n<hr />\n<p>UI misrepresentation in Browser in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to spoof UI elements via a crafted HTML page. (Chromium security severity: Low)</p>",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148082",
           "category": "security",
           "vendor": "Major Web Browsers",
           "product": "Web Browsers CVE",
-          "severity": "",
-          "cvss": "",
+          "severity": "MEDIUM",
+          "cvss": "5.4",
           "cve": "CVE-2026-148082",
           "source": "Browser CVE",
           "published": "2026-12-09T05:07:30+00:00"
@@ -4415,15 +4415,15 @@
           "published": "2026-12-09T05:07:29+00:00"
         },
         {
-          "title": "CVE-2026-148118",
+          "title": "[MEDIUM 5.4] CVE-2026-148118",
           "version": "",
-          "summary": "<p><strong>Vendors:</strong> google</p>\n<hr />\n<p>UI misrepresentation in Browser in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to spoof UI elements via a crafted HTML page. (Chromium security severity: Low)</p>",
+          "summary": "<p><strong>CVSS:</strong> 5.4 MEDIUM<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:L<br />\n<strong>Vendors:</strong> google</p>\n<hr />\n<p>UI misrepresentation in Browser in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to spoof UI elements via a crafted HTML page. (Chromium security severity: Low)</p>",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148118",
           "category": "security",
           "vendor": "Major Web Browsers",
           "product": "Web Browsers CVE",
-          "severity": "",
-          "cvss": "",
+          "severity": "MEDIUM",
+          "cvss": "5.4",
           "cve": "CVE-2026-148118",
           "source": "Browser CVE",
           "published": "2026-12-09T05:07:28+00:00"
@@ -4625,15 +4625,15 @@
           "published": "2026-12-09T05:07:27+00:00"
         },
         {
-          "title": "CVE-2026-148015",
+          "title": "[MEDIUM 5.4] CVE-2026-148015",
           "version": "",
-          "summary": "<p><strong>Vendors:</strong> google</p>\n<hr />\n<p>Race condition in WebAppInstalls in Google Chrome on on Mac prior to 159.0.8154.58 allowed a remote attacker to spoof UI elements via a crafted HTML page. (Chromium security severity: Low)</p>",
+          "summary": "<p><strong>CVSS:</strong> 5.4 MEDIUM<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:L<br />\n<strong>Vendors:</strong> google</p>\n<hr />\n<p>Race condition in WebAppInstalls in Google Chrome on on Mac prior to 159.0.8154.58 allowed a remote attacker to spoof UI elements via a crafted HTML page. (Chromium security severity: Low)</p>",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148015",
           "category": "security",
           "vendor": "Major Web Browsers",
           "product": "Web Browsers CVE",
-          "severity": "",
-          "cvss": "",
+          "severity": "MEDIUM",
+          "cvss": "5.4",
           "cve": "CVE-2026-148015",
           "source": "Browser CVE",
           "published": "2026-12-09T05:07:27+00:00"
