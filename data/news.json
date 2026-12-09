@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T02:39:19.551068+00:00",
+  "generated": "2026-12-09T02:54:19.104708+00:00",
   "article_count": 7361,
   "days_to_keep": 365,
   "latest_releases": [
@@ -4317,15 +4317,15 @@
           "published": "2026-12-09T05:07:29+00:00"
         },
         {
-          "title": "CVE-2026-148047",
+          "title": "[HIGH 8.8] CVE-2026-148047",
           "version": "",
-          "summary": "<p><strong>Vendors:</strong> google</p>\n<hr />\n<p>Use after free in Media in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Low)</p>",
+          "summary": "<p><strong>CVSS:</strong> 8.8 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> google</p>\n<hr />\n<p>Use after free in Media in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Low)</p>",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148047",
           "category": "security",
           "vendor": "Major Web Browsers",
           "product": "Web Browsers CVE",
-          "severity": "",
-          "cvss": "",
+          "severity": "HIGH",
+          "cvss": "8.8",
           "cve": "CVE-2026-148047",
           "source": "Browser CVE",
           "published": "2026-12-09T05:07:29+00:00"
@@ -4457,15 +4457,15 @@
           "published": "2026-12-09T05:07:28+00:00"
         },
         {
-          "title": "CVE-2026-148034",
+          "title": "[HIGH 8.8] CVE-2026-148034",
           "version": "",
-          "summary": "<p><strong>Vendors:</strong> google</p>\n<hr />\n<p>Use after free in Input in Google Chrome prior to 159.0.8154.58 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code inside the sandbox via a crafted Chrome extension. (Chromium security severity: Low)</p>",
+          "summary": "<p><strong>CVSS:</strong> 8.8 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> google</p>\n<hr />\n<p>Use after free in Input in Google Chrome prior to 159.0.8154.58 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code inside the sandbox via a crafted Chrome extension. (Chromium security severity: Low)</p>",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148034",
           "category": "security",
           "vendor": "Major Web Browsers",
           "product": "Web Browsers CVE",
-          "severity": "",
-          "cvss": "",
+          "severity": "HIGH",
+          "cvss": "8.8",
           "cve": "CVE-2026-148034",
           "source": "Browser CVE",
           "published": "2026-12-09T05:07:28+00:00"
@@ -4555,15 +4555,15 @@
           "published": "2026-12-09T05:07:28+00:00"
         },
         {
-          "title": "CVE-2026-147868",
+          "title": "[HIGH 8.8] CVE-2026-147868",
           "version": "",
-          "summary": "<p><strong>Vendors:</strong> google</p>\n<hr />\n<p>Use after free in PDFium in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted PDF file. (Chromium security severity: Low)</p>",
+          "summary": "<p><strong>CVSS:</strong> 8.8 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> google</p>\n<hr />\n<p>Use after free in PDFium in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted PDF file. (Chromium security severity: Low)</p>",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147868",
           "category": "security",
           "vendor": "Major Web Browsers",
           "product": "Web Browsers CVE",
-          "severity": "",
-          "cvss": "",
+          "severity": "HIGH",
+          "cvss": "8.8",
           "cve": "CVE-2026-147868",
           "source": "Browser CVE",
           "published": "2026-12-09T05:07:28+00:00"
