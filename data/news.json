@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T18:39:17.261972+00:00",
+  "generated": "2026-12-09T18:54:27.957291+00:00",
   "article_count": 7363,
   "days_to_keep": 365,
   "latest_releases": [
@@ -3016,7 +3016,7 @@
     {
       "title": "Prerequisites for FSLogix - FSLogix",
       "version": "",
-      "summary": "Prerequisites Summarize this article for me In this article Important An upcoming change to Windows, included in the April 2026 Windows Server update, the default Kerberos encryption type is changing from RC4 to AES-SHA1.  ...rs upgrade to the latest version of FSLogix as quickly as their deployment processFSLogix provides hotfix releases that.",
+      "summary": "Prerequisites Summarize this article for me In this article Important An upcoming change to Windows, included in the April 2026 Windows Server update, the default Kerberos encryption type is changing from RC4 to AES-SHA1. Note We recommend customers upgrade to the latest version of FSLogix as quickly as... FSLogix provides hotfix releases that.",
       "url": "https://learn.microsoft.com/en-us/fslogix/overview-prerequisites",
       "category": "releases",
       "vendor": "Microsoft",
@@ -46975,6 +46975,20 @@
           "published": "2026-11-10T21:00:00+00:00"
         },
         {
+          "title": "CVE-2026-69492 Windows Partition Management Driver Elevation of Privilege Vulnerability",
+          "version": "",
+          "summary": "Updated an acknowledgement. This is an informational change only.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69492",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2026-69492",
+          "source": "Microsoft CVE",
+          "published": "2026-11-10T21:00:00+00:00"
+        },
+        {
           "title": "CVE-2026-68839 Windows USB Mass Storage Class Driver Remote Code Execution Vulnerability",
           "version": "",
           "summary": "Updated an acknowledgement. This is an informational change only.",
@@ -56925,6 +56939,20 @@
           "severity": "",
           "cvss": "",
           "cve": "CVE-2026-69351",
+          "source": "Microsoft CVE",
+          "published": "2026-10-14T19:00:00+00:00"
+        },
+        {
+          "title": "CVE-2026-69334 Windows Volume Manager Extension Driver Remote Code Execution Vulnerability",
+          "version": "",
+          "summary": "Updated an acknowledgement. This is an informational change only.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69334",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2026-69334",
           "source": "Microsoft CVE",
           "published": "2026-10-14T19:00:00+00:00"
         },
@@ -85895,34 +85923,6 @@
           "published": "2026-09-10T03:09:50+00:00"
         },
         {
-          "title": "CVE-2026-69492 Windows Partition Management Driver Elevation of Privilege Vulnerability",
-          "version": "",
-          "summary": "Updated an acknowledgement. This is an informational change only.",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69492",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-69492",
-          "source": "Microsoft CVE",
-          "published": "2026-09-09T19:00:00+00:00"
-        },
-        {
-          "title": "CVE-2026-69334 Windows Volume Manager Extension Driver Remote Code Execution Vulnerability",
-          "version": "",
-          "summary": "Updated an acknowledgement. This is an informational change only.",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69334",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-69334",
-          "source": "Microsoft CVE",
-          "published": "2026-09-09T19:00:00+00:00"
-        },
-        {
           "title": "CVE-2026-69777 Windows DHCP Client Elevation of Privilege Vulnerability",
           "version": "",
           "summary": "Updated an acknowledgement. This is an informational change only.",
@@ -100420,7 +100420,7 @@
         {
           "title": "Prerequisites for FSLogix - FSLogix",
           "version": "",
-          "summary": "Prerequisites Summarize this article for me In this article Important An upcoming change to Windows, included in the April 2026 Windows Server update, the default Kerberos encryption type is changing from RC4 to AES-SHA1.  ...rs upgrade to the latest version of FSLogix as quickly as their deployment processFSLogix provides hotfix releases that.",
+          "summary": "Prerequisites Summarize this article for me In this article Important An upcoming change to Windows, included in the April 2026 Windows Server update, the default Kerberos encryption type is changing from RC4 to AES-SHA1. Note We recommend customers upgrade to the latest version of FSLogix as quickly as... FSLogix provides hotfix releases that.",
           "url": "https://learn.microsoft.com/en-us/fslogix/overview-prerequisites",
           "category": "releases",
           "vendor": "Microsoft",
