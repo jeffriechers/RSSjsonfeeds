@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-09T14:24:17.153352+00:00",
-  "article_count": 7361,
+  "generated": "2026-12-09T14:39:22.752188+00:00",
+  "article_count": 7362,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -104333,6 +104333,20 @@
     "blogs": {
       "title": "Product Blogs & Vendor News",
       "items": [
+        {
+          "title": "Imprivata EAM now supports Omnissa Horizon Cloud",
+          "version": "",
+          "summary": "Imprivata EAM now supports Omnissa Horizon Cloud",
+          "url": "https://www.omnissa.com/newsroom/blog/imprivata-eam-now-supports-omnissa-horizon-cloud",
+          "category": "blogs",
+          "vendor": "Omnissa",
+          "product": "Tech Zone",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Omnissa Tech Zone Blogs",
+          "published": "2026-12-09T23:29:50+00:00"
+        },
         {
           "title": "AI accelerates Linux vulnerability discovery",
           "version": "",
