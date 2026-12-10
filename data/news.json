@@ -1,8 +1,22 @@
 {
-  "generated": "2026-12-10T14:24:15.613975+00:00",
-  "article_count": 7489,
+  "generated": "2026-12-10T14:39:23.586420+00:00",
+  "article_count": 7491,
   "days_to_keep": 365,
   "latest_releases": [
+    {
+      "title": "New - NetScaler VPX FIPS Release 13.1 Build 37.296",
+      "version": "",
+      "summary": "New downloads are available for NetScaler",
+      "url": "http://www.citrix.com/downloads/citrix-adc/virtual-appliances/netscaler-vpx-release-131-FIPS.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "NetScaler",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix NetScaler",
+      "published": "2026-12-10T23:30:00+00:00"
+    },
     {
       "title": "New - NetScaler VPX Release (Maintenance Phase) 14.1-73.66",
       "version": "",
@@ -814,20 +828,6 @@
       "cve": "",
       "source": "Citrix UniconOS",
       "published": "2026-11-14T04:00:00+00:00"
-    },
-    {
-      "title": "New - NetScaler VPX FIPS Release 13.1 Build 37.293",
-      "version": "",
-      "summary": "New downloads are available for NetScaler",
-      "url": "http://www.citrix.com/downloads/citrix-adc/virtual-appliances/netscaler-vpx-release-131-FIPS.html",
-      "category": "releases",
-      "vendor": "Citrix",
-      "product": "NetScaler",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Citrix NetScaler",
-      "published": "2026-11-12T23:30:00+00:00"
     },
     {
       "title": "New - NetScaler VPX Release (Maintenance Phase) 14.1-73.58",
@@ -4488,6 +4488,34 @@
     "security": {
       "title": "Security Advisories",
       "items": [
+        {
+          "title": "[CRITICAL 9.3] CVE-2026-141111",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 9.3 CRITICAL<br />\n<strong>Vector:</strong> CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L<br />\n<strong>Vendors:</strong> citrix</p>\n<hr />\n<p>Multiple memory-overflow vulnerabilities in NetScaler Gateway and AAA virtual-server handling can lead to unpredictable or erroneous behavior including Denial of Service and potential remote code execution.\n\n\nThis issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.41, before 14.1-73.64 FIPS, and before 13.1-37.295 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.41.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141111",
+          "category": "security",
+          "vendor": "Citrix",
+          "product": "Citrix CVE",
+          "severity": "CRITICAL",
+          "cvss": "9.3",
+          "cve": "CVE-2026-141111",
+          "source": "Citrix CVE",
+          "published": "2026-12-10T19:25:02+00:00"
+        },
+        {
+          "title": "[CRITICAL 9.4] CVE-2026-141110",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 9.4 CRITICAL<br />\n<strong>Vector:</strong> CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H<br />\n<strong>Vendors:</strong> citrix</p>\n<hr />\n<p>Vulnerability in Citrix NetScaler SVM.\n\nThis issue affects NetScaler SVM: before 14.1-73.64 and before 13.1-64.43.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141110",
+          "category": "security",
+          "vendor": "Citrix",
+          "product": "Citrix CVE",
+          "severity": "CRITICAL",
+          "cvss": "9.4",
+          "cve": "CVE-2026-141110",
+          "source": "Citrix CVE",
+          "published": "2026-12-10T19:00:55+00:00"
+        },
         {
           "title": "CVE-2026-104212",
           "version": "",
@@ -99162,6 +99190,20 @@
       "title": "Product Releases & Updates",
       "items": [
         {
+          "title": "New - NetScaler VPX FIPS Release 13.1 Build 37.296",
+          "version": "",
+          "summary": "New downloads are available for NetScaler",
+          "url": "http://www.citrix.com/downloads/citrix-adc/virtual-appliances/netscaler-vpx-release-131-FIPS.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "NetScaler",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix NetScaler",
+          "published": "2026-12-10T23:30:00+00:00"
+        },
+        {
           "title": "New - NetScaler VPX Release (Maintenance Phase) 14.1-73.66",
           "version": "",
           "summary": "New downloads are available for NetScaler",
@@ -99972,20 +100014,6 @@
           "cve": "",
           "source": "Citrix UniconOS",
           "published": "2026-11-14T04:00:00+00:00"
-        },
-        {
-          "title": "New - NetScaler VPX FIPS Release 13.1 Build 37.293",
-          "version": "",
-          "summary": "New downloads are available for NetScaler",
-          "url": "http://www.citrix.com/downloads/citrix-adc/virtual-appliances/netscaler-vpx-release-131-FIPS.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "NetScaler",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix NetScaler",
-          "published": "2026-11-12T23:30:00+00:00"
         },
         {
           "title": "New - NetScaler VPX Release (Maintenance Phase) 14.1-73.58",
