@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T21:24:22.303254+00:00",
-  "article_count": 7541,
+  "generated": "2026-12-10T21:39:23.995517+00:00",
+  "article_count": 7544,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -4541,6 +4541,48 @@
           "severity": "",
           "cvss": "",
           "cve": "",
+          "source": "Microsoft CVE",
+          "published": "2026-12-10T21:00:00+00:00"
+        },
+        {
+          "title": "CVE-2026-145712 Windows Distributed File System (DFS) Elevation of Privilege Vulnerability",
+          "version": "",
+          "summary": "<p>Out-of-bounds read in Windows Distributed File System (DFS) allows an authorized attacker to elevate privileges locally.</p>",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145712",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2026-145712",
+          "source": "Microsoft CVE",
+          "published": "2026-12-10T21:00:00+00:00"
+        },
+        {
+          "title": "CVE-2026-145711 Windows Admin Center Elevation of Privilege Vulnerability",
+          "version": "",
+          "summary": "<p>Relative path traversal in Windows Admin Center allows an authorized attacker to elevate privileges over a network.</p>",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145711",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2026-145711",
+          "source": "Microsoft CVE",
+          "published": "2026-12-10T21:00:00+00:00"
+        },
+        {
+          "title": "CVE-2026-139933 Microsoft Teams SDK Spoofing Vulnerability",
+          "version": "",
+          "summary": "<p>Improper verification of cryptographic signature in Microsoft Teams SDK allows an unauthorized attacker to perform spoofing over a network.</p>",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139933",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2026-139933",
           "source": "Microsoft CVE",
           "published": "2026-12-10T21:00:00+00:00"
         },
