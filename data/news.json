@@ -1,8 +1,22 @@
 {
-  "generated": "2026-12-10T13:24:22.446548+00:00",
-  "article_count": 7488,
+  "generated": "2026-12-10T13:39:30.693781+00:00",
+  "article_count": 7489,
   "days_to_keep": 365,
   "latest_releases": [
+    {
+      "title": "New - NetScaler VPX FIPS Release 13.1 Build 37.296",
+      "version": "",
+      "summary": "New downloads are available for NetScaler",
+      "url": "http://www.citrix.com/downloads/citrix-adc/virtual-appliances/netscaler-vpx-release-131-FIPS.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "NetScaler",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix NetScaler",
+      "published": "2026-12-10T23:30:00+00:00"
+    },
     {
       "title": "New - NetScaler VPX Release (Maintenance Phase) 14.1-73.66",
       "version": "",
@@ -382,7 +396,7 @@
       "published": "2026-12-10T04:00:00+00:00"
     },
     {
-      "title": "New - Download Elias 18 to UniconOS Management Tool",
+      "title": "New - Download Elias 18 to UniconOS Management Migration Tool",
       "version": "",
       "summary": "New downloads are available for Citrix UniconOS Download",
       "url": "http://www.citrix.com/downloads/Elux-Download-Pages/Elux-Scout-Tool/ELIAS18-to-UniconOS-Management.html",
@@ -422,6 +436,20 @@
       "cve": "",
       "source": "Microsoft FSLogix",
       "published": "2026-12-09T17:36:19+00:00"
+    },
+    {
+      "title": "adobereader",
+      "version": "2026.3.22210",
+      "summary": "View, print, sign, and annotate PDF files.",
+      "url": "https://community.chocolatey.org/packages/adobereader/2026.3.22210",
+      "category": "releases",
+      "vendor": "Chocolatey",
+      "product": "adobereader",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Chocolatey Packages",
+      "published": "2026-12-09T17:12:41+00:00"
     },
     {
       "title": "What's new in Azure Virtual Desktop? - Azure - Azure Virtual Desktop",
@@ -800,20 +828,6 @@
       "cve": "",
       "source": "Citrix UniconOS",
       "published": "2026-11-14T04:00:00+00:00"
-    },
-    {
-      "title": "New - NetScaler VPX FIPS Release 13.1 Build 37.293",
-      "version": "",
-      "summary": "New downloads are available for NetScaler",
-      "url": "http://www.citrix.com/downloads/citrix-adc/virtual-appliances/netscaler-vpx-release-131-FIPS.html",
-      "category": "releases",
-      "vendor": "Citrix",
-      "product": "NetScaler",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Citrix NetScaler",
-      "published": "2026-11-12T23:30:00+00:00"
     },
     {
       "title": "New - NetScaler VPX Release (Maintenance Phase) 14.1-73.58",
@@ -4444,6 +4458,10 @@
     {
       "product": "Provisioning Services",
       "count": 7
+    },
+    {
+      "product": "adobereader",
+      "count": 1
     },
     {
       "product": "microsoft-edge",
@@ -99144,6 +99162,20 @@
       "title": "Product Releases & Updates",
       "items": [
         {
+          "title": "New - NetScaler VPX FIPS Release 13.1 Build 37.296",
+          "version": "",
+          "summary": "New downloads are available for NetScaler",
+          "url": "http://www.citrix.com/downloads/citrix-adc/virtual-appliances/netscaler-vpx-release-131-FIPS.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "NetScaler",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix NetScaler",
+          "published": "2026-12-10T23:30:00+00:00"
+        },
+        {
           "title": "New - NetScaler VPX Release (Maintenance Phase) 14.1-73.66",
           "version": "",
           "summary": "New downloads are available for NetScaler",
@@ -99522,7 +99554,7 @@
           "published": "2026-12-10T04:00:00+00:00"
         },
         {
-          "title": "New - Download Elias 18 to UniconOS Management Tool",
+          "title": "New - Download Elias 18 to UniconOS Management Migration Tool",
           "version": "",
           "summary": "New downloads are available for Citrix UniconOS Download",
           "url": "http://www.citrix.com/downloads/Elux-Download-Pages/Elux-Scout-Tool/ELIAS18-to-UniconOS-Management.html",
@@ -99562,6 +99594,20 @@
           "cve": "",
           "source": "Microsoft FSLogix",
           "published": "2026-12-09T17:36:19+00:00"
+        },
+        {
+          "title": "adobereader",
+          "version": "2026.3.22210",
+          "summary": "View, print, sign, and annotate PDF files.",
+          "url": "https://community.chocolatey.org/packages/adobereader/2026.3.22210",
+          "category": "releases",
+          "vendor": "Chocolatey",
+          "product": "adobereader",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Chocolatey Packages",
+          "published": "2026-12-09T17:12:41+00:00"
         },
         {
           "title": "What's new in Azure Virtual Desktop? - Azure - Azure Virtual Desktop",
@@ -99940,20 +99986,6 @@
           "cve": "",
           "source": "Citrix UniconOS",
           "published": "2026-11-14T04:00:00+00:00"
-        },
-        {
-          "title": "New - NetScaler VPX FIPS Release 13.1 Build 37.293",
-          "version": "",
-          "summary": "New downloads are available for NetScaler",
-          "url": "http://www.citrix.com/downloads/citrix-adc/virtual-appliances/netscaler-vpx-release-131-FIPS.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "NetScaler",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix NetScaler",
-          "published": "2026-11-12T23:30:00+00:00"
         },
         {
           "title": "New - NetScaler VPX Release (Maintenance Phase) 14.1-73.58",
