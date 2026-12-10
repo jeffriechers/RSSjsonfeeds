@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T10:54:14.094599+00:00",
-  "article_count": 7432,
+  "generated": "2026-12-10T11:09:14.404512+00:00",
+  "article_count": 7433,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -44,6 +44,20 @@
       "cve": "",
       "source": "Citrix UniconOS",
       "published": "2026-12-10T04:00:00+00:00"
+    },
+    {
+      "title": "OneDrive Crash SQLITE_ERROR - Microsoft Q&A",
+      "version": "",
+      "summary": "Non-persistent OneDrive deployments require current FSLogix and a per-machine OneDrive installation. ^3^ This is particularly relevant because FSLogix 26.08 fixed an issue where OneDrive cloud-only placeholders could become corrupted during container mirror-back, producing sync errors or a sync-client crash loop. ^4^ That release note does not.",
+      "url": "https://learn.microsoft.com/en-us/answers/questions/6096829/onedrive-crash-sqlite-error",
+      "category": "releases",
+      "vendor": "Microsoft",
+      "product": "FSLogix",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Microsoft FSLogix",
+      "published": "2026-12-09T17:36:19+00:00"
     },
     {
       "title": "What's new in Azure Virtual Desktop? - Azure - Azure Virtual Desktop",
@@ -4053,7 +4067,7 @@
     },
     {
       "product": "FSLogix",
-      "count": 8
+      "count": 9
     },
     {
       "product": "NetScaler Console",
@@ -98400,6 +98414,20 @@
           "cve": "",
           "source": "Citrix UniconOS",
           "published": "2026-12-10T04:00:00+00:00"
+        },
+        {
+          "title": "OneDrive Crash SQLITE_ERROR - Microsoft Q&A",
+          "version": "",
+          "summary": "Non-persistent OneDrive deployments require current FSLogix and a per-machine OneDrive installation. ^3^ This is particularly relevant because FSLogix 26.08 fixed an issue where OneDrive cloud-only placeholders could become corrupted during container mirror-back, producing sync errors or a sync-client crash loop. ^4^ That release note does not.",
+          "url": "https://learn.microsoft.com/en-us/answers/questions/6096829/onedrive-crash-sqlite-error",
+          "category": "releases",
+          "vendor": "Microsoft",
+          "product": "FSLogix",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Microsoft FSLogix",
+          "published": "2026-12-09T17:36:19+00:00"
         },
         {
           "title": "What's new in Azure Virtual Desktop? - Azure - Azure Virtual Desktop",
