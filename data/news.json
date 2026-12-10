@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T16:54:21.249122+00:00",
+  "generated": "2026-12-10T17:09:25.631495+00:00",
   "article_count": 7506,
   "days_to_keep": 365,
   "latest_releases": [
@@ -4491,7 +4491,7 @@
         {
           "title": "[HIGH 8.7] CVE-2026-141121",
           "version": "",
-          "summary": "<p><strong>CVSS:</strong> 8.7 HIGH<br />\n<strong>Vector:</strong> CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N<br />\n<strong>Vendors:</strong> citrix</p>\n<hr />\n<p>Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.\n\nThis issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.</p>",
+          "summary": "<p><strong>CVSS:</strong> 8.7 HIGH<br />\n<strong>Vector:</strong> CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N<br />\n<strong>Vendors:</strong> citrix<br />\n<strong>Weaknesses:</strong> CWE-74</p>\n<hr />\n<p>Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.\n\nThis issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.</p>",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141121",
           "category": "security",
           "vendor": "Citrix",
