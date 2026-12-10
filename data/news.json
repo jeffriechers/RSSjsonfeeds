@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T19:09:16.887579+00:00",
-  "article_count": 7507,
+  "generated": "2026-12-10T19:24:23.045996+00:00",
+  "article_count": 7510,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -4488,6 +4488,48 @@
     "security": {
       "title": "Security Advisories",
       "items": [
+        {
+          "title": "CVE-2026-105519 Microsoft Internet Information Services Remote Code Execution Vulnerability",
+          "version": "",
+          "summary": "<p>Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.</p>",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2026-105519",
+          "source": "Microsoft CVE",
+          "published": "2026-12-10T21:00:00+00:00"
+        },
+        {
+          "title": "CVE-2026-145713 Microsoft AutoUpdate (MAU) Elevation of Privilege Vulnerability",
+          "version": "",
+          "summary": "<p>Relative path traversal in Microsoft AutoUpdate (MAU) allows an authorized attacker to elevate privileges locally.</p>",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145713",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2026-145713",
+          "source": "Microsoft CVE",
+          "published": "2026-12-10T21:00:00+00:00"
+        },
+        {
+          "title": "CVE-2026-145693 Microsoft Exchange Server Spoofing Vulnerability",
+          "version": "",
+          "summary": "Added an FAQ explaining special circumstances regarding the installation of Exchange Subscription Edition (SE) Cumulative Update 1. Customer running Exchange Server should read this [Exchange Blog Post](https://techcommunity.microsoft.com/blog/exchange/released-exchange-subscription-edition-se-cumulative-update-1/4581076).",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2026-145693",
+          "source": "Microsoft CVE",
+          "published": "2026-12-10T21:00:00+00:00"
+        },
         {
           "title": "[HIGH 8.7] CVE-2026-141121",
           "version": "",
