@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T07:39:15.672767+00:00",
+  "generated": "2026-12-10T07:54:18.921844+00:00",
   "article_count": 7402,
   "days_to_keep": 365,
   "latest_releases": [
@@ -240,6 +240,20 @@
       "cve": "",
       "source": "Microsoft FSLogix",
       "published": "2026-12-02T05:04:05+00:00"
+    },
+    {
+      "title": "New - Citrix CDF Control Tool",
+      "version": "",
+      "summary": "New downloads are available for Tools and Utilities",
+      "url": "http://www.citrix.com/downloads/citrix-tools/citrixtoolspage/CitrixCDFControlTool.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "Citrix Tools",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix Tools",
+      "published": "2026-12-01T23:30:00+00:00"
     },
     {
       "title": "New - Citrix Workspace app for Windows CR 2701 Technical Preview",
@@ -2311,20 +2325,6 @@
       "cvss": "",
       "cve": "",
       "source": "Citrix NetScaler",
-      "published": "2026-06-01T23:30:00+00:00"
-    },
-    {
-      "title": "New - Citrix CDF Control Tool",
-      "version": "",
-      "summary": "New downloads are available for Tools and Utilities",
-      "url": "http://www.citrix.com/downloads/citrix-tools/citrixtoolspage/CitrixCDFControlTool.html",
-      "category": "releases",
-      "vendor": "Citrix",
-      "product": "Citrix Tools",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Citrix Tools",
       "published": "2026-06-01T23:30:00+00:00"
     },
     {
@@ -98178,6 +98178,20 @@
           "published": "2026-12-02T05:04:05+00:00"
         },
         {
+          "title": "New - Citrix CDF Control Tool",
+          "version": "",
+          "summary": "New downloads are available for Tools and Utilities",
+          "url": "http://www.citrix.com/downloads/citrix-tools/citrixtoolspage/CitrixCDFControlTool.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Citrix Tools",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix Tools",
+          "published": "2026-12-01T23:30:00+00:00"
+        },
+        {
           "title": "New - Citrix Workspace app for Windows CR 2701 Technical Preview",
           "version": "",
           "summary": "New downloads are available for Citrix Workspace app",
@@ -100247,20 +100261,6 @@
           "cvss": "",
           "cve": "",
           "source": "Citrix NetScaler",
-          "published": "2026-06-01T23:30:00+00:00"
-        },
-        {
-          "title": "New - Citrix CDF Control Tool",
-          "version": "",
-          "summary": "New downloads are available for Tools and Utilities",
-          "url": "http://www.citrix.com/downloads/citrix-tools/citrixtoolspage/CitrixCDFControlTool.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Citrix Tools",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix Tools",
           "published": "2026-06-01T23:30:00+00:00"
         },
         {
