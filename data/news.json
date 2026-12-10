@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T00:09:15.539214+00:00",
-  "article_count": 7367,
+  "generated": "2026-12-10T00:24:21.355496+00:00",
+  "article_count": 7368,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -4092,6 +4092,20 @@
     "security": {
       "title": "Security Advisories",
       "items": [
+        {
+          "title": "[MEDIUM 6.8] CVE-2026-142639",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 6.8 MEDIUM<br />\n<strong>Vector:</strong> CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N<br />\n<strong>Vendors:</strong> google<br />\n<strong>Weaknesses:</strong> CWE-674</p>\n<hr />\n<p>Uncontrolled Recursion (CWE-674) in textual rule compilation (yr_re_node_destroy() in libyara/re.c and _yr_atoms_tree_node_destroy() in libyara/atoms.c) in Google VirusTotal YARA versions 3.9.0 before 4.6.0 allows an attacker to cause a Denial of Service (C-stack overflow and process termination) via a crafted textual YARA rule containing deeply nested regular expression or hex-string '|' alternatives or parenthesized groups.\n\n\n\nBecause YARA's Bison grammars constructed unbounded left-deep Abstract Syntax Trees (ASTs) in constant parser stack space after RE_MAX_AST_LEVELS enforcement was removed in 3.9.0, failing rule compilation with ERROR_REGULAR_EXPRESSION_TOO_COMPLEX or a parse error caused recursive AST destruction to exhaust the C call stack. This issue is triggered through normal textual rule compilation in yara, yarac, or libyara and does not require loading pre-compiled rules.\n\n\n\nYARA 4.6.0 resolves this by enforcing RE_MAX_AST_LEVELS (2000) in libyara/re_grammar.y and libyara/hex_grammar.y and converting yr_re_node_destroy() and _yr_atoms_tree_node_destroy() to iterative in-place destruction.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142639",
+          "category": "security",
+          "vendor": "Major Web Browsers",
+          "product": "Web Browsers CVE",
+          "severity": "MEDIUM",
+          "cvss": "6.8",
+          "cve": "CVE-2026-142639",
+          "source": "Browser CVE",
+          "published": "2026-12-10T03:52:53+00:00"
+        },
         {
           "title": "[HIGH 8.4] CVE-2026-0020",
           "version": "",
