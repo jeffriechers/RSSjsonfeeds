@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T12:09:21.608972+00:00",
-  "article_count": 7472,
+  "generated": "2026-12-10T12:24:18.416282+00:00",
+  "article_count": 7474,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -330,6 +330,34 @@
       "version": "",
       "summary": "New downloads are available for NetScaler",
       "url": "http://www.citrix.com/downloads/citrix-adc/firmware/release-13-1-build-64-43.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "NetScaler",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix NetScaler",
+      "published": "2026-12-10T23:30:00+00:00"
+    },
+    {
+      "title": "New - NetScaler SDX Bundle (Maintenance Phase) 13.1-64.43",
+      "version": "",
+      "summary": "New downloads are available for NetScaler",
+      "url": "http://www.citrix.com/downloads/citrix-adc/service-delivery-appliances/sdx-bundle-13-1-64-43.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "NetScaler",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix NetScaler",
+      "published": "2026-12-10T23:30:00+00:00"
+    },
+    {
+      "title": "New - NetScaler SDX Bundle (Maintenance Phase) 14.1-73.66",
+      "version": "",
+      "summary": "New downloads are available for NetScaler",
+      "url": "http://www.citrix.com/downloads/citrix-adc/service-delivery-appliances/sdx-bundle-14-1-73-66.html",
       "category": "releases",
       "vendor": "Citrix",
       "product": "NetScaler",
@@ -4375,7 +4403,7 @@
   "release_activity": [
     {
       "product": "NetScaler",
-      "count": 85
+      "count": 87
     },
     {
       "product": "Workspace App",
@@ -99246,6 +99274,34 @@
           "version": "",
           "summary": "New downloads are available for NetScaler",
           "url": "http://www.citrix.com/downloads/citrix-adc/firmware/release-13-1-build-64-43.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "NetScaler",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix NetScaler",
+          "published": "2026-12-10T23:30:00+00:00"
+        },
+        {
+          "title": "New - NetScaler SDX Bundle (Maintenance Phase) 13.1-64.43",
+          "version": "",
+          "summary": "New downloads are available for NetScaler",
+          "url": "http://www.citrix.com/downloads/citrix-adc/service-delivery-appliances/sdx-bundle-13-1-64-43.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "NetScaler",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix NetScaler",
+          "published": "2026-12-10T23:30:00+00:00"
+        },
+        {
+          "title": "New - NetScaler SDX Bundle (Maintenance Phase) 14.1-73.66",
+          "version": "",
+          "summary": "New downloads are available for NetScaler",
+          "url": "http://www.citrix.com/downloads/citrix-adc/service-delivery-appliances/sdx-bundle-14-1-73-66.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "NetScaler",
