@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T17:39:29.019850+00:00",
-  "article_count": 7506,
+  "generated": "2026-12-10T17:54:15.717016+00:00",
+  "article_count": 7507,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -106745,6 +106745,20 @@
     "blogs": {
       "title": "Product Blogs & Vendor News",
       "items": [
+        {
+          "title": "Workspace ONE Assist Session Summaries capture every fix",
+          "version": "",
+          "summary": "Workspace ONE Assist Session Summaries capture every fix",
+          "url": "https://www.omnissa.com/newsroom/blog/workspace-one-assist-session-summaries-capture-every-fix",
+          "category": "blogs",
+          "vendor": "Omnissa",
+          "product": "Tech Zone",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Omnissa Tech Zone Blogs",
+          "published": "2026-12-10T21:33:51+00:00"
+        },
         {
           "title": "NetScaler WAF Signatures Update v190",
           "version": "",
