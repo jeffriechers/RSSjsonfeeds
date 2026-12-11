@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T10:54:15.945516+00:00",
+  "generated": "2026-12-11T11:09:18.379120+00:00",
   "article_count": 7547,
   "days_to_keep": 365,
   "latest_releases": [
@@ -452,6 +452,20 @@
       "published": "2026-12-10T23:30:00+00:00"
     },
     {
+      "title": "OneDrive Crash SQLITE_ERROR - Microsoft Q&A",
+      "version": "",
+      "summary": "Non-persistent OneDrive deployments require current FSLogix and a per-machine OneDrive installation. ^3^ This is particularly relevant because FSLogix 26.08 fixed an issue where OneDrive cloud-only placeholders could become corrupted during container mirror-back, producing sync errors or a sync-client crash loop. ^4^ That release note does not.",
+      "url": "https://learn.microsoft.com/en-us/answers/questions/6096829/onedrive-crash-sqlite-error",
+      "category": "releases",
+      "vendor": "Microsoft",
+      "product": "FSLogix",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Microsoft FSLogix",
+      "published": "2026-12-10T15:50:41+00:00"
+    },
+    {
       "title": "New - Download UniconOS Management (Scout)",
       "version": "",
       "summary": "New downloads are available for Citrix UniconOS Download",
@@ -492,20 +506,6 @@
       "cve": "",
       "source": "Citrix UniconOS",
       "published": "2026-12-10T04:00:00+00:00"
-    },
-    {
-      "title": "OneDrive Crash SQLITE_ERROR - Microsoft Q&A",
-      "version": "",
-      "summary": "Non-persistent OneDrive deployments require current FSLogix and a per-machine OneDrive installation. ^3^ This is particularly relevant because FSLogix 26.08 fixed an issue where OneDrive cloud-only placeholders could become corrupted during container mirror-back, producing sync errors or a sync-client crash loop. ^4^ That release note does not.",
-      "url": "https://learn.microsoft.com/en-us/answers/questions/6096829/onedrive-crash-sqlite-error",
-      "category": "releases",
-      "vendor": "Microsoft",
-      "product": "FSLogix",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Microsoft FSLogix",
-      "published": "2026-12-09T17:36:19+00:00"
     },
     {
       "title": "adobereader",
@@ -100394,6 +100394,20 @@
           "published": "2026-12-10T23:30:00+00:00"
         },
         {
+          "title": "OneDrive Crash SQLITE_ERROR - Microsoft Q&A",
+          "version": "",
+          "summary": "Non-persistent OneDrive deployments require current FSLogix and a per-machine OneDrive installation. ^3^ This is particularly relevant because FSLogix 26.08 fixed an issue where OneDrive cloud-only placeholders could become corrupted during container mirror-back, producing sync errors or a sync-client crash loop. ^4^ That release note does not.",
+          "url": "https://learn.microsoft.com/en-us/answers/questions/6096829/onedrive-crash-sqlite-error",
+          "category": "releases",
+          "vendor": "Microsoft",
+          "product": "FSLogix",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Microsoft FSLogix",
+          "published": "2026-12-10T15:50:41+00:00"
+        },
+        {
           "title": "New - Download UniconOS Management (Scout)",
           "version": "",
           "summary": "New downloads are available for Citrix UniconOS Download",
@@ -100434,20 +100448,6 @@
           "cve": "",
           "source": "Citrix UniconOS",
           "published": "2026-12-10T04:00:00+00:00"
-        },
-        {
-          "title": "OneDrive Crash SQLITE_ERROR - Microsoft Q&A",
-          "version": "",
-          "summary": "Non-persistent OneDrive deployments require current FSLogix and a per-machine OneDrive installation. ^3^ This is particularly relevant because FSLogix 26.08 fixed an issue where OneDrive cloud-only placeholders could become corrupted during container mirror-back, producing sync errors or a sync-client crash loop. ^4^ That release note does not.",
-          "url": "https://learn.microsoft.com/en-us/answers/questions/6096829/onedrive-crash-sqlite-error",
-          "category": "releases",
-          "vendor": "Microsoft",
-          "product": "FSLogix",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Microsoft FSLogix",
-          "published": "2026-12-09T17:36:19+00:00"
         },
         {
           "title": "adobereader",
