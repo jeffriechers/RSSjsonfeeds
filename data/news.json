@@ -1,8 +1,22 @@
 {
-  "generated": "2026-12-11T05:39:20.780283+00:00",
-  "article_count": 7544,
+  "generated": "2026-12-11T05:54:20.657733+00:00",
+  "article_count": 7545,
   "days_to_keep": 365,
   "latest_releases": [
+    {
+      "title": "New - Citrix Workspace app 2611 for HTML5",
+      "version": "",
+      "summary": "New downloads are available for Citrix Workspace app",
+      "url": "http://www.citrix.com/downloads/workspace-app/html5/workspace-app-for-html5-latest.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "Workspace App",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix Workspace App Updates",
+      "published": "2026-12-11T23:30:00+00:00"
+    },
     {
       "title": "New - NetScaler VPX FIPS Release 13.1 Build 37.296",
       "version": "",
@@ -1418,10 +1432,10 @@
       "published": "2026-10-13T23:30:00+00:00"
     },
     {
-      "title": "New - Citrix Workspace app 2607 for HTML5",
+      "title": "New - Citrix Workspace app 2607 for HTML5 SDK",
       "version": "",
       "summary": "New downloads are available for Citrix Workspace app",
-      "url": "http://www.citrix.com/downloads/workspace-app/html5/workspace-app-for-html5-latest.html",
+      "url": "http://www.citrix.com/downloads/workspace-app/html5/workspace-app-for-html5-sdk-latest.html",
       "category": "releases",
       "vendor": "Citrix",
       "product": "Workspace App",
@@ -1432,10 +1446,10 @@
       "published": "2026-10-13T23:30:00+00:00"
     },
     {
-      "title": "New - Citrix Workspace app 2607 for HTML5 SDK",
+      "title": "New - Citrix Workspace app 2607 for HTML5",
       "version": "",
       "summary": "New downloads are available for Citrix Workspace app",
-      "url": "http://www.citrix.com/downloads/workspace-app/html5/workspace-app-for-html5-sdk-latest.html",
+      "url": "http://www.citrix.com/downloads/workspace-app/legacy-workspace-app-for-html5/workspace-app-for-html5-2607.html",
       "category": "releases",
       "vendor": "Citrix",
       "product": "Workspace App",
@@ -4421,7 +4435,7 @@
     },
     {
       "product": "Workspace App",
-      "count": 76
+      "count": 77
     },
     {
       "product": "Citrix DaaS",
@@ -99904,6 +99918,20 @@
       "title": "Product Releases & Updates",
       "items": [
         {
+          "title": "New - Citrix Workspace app 2611 for HTML5",
+          "version": "",
+          "summary": "New downloads are available for Citrix Workspace app",
+          "url": "http://www.citrix.com/downloads/workspace-app/html5/workspace-app-for-html5-latest.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Workspace App",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix Workspace App Updates",
+          "published": "2026-12-11T23:30:00+00:00"
+        },
+        {
           "title": "New - NetScaler VPX FIPS Release 13.1 Build 37.296",
           "version": "",
           "summary": "New downloads are available for NetScaler",
@@ -101318,10 +101346,10 @@
           "published": "2026-10-13T23:30:00+00:00"
         },
         {
-          "title": "New - Citrix Workspace app 2607 for HTML5",
+          "title": "New - Citrix Workspace app 2607 for HTML5 SDK",
           "version": "",
           "summary": "New downloads are available for Citrix Workspace app",
-          "url": "http://www.citrix.com/downloads/workspace-app/html5/workspace-app-for-html5-latest.html",
+          "url": "http://www.citrix.com/downloads/workspace-app/html5/workspace-app-for-html5-sdk-latest.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "Workspace App",
@@ -101332,10 +101360,10 @@
           "published": "2026-10-13T23:30:00+00:00"
         },
         {
-          "title": "New - Citrix Workspace app 2607 for HTML5 SDK",
+          "title": "New - Citrix Workspace app 2607 for HTML5",
           "version": "",
           "summary": "New downloads are available for Citrix Workspace app",
-          "url": "http://www.citrix.com/downloads/workspace-app/html5/workspace-app-for-html5-sdk-latest.html",
+          "url": "http://www.citrix.com/downloads/workspace-app/legacy-workspace-app-for-html5/workspace-app-for-html5-2607.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "Workspace App",
