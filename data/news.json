@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T07:54:16.520092+00:00",
+  "generated": "2026-12-11T08:09:16.978318+00:00",
   "article_count": 7548,
   "days_to_keep": 365,
   "latest_releases": [
@@ -49625,6 +49625,20 @@
           "published": "2026-11-10T21:00:00+00:00"
         },
         {
+          "title": "CVE-2026-73016 DirectWrite Remote Code Execution Vulnerability",
+          "version": "",
+          "summary": "Updated an acknowledgement. This is an informational change only.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-73016",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2026-73016",
+          "source": "Microsoft CVE",
+          "published": "2026-11-10T21:00:00+00:00"
+        },
+        {
           "title": "CVE-2026-83978 Windows Biometric Service Elevation of Privilege Vulnerability",
           "version": "",
           "summary": "Updated an acknowledgement. This is an informational change only.",
@@ -59449,6 +59463,20 @@
           "severity": "",
           "cvss": "",
           "cve": "CVE-2026-70584",
+          "source": "Microsoft CVE",
+          "published": "2026-10-14T19:00:00+00:00"
+        },
+        {
+          "title": "CVE-2026-77499 Windows DHCP Server Denial of Service Vulnerability",
+          "version": "",
+          "summary": "Updated an acknowledgement. This is an informational change only.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-77499",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2026-77499",
           "source": "Microsoft CVE",
           "published": "2026-10-14T19:00:00+00:00"
         },
@@ -80215,6 +80243,34 @@
           "published": "2026-10-05T18:35:24+00:00"
         },
         {
+          "title": "Chromium: CVE-2025-2137 Out of bounds read in V8",
+          "version": "",
+          "summary": "Information published.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-2137",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2025-2137",
+          "source": "Microsoft CVE",
+          "published": "2026-10-04T14:13:35+00:00"
+        },
+        {
+          "title": "Chromium: CVE-2025-1920 Type Confusion in V8",
+          "version": "",
+          "summary": "Information published.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-1920",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2025-1920",
+          "source": "Microsoft CVE",
+          "published": "2026-10-04T14:13:15+00:00"
+        },
+        {
           "title": "Chromium: CVE-2025-10502 Heap buffer overflow in ANGLE",
           "version": "",
           "summary": "Information published.",
@@ -82455,6 +82511,34 @@
           "published": "2026-09-24T19:00:00+00:00"
         },
         {
+          "title": "CVE-2026-69732 Windows Link Layer Topology Discovery Protocol Remote Code Execution Vulnerability",
+          "version": "",
+          "summary": "Updated an acknowledgement. This is an informational change only.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69732",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2026-69732",
+          "source": "Microsoft CVE",
+          "published": "2026-09-24T19:00:00+00:00"
+        },
+        {
+          "title": "CVE-2026-68894 Windows Error Reporting Elevation of Privilege Vulnerability",
+          "version": "",
+          "summary": "Updated an acknowledgement. This is an informational change only.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-68894",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2026-68894",
+          "source": "Microsoft CVE",
+          "published": "2026-09-24T19:00:00+00:00"
+        },
+        {
           "title": "CVE-2026-69681 Virtual Hard Disk (VHD) Miniport Driver Elevation of Privilege Vulernability",
           "version": "",
           "summary": "Updated an acknowledgement. This is an informational change only.",
@@ -83827,6 +83911,20 @@
           "published": "2026-09-17T19:00:00+00:00"
         },
         {
+          "title": "CVE-2026-80080 Microsoft Office Word Remote Code Execution Vulnerability",
+          "version": "",
+          "summary": "Microsoft is announcing the availability of the security updates for Microsoft Office for Mac. Customers running affected Mac software should install the update for their product to be protected from this vulnerability. Customers running other Microsoft Office software do not need to take any action. See the [Release Notes](https://go.microsoft.com/fwlink/p/?linkid=831049) for more information and download links.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-80080",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2026-80080",
+          "source": "Microsoft CVE",
+          "published": "2026-09-17T19:00:00+00:00"
+        },
+        {
           "title": "CVE-2026-80087 Microsoft Office Information Disclosure Vulnerability",
           "version": "",
           "summary": "Microsoft is announcing the availability of the security updates for Microsoft Office for Mac. Customers running affected Mac software should install the update for their product to be protected from this vulnerability. Customers running other Microsoft Office software do not need to take any action. See the [Release Notes](https://go.microsoft.com/fwlink/p/?linkid=831049) for more information and download links.",
@@ -84499,6 +84597,20 @@
           "published": "2026-09-15T19:00:00+00:00"
         },
         {
+          "title": "CVE-2026-81355 Virtual Hard Disk (VHD) Miniport Driver Remote Code Execution Vulnerability",
+          "version": "",
+          "summary": "Updated an acknowledgement. This is an informational change only.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-81355",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2026-81355",
+          "source": "Microsoft CVE",
+          "published": "2026-09-15T19:00:00+00:00"
+        },
+        {
           "title": "CVE-2026-68824 Connected User Experiences and Telemetry Elevation of Privilege Vulnerability",
           "version": "",
           "summary": "Updated an acknowledgement. This is an informational change only.",
@@ -84639,6 +84751,20 @@
           "published": "2026-09-15T19:00:00+00:00"
         },
         {
+          "title": "CVE-2026-69314 Windows Device Association Broker Service Elevation of Privilege Vulnerability",
+          "version": "",
+          "summary": "Updated an acknowledgement. This is an informational change only.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69314",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2026-69314",
+          "source": "Microsoft CVE",
+          "published": "2026-09-15T19:00:00+00:00"
+        },
+        {
           "title": "CVE-2026-69321 Windows Power Dependency Coordinator Tampering Vulnerability",
           "version": "",
           "summary": "Updated an acknowledgement. This is an informational change only.",
@@ -84719,6 +84845,20 @@
           "severity": "",
           "cvss": "",
           "cve": "CVE-2026-65812",
+          "source": "Microsoft CVE",
+          "published": "2026-09-15T19:00:00+00:00"
+        },
+        {
+          "title": "CVE-2026-81963 Windows Update Stack Elevation of Privilege Vulnerability",
+          "version": "",
+          "summary": "Updated an acknowledgement. This is an informational change only.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-81963",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2026-81963",
           "source": "Microsoft CVE",
           "published": "2026-09-15T19:00:00+00:00"
         },
@@ -88111,118 +88251,6 @@
           "published": "2026-09-11T19:00:06+00:00"
         },
         {
-          "title": "CVE-2026-73016 DirectWrite Remote Code Execution Vulnerability",
-          "version": "",
-          "summary": "Updated an acknowledgement. This is an informational change only.",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-73016",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-73016",
-          "source": "Microsoft CVE",
-          "published": "2026-09-11T19:00:00+00:00"
-        },
-        {
-          "title": "CVE-2026-77499 Windows DHCP Server Denial of Service Vulnerability",
-          "version": "",
-          "summary": "Updated an acknowledgement. This is an informational change only.",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-77499",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-77499",
-          "source": "Microsoft CVE",
-          "published": "2026-09-11T19:00:00+00:00"
-        },
-        {
-          "title": "CVE-2026-69732 Windows Link Layer Topology Discovery Protocol Remote Code Execution Vulnerability",
-          "version": "",
-          "summary": "Updated an acknowledgement. This is an informational change only.",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69732",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-69732",
-          "source": "Microsoft CVE",
-          "published": "2026-09-11T19:00:00+00:00"
-        },
-        {
-          "title": "CVE-2026-68894 Windows Error Reporting Elevation of Privilege Vulnerability",
-          "version": "",
-          "summary": "Updated an acknowledgement. This is an informational change only.",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-68894",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-68894",
-          "source": "Microsoft CVE",
-          "published": "2026-09-11T19:00:00+00:00"
-        },
-        {
-          "title": "CVE-2026-81355 Virtual Hard Disk (VHD) Miniport Driver Remote Code Execution Vulnerability",
-          "version": "",
-          "summary": "Updated an acknowledgement. This is an informational change only.",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-81355",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-81355",
-          "source": "Microsoft CVE",
-          "published": "2026-09-11T19:00:00+00:00"
-        },
-        {
-          "title": "CVE-2026-80080 Microsoft Office Word Remote Code Execution Vulnerability",
-          "version": "",
-          "summary": "Updated an acknowledgement. This is an informational change only.",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-80080",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-80080",
-          "source": "Microsoft CVE",
-          "published": "2026-09-11T19:00:00+00:00"
-        },
-        {
-          "title": "CVE-2026-69314 Windows Device Association Broker Service Elevation of Privilege Vulnerability",
-          "version": "",
-          "summary": "Updated an acknowledgement. This is an informational change only.",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69314",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-69314",
-          "source": "Microsoft CVE",
-          "published": "2026-09-11T19:00:00+00:00"
-        },
-        {
-          "title": "CVE-2026-81963 Windows Update Stack Elevation of Privilege Vulnerability",
-          "version": "",
-          "summary": "Updated an acknowledgement. This is an informational change only.",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-81963",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-81963",
-          "source": "Microsoft CVE",
-          "published": "2026-09-11T19:00:00+00:00"
-        },
-        {
           "title": "CVE-2026-77490 Microsoft Edge (Chromium-based) Spoofing Vulnerability",
           "version": "",
           "summary": "<p>Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Edge (Chromium-based) allows an unauthorized attacker to perform spoofing over a network.</p>",
@@ -88431,34 +88459,6 @@
           "cve": "CVE-2026-54124",
           "source": "Microsoft CVE",
           "published": "2026-09-11T19:00:00+00:00"
-        },
-        {
-          "title": "Chromium: CVE-2025-2137 Out of bounds read in V8",
-          "version": "",
-          "summary": "Information published.",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-2137",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2025-2137",
-          "source": "Microsoft CVE",
-          "published": "2026-09-11T13:44:19+00:00"
-        },
-        {
-          "title": "Chromium: CVE-2025-1920 Type Confusion in V8",
-          "version": "",
-          "summary": "Information published.",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-1920",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2025-1920",
-          "source": "Microsoft CVE",
-          "published": "2026-09-11T13:44:10+00:00"
         },
         {
           "title": "Chromium: CVE-2026-85046 Type confusion in V8",
