@@ -1,8 +1,50 @@
 {
-  "generated": "2026-12-11T06:09:19.968992+00:00",
-  "article_count": 7546,
+  "generated": "2026-12-11T06:24:25.122494+00:00",
+  "article_count": 7548,
   "days_to_keep": 365,
   "latest_releases": [
+    {
+      "title": "New - Virtual Channel SDKs",
+      "version": "",
+      "summary": "New downloads are available for Citrix Workspace app",
+      "url": "http://www.citrix.com/downloads/workspace-app/virtual-channel-sdks/virtual-channel-sdk.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "Workspace App",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix Workspace App Updates",
+      "published": "2026-12-11T23:30:00+00:00"
+    },
+    {
+      "title": "New - Citrix Workspace app 2611 for ChromeOS",
+      "version": "",
+      "summary": "New downloads are available for Citrix Workspace app",
+      "url": "http://www.citrix.com/downloads/workspace-app/chrome/workspace-app-for-chrome-latest.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "Workspace App",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix Workspace App Updates",
+      "published": "2026-12-11T23:30:00+00:00"
+    },
+    {
+      "title": "New - Citrix Workspace app 2611 for ChromeOS SDK",
+      "version": "",
+      "summary": "New downloads are available for Citrix Workspace app",
+      "url": "http://www.citrix.com/downloads/workspace-app/chrome/workspace-app-for-chrome-sdk-latest.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "Workspace App",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix Workspace App Updates",
+      "published": "2026-12-11T23:30:00+00:00"
+    },
     {
       "title": "New - Citrix Workspace app 2611 for HTML5",
       "version": "",
@@ -1250,20 +1292,6 @@
       "published": "2026-10-31T04:00:00+00:00"
     },
     {
-      "title": "New - Virtual Channel SDKs",
-      "version": "",
-      "summary": "New downloads are available for Citrix Workspace app",
-      "url": "http://www.citrix.com/downloads/workspace-app/virtual-channel-sdks/virtual-channel-sdk.html",
-      "category": "releases",
-      "vendor": "Citrix",
-      "product": "Workspace App",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Citrix Workspace App Updates",
-      "published": "2026-10-30T23:30:00+00:00"
-    },
-    {
       "title": "New - Citrix Workspace app 2608 for Linux",
       "version": "",
       "summary": "New downloads are available for Citrix Workspace app",
@@ -1418,34 +1446,6 @@
       "published": "2026-10-14T03:00:00+00:00"
     },
     {
-      "title": "New - Citrix Workspace app 2607 for ChromeOS",
-      "version": "",
-      "summary": "New downloads are available for Citrix Workspace app",
-      "url": "http://www.citrix.com/downloads/workspace-app/chrome/workspace-app-for-chrome-latest.html",
-      "category": "releases",
-      "vendor": "Citrix",
-      "product": "Workspace App",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Citrix Workspace App Updates",
-      "published": "2026-10-13T23:30:00+00:00"
-    },
-    {
-      "title": "New - Citrix Workspace app 2607 for ChromeOS SDK",
-      "version": "",
-      "summary": "New downloads are available for Citrix Workspace app",
-      "url": "http://www.citrix.com/downloads/workspace-app/chrome/workspace-app-for-chrome-sdk-latest.html",
-      "category": "releases",
-      "vendor": "Citrix",
-      "product": "Workspace App",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Citrix Workspace App Updates",
-      "published": "2026-10-13T23:30:00+00:00"
-    },
-    {
       "title": "New - Citrix Workspace app 2607 for HTML5",
       "version": "",
       "summary": "New downloads are available for Citrix Workspace app",
@@ -1464,6 +1464,34 @@
       "version": "",
       "summary": "New downloads are available for Citrix Workspace app",
       "url": "http://www.citrix.com/downloads/workspace-app/legacy-workspace-app-for-html5/workspace-app-for-html5-sdk-2607.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "Workspace App",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix Workspace App Updates",
+      "published": "2026-10-13T23:30:00+00:00"
+    },
+    {
+      "title": "New - Citrix Workspace app 2607 for ChromeOS",
+      "version": "",
+      "summary": "New downloads are available for Citrix Workspace app",
+      "url": "http://www.citrix.com/downloads/workspace-app/legacy-workspace-app-for-chrome/workspace-app-for-chrome-2607.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "Workspace App",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix Workspace App Updates",
+      "published": "2026-10-13T23:30:00+00:00"
+    },
+    {
+      "title": "New - Citrix Workspace app 2607 for ChromeOS SDK",
+      "version": "",
+      "summary": "New downloads are available for Citrix Workspace app",
+      "url": "http://www.citrix.com/downloads/workspace-app/legacy-workspace-app-for-chrome/workspace-app-for-chrome-sdk-2607.html",
       "category": "releases",
       "vendor": "Citrix",
       "product": "Workspace App",
@@ -4449,7 +4477,7 @@
     },
     {
       "product": "Workspace App",
-      "count": 78
+      "count": 80
     },
     {
       "product": "Citrix DaaS",
@@ -99932,6 +99960,48 @@
       "title": "Product Releases & Updates",
       "items": [
         {
+          "title": "New - Virtual Channel SDKs",
+          "version": "",
+          "summary": "New downloads are available for Citrix Workspace app",
+          "url": "http://www.citrix.com/downloads/workspace-app/virtual-channel-sdks/virtual-channel-sdk.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Workspace App",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix Workspace App Updates",
+          "published": "2026-12-11T23:30:00+00:00"
+        },
+        {
+          "title": "New - Citrix Workspace app 2611 for ChromeOS",
+          "version": "",
+          "summary": "New downloads are available for Citrix Workspace app",
+          "url": "http://www.citrix.com/downloads/workspace-app/chrome/workspace-app-for-chrome-latest.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Workspace App",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix Workspace App Updates",
+          "published": "2026-12-11T23:30:00+00:00"
+        },
+        {
+          "title": "New - Citrix Workspace app 2611 for ChromeOS SDK",
+          "version": "",
+          "summary": "New downloads are available for Citrix Workspace app",
+          "url": "http://www.citrix.com/downloads/workspace-app/chrome/workspace-app-for-chrome-sdk-latest.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Workspace App",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix Workspace App Updates",
+          "published": "2026-12-11T23:30:00+00:00"
+        },
+        {
           "title": "New - Citrix Workspace app 2611 for HTML5",
           "version": "",
           "summary": "New downloads are available for Citrix Workspace app",
@@ -101178,20 +101248,6 @@
           "published": "2026-10-31T04:00:00+00:00"
         },
         {
-          "title": "New - Virtual Channel SDKs",
-          "version": "",
-          "summary": "New downloads are available for Citrix Workspace app",
-          "url": "http://www.citrix.com/downloads/workspace-app/virtual-channel-sdks/virtual-channel-sdk.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Workspace App",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix Workspace App Updates",
-          "published": "2026-10-30T23:30:00+00:00"
-        },
-        {
           "title": "New - Citrix Workspace app 2608 for Linux",
           "version": "",
           "summary": "New downloads are available for Citrix Workspace app",
@@ -101346,34 +101402,6 @@
           "published": "2026-10-14T03:00:00+00:00"
         },
         {
-          "title": "New - Citrix Workspace app 2607 for ChromeOS",
-          "version": "",
-          "summary": "New downloads are available for Citrix Workspace app",
-          "url": "http://www.citrix.com/downloads/workspace-app/chrome/workspace-app-for-chrome-latest.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Workspace App",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix Workspace App Updates",
-          "published": "2026-10-13T23:30:00+00:00"
-        },
-        {
-          "title": "New - Citrix Workspace app 2607 for ChromeOS SDK",
-          "version": "",
-          "summary": "New downloads are available for Citrix Workspace app",
-          "url": "http://www.citrix.com/downloads/workspace-app/chrome/workspace-app-for-chrome-sdk-latest.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Workspace App",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix Workspace App Updates",
-          "published": "2026-10-13T23:30:00+00:00"
-        },
-        {
           "title": "New - Citrix Workspace app 2607 for HTML5",
           "version": "",
           "summary": "New downloads are available for Citrix Workspace app",
@@ -101392,6 +101420,34 @@
           "version": "",
           "summary": "New downloads are available for Citrix Workspace app",
           "url": "http://www.citrix.com/downloads/workspace-app/legacy-workspace-app-for-html5/workspace-app-for-html5-sdk-2607.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Workspace App",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix Workspace App Updates",
+          "published": "2026-10-13T23:30:00+00:00"
+        },
+        {
+          "title": "New - Citrix Workspace app 2607 for ChromeOS",
+          "version": "",
+          "summary": "New downloads are available for Citrix Workspace app",
+          "url": "http://www.citrix.com/downloads/workspace-app/legacy-workspace-app-for-chrome/workspace-app-for-chrome-2607.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Workspace App",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix Workspace App Updates",
+          "published": "2026-10-13T23:30:00+00:00"
+        },
+        {
+          "title": "New - Citrix Workspace app 2607 for ChromeOS SDK",
+          "version": "",
+          "summary": "New downloads are available for Citrix Workspace app",
+          "url": "http://www.citrix.com/downloads/workspace-app/legacy-workspace-app-for-chrome/workspace-app-for-chrome-sdk-2607.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "Workspace App",
