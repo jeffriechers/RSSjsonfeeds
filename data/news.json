@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T09:54:15.464425+00:00",
-  "article_count": 7548,
+  "generated": "2026-12-11T10:09:21.539547+00:00",
+  "article_count": 7547,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -4454,20 +4454,6 @@
       "cve": "",
       "source": "Citrix Workspace App Updates",
       "published": "2025-12-12T23:30:00+00:00"
-    },
-    {
-      "title": "New - Archived downloads – older StoreFront 2507 LTSR CUs and base release",
-      "version": "",
-      "summary": "New downloads are available for StoreFront",
-      "url": "http://www.citrix.com/downloads/storefront/product-software/storefront-2507-ltsr-cu-archive.html",
-      "category": "releases",
-      "vendor": "Citrix",
-      "product": "StoreFront",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Citrix StoreFront Local",
-      "published": "2025-12-11T10:00:00+00:00"
     }
   ],
   "release_activity": [
@@ -4508,12 +4494,12 @@
       "count": 8
     },
     {
-      "product": "StoreFront",
+      "product": "Provisioning Services",
       "count": 7
     },
     {
-      "product": "Provisioning Services",
-      "count": 7
+      "product": "StoreFront",
+      "count": 6
     },
     {
       "product": "adobereader",
@@ -104410,20 +104396,6 @@
           "cve": "",
           "source": "Citrix Workspace App Updates",
           "published": "2025-12-12T23:30:00+00:00"
-        },
-        {
-          "title": "New - Archived downloads – older StoreFront 2507 LTSR CUs and base release",
-          "version": "",
-          "summary": "New downloads are available for StoreFront",
-          "url": "http://www.citrix.com/downloads/storefront/product-software/storefront-2507-ltsr-cu-archive.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "StoreFront",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix StoreFront Local",
-          "published": "2025-12-11T10:00:00+00:00"
         }
       ]
     },
