@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T14:09:17.672449+00:00",
-  "article_count": 7547,
+  "generated": "2026-12-11T14:24:19.612257+00:00",
+  "article_count": 7548,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -107347,6 +107347,20 @@
     "blogs": {
       "title": "Product Blogs & Vendor News",
       "items": [
+        {
+          "title": "DISA publishes an official STIG for Omnissa Horizon",
+          "version": "",
+          "summary": "DISA publishes an official STIG for Omnissa Horizon",
+          "url": "https://www.omnissa.com/newsroom/blog/disa-publishes-official-stig-omnissa-horizon",
+          "category": "blogs",
+          "vendor": "Omnissa",
+          "product": "Tech Zone",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Omnissa Tech Zone Blogs",
+          "published": "2026-12-11T21:43:58+00:00"
+        },
         {
           "title": "Workspace ONE Assist Session Summaries capture every fix",
           "version": "",
