@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T23:24:10.801860+00:00",
-  "article_count": 6706,
+  "generated": "2026-12-12T23:39:07.234694+00:00",
+  "article_count": 6702,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -4412,62 +4412,6 @@
       "cve": "",
       "source": "Citrix DaaS Local",
       "published": "2025-12-14T21:00:00+00:00"
-    },
-    {
-      "title": "New - Citrix Workspace app for Linux - Certificate Identity Declaration SDK -2508.10",
-      "version": "",
-      "summary": "New downloads are available for Citrix Workspace app",
-      "url": "http://www.citrix.com/downloads/workspace-app/linux-sdks/linux-certificate-identity-declaration-sdk2.html",
-      "category": "releases",
-      "vendor": "Citrix",
-      "product": "Workspace App",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Citrix Workspace App Updates",
-      "published": "2025-12-12T23:30:00+00:00"
-    },
-    {
-      "title": "New - Citrix Workspace app for Linux - Platform Optimization SDK -2508.10",
-      "version": "",
-      "summary": "New downloads are available for Citrix Workspace app",
-      "url": "http://www.citrix.com/downloads/workspace-app/linux-sdks/linux-platform-optimization-sdk2.html",
-      "category": "releases",
-      "vendor": "Citrix",
-      "product": "Workspace App",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Citrix Workspace App Updates",
-      "published": "2025-12-12T23:30:00+00:00"
-    },
-    {
-      "title": "New - Citrix Workspace app 2508.10 for Linux",
-      "version": "",
-      "summary": "New downloads are available for Citrix Workspace app",
-      "url": "http://www.citrix.com/downloads/workspace-app/legacy-workspace-app-for-linux/workspace-app-for-linux-250810.html",
-      "category": "releases",
-      "vendor": "Citrix",
-      "product": "Workspace App",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Citrix Workspace App Updates",
-      "published": "2025-12-12T23:30:00+00:00"
-    },
-    {
-      "title": "New - Citrix Workspace app for Linux - Credential Insertion SDK - 2508.10",
-      "version": "",
-      "summary": "New downloads are available for Citrix Workspace app",
-      "url": "http://www.citrix.com/downloads/workspace-app/linux-sdks/linux-credential-insertion-sdk-250810.html",
-      "category": "releases",
-      "vendor": "Citrix",
-      "product": "Workspace App",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Citrix Workspace App Updates",
-      "published": "2025-12-12T23:30:00+00:00"
     }
   ],
   "release_activity": [
@@ -4477,7 +4421,7 @@
     },
     {
       "product": "Workspace App",
-      "count": 80
+      "count": 76
     },
     {
       "product": "Citrix DaaS",
@@ -92556,62 +92500,6 @@
           "cve": "",
           "source": "Citrix DaaS Local",
           "published": "2025-12-14T21:00:00+00:00"
-        },
-        {
-          "title": "New - Citrix Workspace app for Linux - Certificate Identity Declaration SDK -2508.10",
-          "version": "",
-          "summary": "New downloads are available for Citrix Workspace app",
-          "url": "http://www.citrix.com/downloads/workspace-app/linux-sdks/linux-certificate-identity-declaration-sdk2.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Workspace App",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix Workspace App Updates",
-          "published": "2025-12-12T23:30:00+00:00"
-        },
-        {
-          "title": "New - Citrix Workspace app for Linux - Platform Optimization SDK -2508.10",
-          "version": "",
-          "summary": "New downloads are available for Citrix Workspace app",
-          "url": "http://www.citrix.com/downloads/workspace-app/linux-sdks/linux-platform-optimization-sdk2.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Workspace App",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix Workspace App Updates",
-          "published": "2025-12-12T23:30:00+00:00"
-        },
-        {
-          "title": "New - Citrix Workspace app 2508.10 for Linux",
-          "version": "",
-          "summary": "New downloads are available for Citrix Workspace app",
-          "url": "http://www.citrix.com/downloads/workspace-app/legacy-workspace-app-for-linux/workspace-app-for-linux-250810.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Workspace App",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix Workspace App Updates",
-          "published": "2025-12-12T23:30:00+00:00"
-        },
-        {
-          "title": "New - Citrix Workspace app for Linux - Credential Insertion SDK - 2508.10",
-          "version": "",
-          "summary": "New downloads are available for Citrix Workspace app",
-          "url": "http://www.citrix.com/downloads/workspace-app/linux-sdks/linux-credential-insertion-sdk-250810.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Workspace App",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix Workspace App Updates",
-          "published": "2025-12-12T23:30:00+00:00"
         }
       ]
     },
