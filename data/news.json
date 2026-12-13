@@ -1,8 +1,22 @@
 {
-  "generated": "2026-12-13T11:24:06.277391+00:00",
+  "generated": "2026-12-13T11:39:12.993950+00:00",
   "article_count": 6702,
   "days_to_keep": 365,
   "latest_releases": [
+    {
+      "title": "OneDrive stops picking up SharePoint changes in Windows Server 2025 RemoteApp sessions with FSLogix - Microsoft Q&A",
+      "version": "",
+      "summary": "The FSLogix 26.08 release notes list several OneDrive-related fixes, which shows this area changed in that release. Microsoft references: OneDrive sync app on virtual desktops: https://learn.microsoft.com/sharepoint/sync-vdi-support OneDrive with a RemoteApp in Azure Virtual Desktop:.",
+      "url": "https://learn.microsoft.com/en-us/answers/questions/6088714/onedrive-stops-picking-up-sharepoint-changes-in-wi",
+      "category": "releases",
+      "vendor": "Microsoft",
+      "product": "FSLogix",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Microsoft FSLogix",
+      "published": "2026-12-12T06:41:38+00:00"
+    },
     {
       "title": "New - Virtual Channel SDKs",
       "version": "",
@@ -716,20 +730,6 @@
       "cve": "",
       "source": "Chocolatey Packages",
       "published": "2026-12-02T23:12:00+00:00"
-    },
-    {
-      "title": "OneDrive stops picking up SharePoint changes in Windows Server 2025 RemoteApp sessions with FSLogix - Microsoft Q&A",
-      "version": "",
-      "summary": "The FSLogix 26.08 release notes list several OneDrive-related fixes, which shows this area changed in that release. Microsoft references: OneDrive sync app on virtual desktops: https://learn.microsoft.com/sharepoint/sync-vdi-support OneDrive with a RemoteApp in Azure Virtual Desktop:.",
-      "url": "https://learn.microsoft.com/en-us/answers/questions/6088714/onedrive-stops-picking-up-sharepoint-changes-in-wi",
-      "category": "releases",
-      "vendor": "Microsoft",
-      "product": "FSLogix",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Microsoft FSLogix",
-      "published": "2026-12-02T05:04:05+00:00"
     },
     {
       "title": "New - Citrix CDF Control Tool",
@@ -88092,6 +88092,20 @@
       "title": "Product Releases & Updates",
       "items": [
         {
+          "title": "OneDrive stops picking up SharePoint changes in Windows Server 2025 RemoteApp sessions with FSLogix - Microsoft Q&A",
+          "version": "",
+          "summary": "The FSLogix 26.08 release notes list several OneDrive-related fixes, which shows this area changed in that release. Microsoft references: OneDrive sync app on virtual desktops: https://learn.microsoft.com/sharepoint/sync-vdi-support OneDrive with a RemoteApp in Azure Virtual Desktop:.",
+          "url": "https://learn.microsoft.com/en-us/answers/questions/6088714/onedrive-stops-picking-up-sharepoint-changes-in-wi",
+          "category": "releases",
+          "vendor": "Microsoft",
+          "product": "FSLogix",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Microsoft FSLogix",
+          "published": "2026-12-12T06:41:38+00:00"
+        },
+        {
           "title": "New - Virtual Channel SDKs",
           "version": "",
           "summary": "New downloads are available for Citrix Workspace app",
@@ -88804,20 +88818,6 @@
           "cve": "",
           "source": "Chocolatey Packages",
           "published": "2026-12-02T23:12:00+00:00"
-        },
-        {
-          "title": "OneDrive stops picking up SharePoint changes in Windows Server 2025 RemoteApp sessions with FSLogix - Microsoft Q&A",
-          "version": "",
-          "summary": "The FSLogix 26.08 release notes list several OneDrive-related fixes, which shows this area changed in that release. Microsoft references: OneDrive sync app on virtual desktops: https://learn.microsoft.com/sharepoint/sync-vdi-support OneDrive with a RemoteApp in Azure Virtual Desktop:.",
-          "url": "https://learn.microsoft.com/en-us/answers/questions/6088714/onedrive-stops-picking-up-sharepoint-changes-in-wi",
-          "category": "releases",
-          "vendor": "Microsoft",
-          "product": "FSLogix",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Microsoft FSLogix",
-          "published": "2026-12-02T05:04:05+00:00"
         },
         {
           "title": "New - Citrix CDF Control Tool",
