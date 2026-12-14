@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-14T16:39:10.862710+00:00",
-  "article_count": 6703,
+  "generated": "2026-12-14T16:54:12.298126+00:00",
+  "article_count": 6704,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -4492,6 +4492,20 @@
     "security": {
       "title": "Security Advisories",
       "items": [
+        {
+          "title": "[CRITICAL 9.5] CVE-2026-115487",
+          "version": "",
+          "summary": "<p><strong>CVSS:</strong> 9.5 CRITICAL<br />\n<strong>Vector:</strong> CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:H/SI:H/SA:H<br />\n<strong>Vendors:</strong> google<br />\n<strong>Weaknesses:</strong> CWE-306, CWE-862</p>\n<hr />\n<p>Missing authentication for critical function in Google MCP Toolbox (genai-toolbox) versions 0.26.0 through 1.14.0 allows unauthenticated remote attackers to execute privileged tools and modify downstream Google Cloud resources via tool-level Authorized() method overrides when UseClientOAuth is disabled.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115487",
+          "category": "security",
+          "vendor": "Major Web Browsers",
+          "product": "Web Browsers CVE",
+          "severity": "CRITICAL",
+          "cvss": "9.5",
+          "cve": "CVE-2026-115487",
+          "source": "Browser CVE",
+          "published": "2026-12-14T20:29:42+00:00"
+        },
         {
           "title": "CVE-2026-105519 Microsoft Internet Information Services Remote Code Execution Vulnerability",
           "version": "",
