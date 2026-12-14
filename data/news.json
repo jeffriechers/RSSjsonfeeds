@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-14T15:24:11.169480+00:00",
-  "article_count": 6702,
+  "generated": "2026-12-14T15:39:15.752592+00:00",
+  "article_count": 6703,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -95451,6 +95451,20 @@
     "blogs": {
       "title": "Product Blogs & Vendor News",
       "items": [
+        {
+          "title": "Intelligence-UEM Modern Integration: data you can trust",
+          "version": "",
+          "summary": "Intelligence-UEM Modern Integration: data you can trust",
+          "url": "https://www.omnissa.com/newsroom/blog/intelligence-uem-modern-integration-data-you-can-trust",
+          "category": "blogs",
+          "vendor": "Omnissa",
+          "product": "Tech Zone",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Omnissa Tech Zone Blogs",
+          "published": "2026-12-15T01:45:31+00:00"
+        },
         {
           "title": "NetScaler WAF Signatures Update v191",
           "version": "",
