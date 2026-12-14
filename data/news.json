@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-14T23:24:09.513712+00:00",
-  "article_count": 6735,
+  "generated": "2026-12-14T23:39:08.888275+00:00",
+  "article_count": 6734,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -4384,20 +4384,6 @@
       "cve": "",
       "source": "Citrix StoreFront Local",
       "published": "2025-12-15T10:00:00+00:00"
-    },
-    {
-      "title": "New - Citrix Virtual Apps and Desktops 7 2507 LTSR, Cumulative Update 1 – All Editions",
-      "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
-      "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2507ltsr-cu1-all-editions.html",
-      "category": "releases",
-      "vendor": "Citrix",
-      "product": "Citrix DaaS",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Citrix DaaS Local",
-      "published": "2025-12-14T23:30:00+00:00"
     }
   ],
   "release_activity": [
@@ -4411,7 +4397,7 @@
     },
     {
       "product": "Citrix DaaS",
-      "count": 59
+      "count": 58
     },
     {
       "product": "Nutanix",
@@ -92906,20 +92892,6 @@
           "cve": "",
           "source": "Citrix StoreFront Local",
           "published": "2025-12-15T10:00:00+00:00"
-        },
-        {
-          "title": "New - Citrix Virtual Apps and Desktops 7 2507 LTSR, Cumulative Update 1 – All Editions",
-          "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
-          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2507ltsr-cu1-all-editions.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Citrix DaaS",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix DaaS Local",
-          "published": "2025-12-14T23:30:00+00:00"
         }
       ]
     },
