@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T22:39:08.828436+00:00",
+  "generated": "2026-12-14T22:54:09.978783+00:00",
   "article_count": 6735,
   "days_to_keep": 365,
   "latest_releases": [
@@ -4591,15 +4591,15 @@
           "published": "2026-12-15T02:22:04+00:00"
         },
         {
-          "title": "CVE-2026-145397",
+          "title": "[HIGH 8.8] CVE-2026-145397",
           "version": "",
-          "summary": "<p><strong>Vendors:</strong> apple</p>\n<hr />\n<p>An out-of-bounds write issue was addressed with improved memory handling. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.</p>",
+          "summary": "<p><strong>CVSS:</strong> 8.8 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> apple<br />\n<strong>Weaknesses:</strong> CWE-787</p>\n<hr />\n<p>An out-of-bounds write issue was addressed with improved memory handling. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.</p>",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145397",
           "category": "security",
           "vendor": "Major Web Browsers",
           "product": "Web Browsers CVE",
-          "severity": "",
-          "cvss": "",
+          "severity": "HIGH",
+          "cvss": "8.8",
           "cve": "CVE-2026-145397",
           "source": "Browser CVE",
           "published": "2026-12-15T02:22:03+00:00"
@@ -4689,15 +4689,15 @@
           "published": "2026-12-15T02:21:57+00:00"
         },
         {
-          "title": "CVE-2026-132519",
+          "title": "[HIGH 8.8] CVE-2026-132519",
           "version": "",
-          "summary": "<p><strong>Vendors:</strong> apple</p>\n<hr />\n<p>An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in Safari 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.</p>",
+          "summary": "<p><strong>CVSS:</strong> 8.8 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> apple<br />\n<strong>Weaknesses:</strong> CWE-787</p>\n<hr />\n<p>An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in Safari 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.</p>",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132519",
           "category": "security",
           "vendor": "Major Web Browsers",
           "product": "Web Browsers CVE",
-          "severity": "",
-          "cvss": "",
+          "severity": "HIGH",
+          "cvss": "8.8",
           "cve": "CVE-2026-132519",
           "source": "Browser CVE",
           "published": "2026-12-15T02:21:57+00:00"
@@ -4773,15 +4773,15 @@
           "published": "2026-12-15T02:21:56+00:00"
         },
         {
-          "title": "CVE-2026-132512",
+          "title": "[HIGH 8.8] CVE-2026-132512",
           "version": "",
-          "summary": "<p><strong>Vendors:</strong> apple</p>\n<hr />\n<p>An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, Safari 27.3, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, tvOS 27.3, visionOS 27.3, watchOS 27.3. Processing maliciously crafted web content may lead to memory corruption.</p>",
+          "summary": "<p><strong>CVSS:</strong> 8.8 HIGH<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> apple<br />\n<strong>Weaknesses:</strong> CWE-787</p>\n<hr />\n<p>An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, Safari 27.3, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, tvOS 27.3, visionOS 27.3, watchOS 27.3. Processing maliciously crafted web content may lead to memory corruption.</p>",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132512",
           "category": "security",
           "vendor": "Major Web Browsers",
           "product": "Web Browsers CVE",
-          "severity": "",
-          "cvss": "",
+          "severity": "HIGH",
+          "cvss": "8.8",
           "cve": "CVE-2026-132512",
           "source": "Browser CVE",
           "published": "2026-12-15T02:21:56+00:00"
@@ -4899,15 +4899,15 @@
           "published": "2026-12-15T02:21:44+00:00"
         },
         {
-          "title": "CVE-2026-112702",
+          "title": "[MEDIUM 4.3] CVE-2026-112702",
           "version": "",
-          "summary": "<p><strong>Vendors:</strong> apple</p>\n<hr />\n<p>A type confusion issue was addressed with improved checks. This issue is fixed in Safari 27.2, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, visionOS 27.2. Processing maliciously crafted web content may lead to an unexpected process termination.</p>",
+          "summary": "<p><strong>CVSS:</strong> 4.3 MEDIUM<br />\n<strong>Vector:</strong> CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L<br />\n<strong>Vendors:</strong> apple<br />\n<strong>Weaknesses:</strong> CWE-843</p>\n<hr />\n<p>A type confusion issue was addressed with improved checks. This issue is fixed in Safari 27.2, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, visionOS 27.2. Processing maliciously crafted web content may lead to an unexpected process termination.</p>",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-112702",
           "category": "security",
           "vendor": "Major Web Browsers",
           "product": "Web Browsers CVE",
-          "severity": "",
-          "cvss": "",
+          "severity": "MEDIUM",
+          "cvss": "4.3",
           "cve": "CVE-2026-112702",
           "source": "Browser CVE",
           "published": "2026-12-15T02:21:30+00:00"
