@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-14T18:54:11.152405+00:00",
-  "article_count": 6704,
+  "generated": "2026-12-14T19:09:11.431495+00:00",
+  "article_count": 6705,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -80821,6 +80821,20 @@
           "published": "2026-09-25T19:00:00+00:00"
         },
         {
+          "title": "CVE-2026-85921 Windows Secure Kernel Mode Elevation of Privilege Vulnerability",
+          "version": "",
+          "summary": "Updated an acknowledgement. This is an informational change only.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85921",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2026-85921",
+          "source": "Microsoft CVE",
+          "published": "2026-09-25T19:00:00+00:00"
+        },
+        {
           "title": "Chromium CVE-2026-95274: Improper output encoding in DevTools",
           "version": "",
           "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
@@ -87905,20 +87919,6 @@
           "published": "2026-09-15T05:51:06+00:00"
         },
         {
-          "title": "CVE-2026-85921 Windows Secure Kernel Mode Elevation of Privilege Vulnerability",
-          "version": "",
-          "summary": "<p>Double free in Windows Secure Kernel Mode allows an authorized attacker to elevate privileges locally.</p>",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85921",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-85921",
-          "source": "Microsoft CVE",
-          "published": "2026-09-14T19:00:00+00:00"
-        },
-        {
           "title": "CVE-2026-62721 Windows User-Mode Power Service (UMPS) Elevation of Privilege Vulnerability",
           "version": "",
           "summary": "The CVE was updated with links to security updates for Windows 11, version 26H1, 25H2, and 24H2 to address a missed fix. Microsoft recommends installing these updates as soon as possible.",
@@ -92520,6 +92520,20 @@
     "cloud": {
       "title": "Cloud Platform Updates",
       "items": [
+        {
+          "title": "[Launched] Generally Available: Azure Database for PostgreSQL storage autogrow for Premium SSD v2",
+          "version": "",
+          "summary": "Azure Database for PostgreSQL now offers storage autogrow for Premium SSD v2, helping you accommodate growing data volumes without manually resizing storage or interrupting your workload. Unlike Premium SSD, which doubles storage capacity with each automa",
+          "url": "https://azure.microsoft.com/updates?id=580100",
+          "category": "cloud",
+          "vendor": "Microsoft",
+          "product": "Azure Tech Zone",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Azure Updates",
+          "published": "2026-12-14T23:39:50+00:00"
+        },
         {
           "title": "[In preview] Public Preview: PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL",
           "version": "",
