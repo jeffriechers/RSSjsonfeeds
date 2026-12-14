@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-14T20:54:08.015376+00:00",
-  "article_count": 6705,
+  "generated": "2026-12-14T21:09:09.573059+00:00",
+  "article_count": 6704,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -4398,20 +4398,6 @@
       "cve": "",
       "source": "Citrix DaaS Local",
       "published": "2025-12-14T23:30:00+00:00"
-    },
-    {
-      "title": "New - Workspace Environment Management 2507 , Cumulative Update 1",
-      "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
-      "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/workspace-environment-management-25071.html",
-      "category": "releases",
-      "vendor": "Citrix",
-      "product": "Citrix DaaS",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Citrix DaaS Local",
-      "published": "2025-12-14T21:00:00+00:00"
     }
   ],
   "release_activity": [
@@ -4425,7 +4411,7 @@
     },
     {
       "product": "Citrix DaaS",
-      "count": 60
+      "count": 59
     },
     {
       "product": "Nutanix",
@@ -92500,20 +92486,6 @@
           "cve": "",
           "source": "Citrix DaaS Local",
           "published": "2025-12-14T23:30:00+00:00"
-        },
-        {
-          "title": "New - Workspace Environment Management 2507 , Cumulative Update 1",
-          "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
-          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/workspace-environment-management-25071.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Citrix DaaS",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix DaaS Local",
-          "published": "2025-12-14T21:00:00+00:00"
         }
       ]
     },
