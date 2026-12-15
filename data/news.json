@@ -1,36 +1,8 @@
 {
-  "generated": "2026-12-15T18:24:09.878262+00:00",
-  "article_count": 6738,
+  "generated": "2026-12-15T18:39:12.028160+00:00",
+  "article_count": 6737,
   "days_to_keep": 365,
   "latest_releases": [
-    {
-      "title": "New - Virtual Channel SDKs",
-      "version": "",
-      "summary": "New downloads are available for Citrix Workspace app",
-      "url": "http://www.citrix.com/downloads/workspace-app/virtual-channel-sdks/virtual-channel-sdk.html",
-      "category": "releases",
-      "vendor": "Citrix",
-      "product": "Workspace App",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Citrix Workspace App Updates",
-      "published": "2026-12-15T10:00:00+00:00"
-    },
-    {
-      "title": "New - Citrix Workspace app 2701 for Windows",
-      "version": "",
-      "summary": "New downloads are available for Citrix Workspace app",
-      "url": "http://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest.html",
-      "category": "releases",
-      "vendor": "Citrix",
-      "product": "Workspace App",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Citrix Workspace App Updates",
-      "published": "2026-12-15T10:00:00+00:00"
-    },
     {
       "title": "New - Fast Connect API for Citrix Workspace app 2701 for Windows",
       "version": "",
@@ -86,6 +58,20 @@
       "cve": "",
       "source": "Microsoft FSLogix",
       "published": "2026-12-12T06:41:38+00:00"
+    },
+    {
+      "title": "New - Virtual Channel SDKs",
+      "version": "",
+      "summary": "New downloads are available for Citrix Workspace app",
+      "url": "http://www.citrix.com/downloads/workspace-app/virtual-channel-sdks/virtual-channel-sdk.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "Workspace App",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix Workspace App Updates",
+      "published": "2026-12-11T23:30:00+00:00"
     },
     {
       "title": "New - Citrix Workspace app 2611 for ChromeOS",
@@ -1435,7 +1421,7 @@
       "title": "New - Citrix Workspace app 2610 for Windows",
       "version": "",
       "summary": "New downloads are available for Citrix Workspace app",
-      "url": "http://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest-2610.html",
+      "url": "http://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest.html",
       "category": "releases",
       "vendor": "Citrix",
       "product": "Workspace App",
@@ -4407,7 +4393,7 @@
     },
     {
       "product": "Workspace App",
-      "count": 79
+      "count": 78
     },
     {
       "product": "Citrix DaaS",
@@ -5445,29 +5431,29 @@
           "published": "2026-12-10T16:17:46+00:00"
         },
         {
-          "title": "CVE-2026-104174",
+          "title": "[MEDIUM 6.7] CVE-2026-104174",
           "version": "",
-          "summary": "<p><strong>Vendors:</strong> google</p>\n<hr />\n<p>In smmuv2_cbar_write of smmuv2_nesting.c, there is a possible bypass of hypervisor memory isolation due to an incomplete bitmask check. This could lead to local escalation of privilege with System execution privileges needed. User interaction is not needed for exploitation.</p>",
+          "summary": "<p><strong>CVSS:</strong> 6.7 MEDIUM<br />\n<strong>Vector:</strong> CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> google<br />\n<strong>Weaknesses:</strong> CWE-693</p>\n<hr />\n<p>In smmuv2_cbar_write of smmuv2_nesting.c, there is a possible bypass of hypervisor memory isolation due to an incomplete bitmask check. This could lead to local escalation of privilege with System execution privileges needed. User interaction is not needed for exploitation.</p>",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104174",
           "category": "security",
           "vendor": "Major Web Browsers",
           "product": "Web Browsers CVE",
-          "severity": "",
-          "cvss": "",
+          "severity": "MEDIUM",
+          "cvss": "6.7",
           "cve": "CVE-2026-104174",
           "source": "Browser CVE",
           "published": "2026-12-10T16:17:46+00:00"
         },
         {
-          "title": "CVE-2026-104173",
+          "title": "[MEDIUM 6.7] CVE-2026-104173",
           "version": "",
-          "summary": "<p><strong>Vendors:</strong> google</p>\n<hr />\n<p>In the device tree configuration, there is a possible bypass of hypervisor memory isolation due to an unrestricted Data Capture and Compare debug peripheral. This could lead to local escalation of privilege with System execution privileges needed. User interaction is not needed for exploitation.</p>",
+          "summary": "<p><strong>CVSS:</strong> 6.7 MEDIUM<br />\n<strong>Vector:</strong> CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H<br />\n<strong>Vendors:</strong> google<br />\n<strong>Weaknesses:</strong> CWE-1191</p>\n<hr />\n<p>In the device tree configuration, there is a possible bypass of hypervisor memory isolation due to an unrestricted Data Capture and Compare debug peripheral. This could lead to local escalation of privilege with System execution privileges needed. User interaction is not needed for exploitation.</p>",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104173",
           "category": "security",
           "vendor": "Major Web Browsers",
           "product": "Web Browsers CVE",
-          "severity": "",
-          "cvss": "",
+          "severity": "MEDIUM",
+          "cvss": "6.7",
           "cve": "CVE-2026-104173",
           "source": "Browser CVE",
           "published": "2026-12-10T16:17:45+00:00"
@@ -88540,34 +88526,6 @@
       "title": "Product Releases & Updates",
       "items": [
         {
-          "title": "New - Virtual Channel SDKs",
-          "version": "",
-          "summary": "New downloads are available for Citrix Workspace app",
-          "url": "http://www.citrix.com/downloads/workspace-app/virtual-channel-sdks/virtual-channel-sdk.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Workspace App",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix Workspace App Updates",
-          "published": "2026-12-15T10:00:00+00:00"
-        },
-        {
-          "title": "New - Citrix Workspace app 2701 for Windows",
-          "version": "",
-          "summary": "New downloads are available for Citrix Workspace app",
-          "url": "http://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Workspace App",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix Workspace App Updates",
-          "published": "2026-12-15T10:00:00+00:00"
-        },
-        {
           "title": "New - Fast Connect API for Citrix Workspace app 2701 for Windows",
           "version": "",
           "summary": "New downloads are available for Citrix Workspace app",
@@ -88622,6 +88580,20 @@
           "cve": "",
           "source": "Microsoft FSLogix",
           "published": "2026-12-12T06:41:38+00:00"
+        },
+        {
+          "title": "New - Virtual Channel SDKs",
+          "version": "",
+          "summary": "New downloads are available for Citrix Workspace app",
+          "url": "http://www.citrix.com/downloads/workspace-app/virtual-channel-sdks/virtual-channel-sdk.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Workspace App",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix Workspace App Updates",
+          "published": "2026-12-11T23:30:00+00:00"
         },
         {
           "title": "New - Citrix Workspace app 2611 for ChromeOS",
@@ -89971,7 +89943,7 @@
           "title": "New - Citrix Workspace app 2610 for Windows",
           "version": "",
           "summary": "New downloads are available for Citrix Workspace app",
-          "url": "http://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest-2610.html",
+          "url": "http://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "Workspace App",
