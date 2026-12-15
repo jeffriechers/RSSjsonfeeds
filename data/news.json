@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15T16:24:08.409050+00:00",
-  "article_count": 6734,
+  "generated": "2026-12-15T16:39:09.396880+00:00",
+  "article_count": 6735,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -95815,6 +95815,20 @@
     "blogs": {
       "title": "Product Blogs & Vendor News",
       "items": [
+        {
+          "title": "Shorter peak-season lines start with better frontline IT",
+          "version": "",
+          "summary": "Shorter peak-season lines start with better frontline IT",
+          "url": "https://www.omnissa.com/newsroom/blog/shorter-peak-season-lines-start-better-frontline-it",
+          "category": "blogs",
+          "vendor": "Omnissa",
+          "product": "Tech Zone",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Omnissa Tech Zone Blogs",
+          "published": "2026-12-15T23:28:17+00:00"
+        },
         {
           "title": "Post-Quantum Cryptography FAQ for Citrix DaaS Local and Citrix NetScaler",
           "version": "",
