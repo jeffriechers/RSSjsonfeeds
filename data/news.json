@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15T21:09:11.413362+00:00",
-  "article_count": 6980,
+  "generated": "2026-12-15T21:24:09.796128+00:00",
+  "article_count": 6979,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -4384,20 +4384,6 @@
       "cve": "",
       "source": "Citrix DaaS Local",
       "published": "2025-12-16T10:00:00+00:00"
-    },
-    {
-      "title": "2025-12-15: New ESXi 8.0 patch (Update 3h) released!",
-      "version": "",
-      "summary": "For details on imageprofiles and updated VIBs follow the <a href=\"https://esxi-patches.v-front.de/ESXi-8.0.0.html#2025-12-15\">link</a>.",
-      "url": "https://esxi-patches.v-front.de/ESXi-8.0.0.html#2025-12-15",
-      "category": "releases",
-      "vendor": "Broadcom",
-      "product": "VMWare",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "VMWare Updates",
-      "published": "2025-12-15T21:13:00+00:00"
     }
   ],
   "release_activity": [
@@ -4418,11 +4404,11 @@
       "count": 16
     },
     {
-      "product": "VMWare",
-      "count": 15
+      "product": "UniconOS",
+      "count": 14
     },
     {
-      "product": "UniconOS",
+      "product": "VMWare",
       "count": 14
     },
     {
@@ -96280,20 +96266,6 @@
           "cve": "",
           "source": "Citrix DaaS Local",
           "published": "2025-12-16T10:00:00+00:00"
-        },
-        {
-          "title": "2025-12-15: New ESXi 8.0 patch (Update 3h) released!",
-          "version": "",
-          "summary": "For details on imageprofiles and updated VIBs follow the <a href=\"https://esxi-patches.v-front.de/ESXi-8.0.0.html#2025-12-15\">link</a>.",
-          "url": "https://esxi-patches.v-front.de/ESXi-8.0.0.html#2025-12-15",
-          "category": "releases",
-          "vendor": "Broadcom",
-          "product": "VMWare",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "VMWare Updates",
-          "published": "2025-12-15T21:13:00+00:00"
         }
       ]
     },
