@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15T13:39:12.472226+00:00",
-  "article_count": 6733,
+  "generated": "2026-12-15T13:54:10.432928+00:00",
+  "article_count": 6734,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -4436,6 +4436,20 @@
     "security": {
       "title": "Security Advisories",
       "items": [
+        {
+          "title": "CVE-2026-151049",
+          "version": "",
+          "summary": "<p><strong>Vendors:</strong> mozilla</p>\n<hr />\n<p>Invalid pointer in the Layout: Generated Content, Lists, and Counters component. This vulnerability was fixed in Firefox 162.0.1.</p>",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151049",
+          "category": "security",
+          "vendor": "Major Web Browsers",
+          "product": "Web Browsers CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2026-151049",
+          "source": "Browser CVE",
+          "published": "2026-12-15T18:44:06+00:00"
+        },
         {
           "title": "CVE-2026-145424",
           "version": "",
