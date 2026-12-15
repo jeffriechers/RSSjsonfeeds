@@ -1,8 +1,22 @@
 {
-  "generated": "2026-12-15T01:24:09.918236+00:00",
+  "generated": "2026-12-15T01:39:08.650045+00:00",
   "article_count": 6735,
   "days_to_keep": 365,
   "latest_releases": [
+    {
+      "title": "Feature deprecation - FSLogix",
+      "version": "",
+      "summary": "FSLogix feature deprecation Summarize this article for me In this article Important An upcoming change to Windows, included in the April 2026 Windows Server update, the default Kerberos encryption type is changing from RC4 to AES-SHA1. For more information, see the FSLogix blog: Action required: Windows Kerberos hardening (RC4) may affect FSLogix.",
+      "url": "https://learn.microsoft.com/en-us/fslogix/troubleshooting-feature-deprecation",
+      "category": "releases",
+      "vendor": "Microsoft",
+      "product": "FSLogix",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Microsoft FSLogix",
+      "published": "2026-12-15T05:53:00+00:00"
+    },
     {
       "title": "OneDrive stops picking up SharePoint changes in Windows Server 2025 RemoteApp sessions with FSLogix - Microsoft Q&A",
       "version": "",
@@ -3508,20 +3522,6 @@
       "version": "",
       "summary": "Prerequisites Summarize this article for me In this article Important An upcoming change to Windows, included in the April 2026 Windows Server update, the default Kerberos encryption type is changing from RC4 to AES-SHA1. Note We recommend customers upgrade to the latest version of FSLogix as quickly as... FSLogix provides hotfix releases that.",
       "url": "https://learn.microsoft.com/en-us/fslogix/overview-prerequisites",
-      "category": "releases",
-      "vendor": "Microsoft",
-      "product": "FSLogix",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Microsoft FSLogix",
-      "published": "2026-03-31T01:43:00+00:00"
-    },
-    {
-      "title": "Feature deprecation - FSLogix",
-      "version": "",
-      "summary": "FSLogix feature deprecation Summarize this article for me In this article Important An upcoming change to Windows, included in the April 2026 Windows Server update, the default Kerberos encryption type is changing from RC4 to AES-SHA1. For more information, see the FSLogix blog: Action required: Windows Kerberos hardening (RC4) may affect FSLogix.",
-      "url": "https://learn.microsoft.com/en-us/fslogix/troubleshooting-feature-deprecation",
       "category": "releases",
       "vendor": "Microsoft",
       "product": "FSLogix",
@@ -88512,6 +88512,20 @@
       "title": "Product Releases & Updates",
       "items": [
         {
+          "title": "Feature deprecation - FSLogix",
+          "version": "",
+          "summary": "FSLogix feature deprecation Summarize this article for me In this article Important An upcoming change to Windows, included in the April 2026 Windows Server update, the default Kerberos encryption type is changing from RC4 to AES-SHA1. For more information, see the FSLogix blog: Action required: Windows Kerberos hardening (RC4) may affect FSLogix.",
+          "url": "https://learn.microsoft.com/en-us/fslogix/troubleshooting-feature-deprecation",
+          "category": "releases",
+          "vendor": "Microsoft",
+          "product": "FSLogix",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Microsoft FSLogix",
+          "published": "2026-12-15T05:53:00+00:00"
+        },
+        {
           "title": "OneDrive stops picking up SharePoint changes in Windows Server 2025 RemoteApp sessions with FSLogix - Microsoft Q&A",
           "version": "",
           "summary": "The FSLogix 26.08 release notes list several OneDrive-related fixes, which shows this area changed in that release. Microsoft references: OneDrive sync app on virtual desktops: https://learn.microsoft.com/sharepoint/sync-vdi-support OneDrive with a RemoteApp in Azure Virtual Desktop:.",
@@ -92016,20 +92030,6 @@
           "version": "",
           "summary": "Prerequisites Summarize this article for me In this article Important An upcoming change to Windows, included in the April 2026 Windows Server update, the default Kerberos encryption type is changing from RC4 to AES-SHA1. Note We recommend customers upgrade to the latest version of FSLogix as quickly as... FSLogix provides hotfix releases that.",
           "url": "https://learn.microsoft.com/en-us/fslogix/overview-prerequisites",
-          "category": "releases",
-          "vendor": "Microsoft",
-          "product": "FSLogix",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Microsoft FSLogix",
-          "published": "2026-03-31T01:43:00+00:00"
-        },
-        {
-          "title": "Feature deprecation - FSLogix",
-          "version": "",
-          "summary": "FSLogix feature deprecation Summarize this article for me In this article Important An upcoming change to Windows, included in the April 2026 Windows Server update, the default Kerberos encryption type is changing from RC4 to AES-SHA1. For more information, see the FSLogix blog: Action required: Windows Kerberos hardening (RC4) may affect FSLogix.",
-          "url": "https://learn.microsoft.com/en-us/fslogix/troubleshooting-feature-deprecation",
           "category": "releases",
           "vendor": "Microsoft",
           "product": "FSLogix",
