@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15T19:39:08.116513+00:00",
-  "article_count": 6978,
+  "generated": "2026-12-15T19:54:10.766256+00:00",
+  "article_count": 6979,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -8583,7 +8583,7 @@
         {
           "title": "[HIGH 8.5] CVE-2026-146641",
           "version": "",
-          "summary": "<p><strong>CVSS:</strong> 8.5 HIGH<br />\n<strong>Vector:</strong> CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N<br />\n<strong>Vendors:</strong> citrix</p>\n<hr />\n<p>Vulnerability in Citrix SecurAccess Client on Linux and Citrix EPA Clients on Linux.\n\nThis issue affects SecurAccess Client on Linux : before 26.12.1; EPA Clients\non Linux : before 26.12.2.</p>",
+          "summary": "<p><strong>CVSS:</strong> 8.5 HIGH<br />\n<strong>Vector:</strong> CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N<br />\n<strong>Vendors:</strong> citrix<br />\n<strong>Weaknesses:</strong> CWE-269</p>\n<hr />\n<p>Vulnerability in Citrix SecurAccess Client on Linux and Citrix EPA Clients on Linux.\n\nThis issue affects SecurAccess Client on Linux : before 26.12.1; EPA Clients\non Linux : before 26.12.2.</p>",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146641",
           "category": "security",
           "vendor": "Citrix",
@@ -96300,6 +96300,20 @@
     "cloud": {
       "title": "Cloud Platform Updates",
       "items": [
+        {
+          "title": "[Launched] Generally Available: Measure Synchronization Lag for Azure SQL Database Geo Replicas in the Azure Portal",
+          "version": "",
+          "summary": "Use the *replication_lag_seconds* metric in Azure Monitor to determine the length of time a secondary lags behind the primary database.Learn\nmore.",
+          "url": "https://azure.microsoft.com/updates?id=583252",
+          "category": "cloud",
+          "vendor": "Microsoft",
+          "product": "Azure Tech Zone",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Azure Updates",
+          "published": "2026-12-16T00:03:39+00:00"
+        },
         {
           "title": "[Launched] Generally Available: Azure Database for PostgreSQL storage autogrow for Premium SSD v2",
           "version": "",
