@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15T20:39:12.371595+00:00",
-  "article_count": 6979,
+  "generated": "2026-12-15T20:54:09.839544+00:00",
+  "article_count": 6980,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -99273,6 +99273,20 @@
     "blogs": {
       "title": "Product Blogs & Vendor News",
       "items": [
+        {
+          "title": "Post-quantum cryptography for endpoints: Hybrid key exchange",
+          "version": "",
+          "summary": "Post-quantum cryptography for endpoints: Hybrid key exchange",
+          "url": "https://www.omnissa.com/newsroom/blog/post-quantum-cryptography-omnissa-approach",
+          "category": "blogs",
+          "vendor": "Omnissa",
+          "product": "Tech Zone",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Omnissa Tech Zone Blogs",
+          "published": "2026-12-16T00:18:30+00:00"
+        },
         {
           "title": "Shorter peak-season lines start with better frontline IT",
           "version": "",
