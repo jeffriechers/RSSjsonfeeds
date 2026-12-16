@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T20:09:09.595764+00:00",
+  "generated": "2026-12-16T20:24:14.075489+00:00",
   "article_count": 6987,
   "days_to_keep": 365,
   "latest_releases": [
@@ -74,6 +74,34 @@
       "published": "2026-12-16T10:00:00+00:00"
     },
     {
+      "title": "New - Virtual Channel SDKs",
+      "version": "",
+      "summary": "New downloads are available for Citrix Workspace app",
+      "url": "http://www.citrix.com/downloads/workspace-app/virtual-channel-sdks/virtual-channel-sdk.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "Workspace App",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix Workspace App Updates",
+      "published": "2026-12-15T10:00:00+00:00"
+    },
+    {
+      "title": "New - Citrix Workspace app 2701 for Windows",
+      "version": "",
+      "summary": "New downloads are available for Citrix Workspace app",
+      "url": "http://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "Workspace App",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix Workspace App Updates",
+      "published": "2026-12-15T10:00:00+00:00"
+    },
+    {
       "title": "New - Fast Connect API for Citrix Workspace app 2701 for Windows",
       "version": "",
       "summary": "New downloads are available for Citrix Workspace app",
@@ -142,20 +170,6 @@
       "cve": "",
       "source": "Microsoft FSLogix",
       "published": "2026-12-12T06:41:38+00:00"
-    },
-    {
-      "title": "New - Virtual Channel SDKs",
-      "version": "",
-      "summary": "New downloads are available for Citrix Workspace app",
-      "url": "http://www.citrix.com/downloads/workspace-app/virtual-channel-sdks/virtual-channel-sdk.html",
-      "category": "releases",
-      "vendor": "Citrix",
-      "product": "Workspace App",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Citrix Workspace App Updates",
-      "published": "2026-12-11T23:30:00+00:00"
     },
     {
       "title": "New - Citrix Workspace app 2611 for ChromeOS",
@@ -1505,7 +1519,7 @@
       "title": "New - Citrix Workspace app 2610 for Windows",
       "version": "",
       "summary": "New downloads are available for Citrix Workspace app",
-      "url": "http://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest.html",
+      "url": "http://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest-2610.html",
       "category": "releases",
       "vendor": "Citrix",
       "product": "Workspace App",
@@ -4449,7 +4463,7 @@
     },
     {
       "product": "Workspace App",
-      "count": 78
+      "count": 79
     },
     {
       "product": "Citrix DaaS",
@@ -92082,6 +92096,34 @@
           "published": "2026-12-16T10:00:00+00:00"
         },
         {
+          "title": "New - Virtual Channel SDKs",
+          "version": "",
+          "summary": "New downloads are available for Citrix Workspace app",
+          "url": "http://www.citrix.com/downloads/workspace-app/virtual-channel-sdks/virtual-channel-sdk.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Workspace App",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix Workspace App Updates",
+          "published": "2026-12-15T10:00:00+00:00"
+        },
+        {
+          "title": "New - Citrix Workspace app 2701 for Windows",
+          "version": "",
+          "summary": "New downloads are available for Citrix Workspace app",
+          "url": "http://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Workspace App",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix Workspace App Updates",
+          "published": "2026-12-15T10:00:00+00:00"
+        },
+        {
           "title": "New - Fast Connect API for Citrix Workspace app 2701 for Windows",
           "version": "",
           "summary": "New downloads are available for Citrix Workspace app",
@@ -92150,20 +92192,6 @@
           "cve": "",
           "source": "Microsoft FSLogix",
           "published": "2026-12-12T06:41:38+00:00"
-        },
-        {
-          "title": "New - Virtual Channel SDKs",
-          "version": "",
-          "summary": "New downloads are available for Citrix Workspace app",
-          "url": "http://www.citrix.com/downloads/workspace-app/virtual-channel-sdks/virtual-channel-sdk.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Workspace App",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix Workspace App Updates",
-          "published": "2026-12-11T23:30:00+00:00"
         },
         {
           "title": "New - Citrix Workspace app 2611 for ChromeOS",
@@ -93513,7 +93541,7 @@
           "title": "New - Citrix Workspace app 2610 for Windows",
           "version": "",
           "summary": "New downloads are available for Citrix Workspace app",
-          "url": "http://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest.html",
+          "url": "http://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest-2610.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "Workspace App",
@@ -102338,20 +102366,6 @@
           "cve": "",
           "source": "Omnissa Tech Zone Blogs",
           "published": "2025-12-16T20:42:14+00:00"
-        },
-        {
-          "title": "Horizon 8 2512: More intuitive, flexible, and cloud-ready",
-          "version": "",
-          "summary": "Horizon 8 2512: More intuitive, flexible, and cloud-ready",
-          "url": "https://www.omnissa.com/insights/blog/horizon-8-2512-release-provides-more-customer-flexibility-elevates-user-experience",
-          "category": "blogs",
-          "vendor": "Omnissa",
-          "product": "Tech Zone",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Omnissa Tech Zone Blogs",
-          "published": "2025-12-16T20:14:20+00:00"
         }
       ]
     }
