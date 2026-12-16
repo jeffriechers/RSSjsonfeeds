@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T09:54:06.834509+00:00",
-  "article_count": 6983,
+  "generated": "2026-12-16T10:09:07.298228+00:00",
+  "article_count": 6982,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -4370,20 +4370,6 @@
       "cve": "",
       "source": "Microsoft FSLogix",
       "published": "2025-12-16T20:58:24+00:00"
-    },
-    {
-      "title": "New - Linux Virtual Delivery Agent 2507 LTSR, Cumulative Update 1",
-      "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
-      "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/linux-vda-2507-ltsr-cu1.html",
-      "category": "releases",
-      "vendor": "Citrix",
-      "product": "Citrix DaaS",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Citrix DaaS Local",
-      "published": "2025-12-16T10:00:00+00:00"
     }
   ],
   "release_activity": [
@@ -4397,7 +4383,7 @@
     },
     {
       "product": "Citrix DaaS",
-      "count": 57
+      "count": 56
     },
     {
       "product": "Nutanix",
@@ -96322,20 +96308,6 @@
           "cve": "",
           "source": "Microsoft FSLogix",
           "published": "2025-12-16T20:58:24+00:00"
-        },
-        {
-          "title": "New - Linux Virtual Delivery Agent 2507 LTSR, Cumulative Update 1",
-          "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
-          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/linux-vda-2507-ltsr-cu1.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Citrix DaaS",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix DaaS Local",
-          "published": "2025-12-16T10:00:00+00:00"
         }
       ]
     },
