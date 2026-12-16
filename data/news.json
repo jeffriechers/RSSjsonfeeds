@@ -1,8 +1,78 @@
 {
-  "generated": "2026-12-16T19:09:13.219465+00:00",
-  "article_count": 6982,
+  "generated": "2026-12-16T19:24:09.984026+00:00",
+  "article_count": 6987,
   "days_to_keep": 365,
   "latest_releases": [
+    {
+      "title": "New - Linux Virtual Delivery Agent 2607 LTSR, Cumulative Update 1",
+      "version": "",
+      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/linux-vda-2607-ltsr-cu1.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "Citrix DaaS",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix DaaS Local",
+      "published": "2026-12-16T10:00:00+00:00"
+    },
+    {
+      "title": "New - Citrix Virtual Apps and Desktops 7 2607 LTSR, Cumulative Update 1",
+      "version": "",
+      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2607ltsr-cu1.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "Citrix DaaS",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix DaaS Local",
+      "published": "2026-12-16T10:00:00+00:00"
+    },
+    {
+      "title": "New - Citrix Virtual Apps and Desktops 7 2607 LTSR, Cumulative Update 1 – All Editions",
+      "version": "",
+      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2607ltsr-cu1-all-editions.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "Citrix DaaS",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix DaaS Local",
+      "published": "2026-12-16T10:00:00+00:00"
+    },
+    {
+      "title": "New - StoreFront 2607 LTSR,Cumulative Update 1",
+      "version": "",
+      "summary": "New downloads are available for StoreFront",
+      "url": "http://www.citrix.com/downloads/storefront/product-software/storefront-2607-CU1.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "StoreFront",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix StoreFront Local",
+      "published": "2026-12-16T10:00:00+00:00"
+    },
+    {
+      "title": "New - Archived downloads – older StoreFront 2607 LTSR CUs and base release",
+      "version": "",
+      "summary": "New downloads are available for StoreFront",
+      "url": "http://www.citrix.com/downloads/storefront/product-software/storefront-2607-ltsr-cu-archive.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "StoreFront",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix StoreFront Local",
+      "published": "2026-12-16T10:00:00+00:00"
+    },
     {
       "title": "New - Fast Connect API for Citrix Workspace app 2701 for Windows",
       "version": "",
@@ -4383,7 +4453,7 @@
     },
     {
       "product": "Citrix DaaS",
-      "count": 56
+      "count": 59
     },
     {
       "product": "Nutanix",
@@ -4410,12 +4480,12 @@
       "count": 8
     },
     {
-      "product": "Provisioning Services",
+      "product": "StoreFront",
       "count": 7
     },
     {
-      "product": "StoreFront",
-      "count": 5
+      "product": "Provisioning Services",
+      "count": 7
     },
     {
       "product": "winscp",
@@ -91941,6 +92011,76 @@
     "releases": {
       "title": "Product Releases & Updates",
       "items": [
+        {
+          "title": "New - Linux Virtual Delivery Agent 2607 LTSR, Cumulative Update 1",
+          "version": "",
+          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/linux-vda-2607-ltsr-cu1.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Citrix DaaS",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix DaaS Local",
+          "published": "2026-12-16T10:00:00+00:00"
+        },
+        {
+          "title": "New - Citrix Virtual Apps and Desktops 7 2607 LTSR, Cumulative Update 1",
+          "version": "",
+          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2607ltsr-cu1.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Citrix DaaS",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix DaaS Local",
+          "published": "2026-12-16T10:00:00+00:00"
+        },
+        {
+          "title": "New - Citrix Virtual Apps and Desktops 7 2607 LTSR, Cumulative Update 1 – All Editions",
+          "version": "",
+          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2607ltsr-cu1-all-editions.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Citrix DaaS",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix DaaS Local",
+          "published": "2026-12-16T10:00:00+00:00"
+        },
+        {
+          "title": "New - StoreFront 2607 LTSR,Cumulative Update 1",
+          "version": "",
+          "summary": "New downloads are available for StoreFront",
+          "url": "http://www.citrix.com/downloads/storefront/product-software/storefront-2607-CU1.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "StoreFront",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix StoreFront Local",
+          "published": "2026-12-16T10:00:00+00:00"
+        },
+        {
+          "title": "New - Archived downloads – older StoreFront 2607 LTSR CUs and base release",
+          "version": "",
+          "summary": "New downloads are available for StoreFront",
+          "url": "http://www.citrix.com/downloads/storefront/product-software/storefront-2607-ltsr-cu-archive.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "StoreFront",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix StoreFront Local",
+          "published": "2026-12-16T10:00:00+00:00"
+        },
         {
           "title": "New - Fast Connect API for Citrix Workspace app 2701 for Windows",
           "version": "",
