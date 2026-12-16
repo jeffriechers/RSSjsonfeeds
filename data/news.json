@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T21:39:13.115333+00:00",
-  "article_count": 6985,
+  "generated": "2026-12-16T21:54:10.750623+00:00",
+  "article_count": 6987,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -4520,6 +4520,34 @@
     "security": {
       "title": "Security Advisories",
       "items": [
+        {
+          "title": "Chromium CVE-2026-134401: Improper input validation",
+          "version": "",
+          "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134401",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2026-134401",
+          "source": "Microsoft CVE",
+          "published": "2026-12-16T21:00:00+00:00"
+        },
+        {
+          "title": "Chromium CVE-2026-126882: Information leak",
+          "version": "",
+          "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126882",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2026-126882",
+          "source": "Microsoft CVE",
+          "published": "2026-12-16T21:00:00+00:00"
+        },
         {
           "title": "Chromium CVE-2026-147965: Out of bounds write in Tint in Google Chrome on on Windows",
           "version": "",
