@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T10:39:15.612637+00:00",
-  "article_count": 6982,
+  "generated": "2026-12-16T10:54:07.909900+00:00",
+  "article_count": 6983,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -62,8 +62,22 @@
     {
       "title": "Feature deprecation - FSLogix",
       "version": "",
-      "summary": "FSLogix feature deprecation Summarize this article for me In this article Important An upcoming change to Windows, included in the April 2026 Windows Server update, the default Kerberos encryption type is changing from RC4 to AES-SHA1. For more information, see the FSLogix blog: Action required: Windows Kerberos hardening (RC4) may affect FSLogix.",
+      "summary": "Documentation index: https://learn.microsoft.com/llms.txt FSLogix feature deprecation Summarize this article for me In this article Important An upcoming change to Windows, included in the April 2026 Windows Server update, the default Kerberos encryption type is changing from RC4 to AES-SHA1. File shares hosting FSLogix containers that aren't.",
       "url": "https://learn.microsoft.com/en-us/fslogix/troubleshooting-feature-deprecation",
+      "category": "releases",
+      "vendor": "Microsoft",
+      "product": "FSLogix",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Microsoft FSLogix",
+      "published": "2026-12-15T05:53:00+00:00"
+    },
+    {
+      "title": "FSLogix documentation - FSLogix",
+      "version": "",
+      "summary": "Documentation index: https://learn.microsoft.com/llms.txt FSLogix documentation Virtual desktops and published remote applications are a critical, and growing part for many businesses. About FSLogi... Container high availability Business continuity and disaster recovery Troubleshooting and Support Training FSLogix product support Issues with old,.",
+      "url": "https://learn.microsoft.com/en-us/fslogix/",
       "category": "releases",
       "vendor": "Microsoft",
       "product": "FSLogix",
@@ -4398,12 +4412,12 @@
       "count": 14
     },
     {
-      "product": "Citrix Tools",
+      "product": "FSLogix",
       "count": 10
     },
     {
-      "product": "FSLogix",
-      "count": 9
+      "product": "Citrix Tools",
+      "count": 10
     },
     {
       "product": "NetScaler Console",
@@ -92000,8 +92014,22 @@
         {
           "title": "Feature deprecation - FSLogix",
           "version": "",
-          "summary": "FSLogix feature deprecation Summarize this article for me In this article Important An upcoming change to Windows, included in the April 2026 Windows Server update, the default Kerberos encryption type is changing from RC4 to AES-SHA1. For more information, see the FSLogix blog: Action required: Windows Kerberos hardening (RC4) may affect FSLogix.",
+          "summary": "Documentation index: https://learn.microsoft.com/llms.txt FSLogix feature deprecation Summarize this article for me In this article Important An upcoming change to Windows, included in the April 2026 Windows Server update, the default Kerberos encryption type is changing from RC4 to AES-SHA1. File shares hosting FSLogix containers that aren't.",
           "url": "https://learn.microsoft.com/en-us/fslogix/troubleshooting-feature-deprecation",
+          "category": "releases",
+          "vendor": "Microsoft",
+          "product": "FSLogix",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Microsoft FSLogix",
+          "published": "2026-12-15T05:53:00+00:00"
+        },
+        {
+          "title": "FSLogix documentation - FSLogix",
+          "version": "",
+          "summary": "Documentation index: https://learn.microsoft.com/llms.txt FSLogix documentation Virtual desktops and published remote applications are a critical, and growing part for many businesses. About FSLogi... Container high availability Business continuity and disaster recovery Troubleshooting and Support Training FSLogix product support Issues with old,.",
+          "url": "https://learn.microsoft.com/en-us/fslogix/",
           "category": "releases",
           "vendor": "Microsoft",
           "product": "FSLogix",
