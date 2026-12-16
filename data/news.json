@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T00:09:09.844528+00:00",
-  "article_count": 6984,
+  "generated": "2026-12-16T00:24:13.393190+00:00",
+  "article_count": 6983,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -102240,20 +102240,6 @@
           "cve": "",
           "source": "Omnissa Tech Zone Blogs",
           "published": "2025-12-16T16:00:00+00:00"
-        },
-        {
-          "title": "Workspace ONE supports Platform SSO with Entra ID via Secure Enclave",
-          "version": "",
-          "summary": "Workspace ONE supports Platform SSO with Entra ID via Secure Enclave",
-          "url": "https://www.omnissa.com/insights/blog/workspace-one-platform-sso-entra-id-secure-enclave",
-          "category": "blogs",
-          "vendor": "Omnissa",
-          "product": "Tech Zone",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Omnissa Tech Zone Blogs",
-          "published": "2025-12-16T00:09:31+00:00"
         }
       ]
     }
