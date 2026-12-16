@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T14:54:25.088342+00:00",
-  "article_count": 6983,
+  "generated": "2026-12-16T15:10:21.572764+00:00",
+  "article_count": 6984,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -99315,6 +99315,20 @@
     "blogs": {
       "title": "Product Blogs & Vendor News",
       "items": [
+        {
+          "title": "Horizon Cloud updates: lower cost, tighter control",
+          "version": "",
+          "summary": "Horizon Cloud updates: lower cost, tighter control",
+          "url": "https://www.omnissa.com/newsroom/blog/horizon-cloud-updates-lower-cost-tighter-control",
+          "category": "blogs",
+          "vendor": "Omnissa",
+          "product": "Tech Zone",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Omnissa Tech Zone Blogs",
+          "published": "2026-12-16T21:57:24+00:00"
+        },
         {
           "title": "Post-quantum cryptography for endpoints: Hybrid key exchange",
           "version": "",
