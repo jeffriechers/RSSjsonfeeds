@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T13:09:08.391952+00:00",
-  "article_count": 6989,
+  "generated": "2026-12-17T13:24:08.592376+00:00",
+  "article_count": 6990,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -99483,6 +99483,20 @@
     "blogs": {
       "title": "Product Blogs & Vendor News",
       "items": [
+        {
+          "title": "AI agents and holiday work: survey reveals trust gaps",
+          "version": "",
+          "summary": "AI agents and holiday work: survey reveals trust gaps",
+          "url": "https://www.omnissa.com/newsroom/blog/ai-agents-and-holiday-work-survey-reveals-trust-gaps",
+          "category": "blogs",
+          "vendor": "Omnissa",
+          "product": "Tech Zone",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Omnissa Tech Zone Blogs",
+          "published": "2026-12-17T23:32:32+00:00"
+        },
         {
           "title": "How Do I: Migrate to Post Quantum Cryptography on NetScaler?",
           "version": "",
