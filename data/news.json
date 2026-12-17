@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T00:54:06.868023+00:00",
-  "article_count": 6987,
+  "generated": "2026-12-17T01:09:12.270086+00:00",
+  "article_count": 6986,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -74,34 +74,6 @@
       "published": "2026-12-16T10:00:00+00:00"
     },
     {
-      "title": "New - Virtual Channel SDKs",
-      "version": "",
-      "summary": "New downloads are available for Citrix Workspace app",
-      "url": "http://www.citrix.com/downloads/workspace-app/virtual-channel-sdks/virtual-channel-sdk.html",
-      "category": "releases",
-      "vendor": "Citrix",
-      "product": "Workspace App",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Citrix Workspace App Updates",
-      "published": "2026-12-15T10:00:00+00:00"
-    },
-    {
-      "title": "New - Citrix Workspace app 2701 for Windows",
-      "version": "",
-      "summary": "New downloads are available for Citrix Workspace app",
-      "url": "http://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest.html",
-      "category": "releases",
-      "vendor": "Citrix",
-      "product": "Workspace App",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Citrix Workspace App Updates",
-      "published": "2026-12-15T10:00:00+00:00"
-    },
-    {
       "title": "New - Fast Connect API for Citrix Workspace app 2701 for Windows",
       "version": "",
       "summary": "New downloads are available for Citrix Workspace app",
@@ -170,6 +142,20 @@
       "cve": "",
       "source": "Microsoft FSLogix",
       "published": "2026-12-12T06:41:38+00:00"
+    },
+    {
+      "title": "New - Virtual Channel SDKs",
+      "version": "",
+      "summary": "New downloads are available for Citrix Workspace app",
+      "url": "http://www.citrix.com/downloads/workspace-app/virtual-channel-sdks/virtual-channel-sdk.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "Workspace App",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix Workspace App Updates",
+      "published": "2026-12-11T23:30:00+00:00"
     },
     {
       "title": "New - Citrix Workspace app 2611 for ChromeOS",
@@ -1519,7 +1505,7 @@
       "title": "New - Citrix Workspace app 2610 for Windows",
       "version": "",
       "summary": "New downloads are available for Citrix Workspace app",
-      "url": "http://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest-2610.html",
+      "url": "http://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest.html",
       "category": "releases",
       "vendor": "Citrix",
       "product": "Workspace App",
@@ -4449,7 +4435,7 @@
     },
     {
       "product": "Workspace App",
-      "count": 79
+      "count": 78
     },
     {
       "product": "Citrix DaaS",
@@ -92110,34 +92096,6 @@
           "published": "2026-12-16T10:00:00+00:00"
         },
         {
-          "title": "New - Virtual Channel SDKs",
-          "version": "",
-          "summary": "New downloads are available for Citrix Workspace app",
-          "url": "http://www.citrix.com/downloads/workspace-app/virtual-channel-sdks/virtual-channel-sdk.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Workspace App",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix Workspace App Updates",
-          "published": "2026-12-15T10:00:00+00:00"
-        },
-        {
-          "title": "New - Citrix Workspace app 2701 for Windows",
-          "version": "",
-          "summary": "New downloads are available for Citrix Workspace app",
-          "url": "http://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Workspace App",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix Workspace App Updates",
-          "published": "2026-12-15T10:00:00+00:00"
-        },
-        {
           "title": "New - Fast Connect API for Citrix Workspace app 2701 for Windows",
           "version": "",
           "summary": "New downloads are available for Citrix Workspace app",
@@ -92206,6 +92164,20 @@
           "cve": "",
           "source": "Microsoft FSLogix",
           "published": "2026-12-12T06:41:38+00:00"
+        },
+        {
+          "title": "New - Virtual Channel SDKs",
+          "version": "",
+          "summary": "New downloads are available for Citrix Workspace app",
+          "url": "http://www.citrix.com/downloads/workspace-app/virtual-channel-sdks/virtual-channel-sdk.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Workspace App",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix Workspace App Updates",
+          "published": "2026-12-11T23:30:00+00:00"
         },
         {
           "title": "New - Citrix Workspace app 2611 for ChromeOS",
@@ -93555,7 +93527,7 @@
           "title": "New - Citrix Workspace app 2610 for Windows",
           "version": "",
           "summary": "New downloads are available for Citrix Workspace app",
-          "url": "http://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest-2610.html",
+          "url": "http://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "Workspace App",
