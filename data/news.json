@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T01:09:12.270086+00:00",
-  "article_count": 6986,
+  "generated": "2026-12-17T01:24:07.956171+00:00",
+  "article_count": 6988,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -74,6 +74,34 @@
       "published": "2026-12-16T10:00:00+00:00"
     },
     {
+      "title": "New - Virtual Channel SDKs",
+      "version": "",
+      "summary": "New downloads are available for Citrix Workspace app",
+      "url": "http://www.citrix.com/downloads/workspace-app/virtual-channel-sdks/virtual-channel-sdk.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "Workspace App",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix Workspace App Updates",
+      "published": "2026-12-15T10:00:00+00:00"
+    },
+    {
+      "title": "New - Citrix Workspace app 2701 for Windows",
+      "version": "",
+      "summary": "New downloads are available for Citrix Workspace app",
+      "url": "http://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "Workspace App",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix Workspace App Updates",
+      "published": "2026-12-15T10:00:00+00:00"
+    },
+    {
       "title": "New - Fast Connect API for Citrix Workspace app 2701 for Windows",
       "version": "",
       "summary": "New downloads are available for Citrix Workspace app",
@@ -142,20 +170,6 @@
       "cve": "",
       "source": "Microsoft FSLogix",
       "published": "2026-12-12T06:41:38+00:00"
-    },
-    {
-      "title": "New - Virtual Channel SDKs",
-      "version": "",
-      "summary": "New downloads are available for Citrix Workspace app",
-      "url": "http://www.citrix.com/downloads/workspace-app/virtual-channel-sdks/virtual-channel-sdk.html",
-      "category": "releases",
-      "vendor": "Citrix",
-      "product": "Workspace App",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Citrix Workspace App Updates",
-      "published": "2026-12-11T23:30:00+00:00"
     },
     {
       "title": "New - Citrix Workspace app 2611 for ChromeOS",
@@ -1505,7 +1519,7 @@
       "title": "New - Citrix Workspace app 2610 for Windows",
       "version": "",
       "summary": "New downloads are available for Citrix Workspace app",
-      "url": "http://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest.html",
+      "url": "http://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest-2610.html",
       "category": "releases",
       "vendor": "Citrix",
       "product": "Workspace App",
@@ -4435,7 +4449,7 @@
     },
     {
       "product": "Workspace App",
-      "count": 78
+      "count": 79
     },
     {
       "product": "Citrix DaaS",
@@ -92096,6 +92110,34 @@
           "published": "2026-12-16T10:00:00+00:00"
         },
         {
+          "title": "New - Virtual Channel SDKs",
+          "version": "",
+          "summary": "New downloads are available for Citrix Workspace app",
+          "url": "http://www.citrix.com/downloads/workspace-app/virtual-channel-sdks/virtual-channel-sdk.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Workspace App",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix Workspace App Updates",
+          "published": "2026-12-15T10:00:00+00:00"
+        },
+        {
+          "title": "New - Citrix Workspace app 2701 for Windows",
+          "version": "",
+          "summary": "New downloads are available for Citrix Workspace app",
+          "url": "http://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Workspace App",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix Workspace App Updates",
+          "published": "2026-12-15T10:00:00+00:00"
+        },
+        {
           "title": "New - Fast Connect API for Citrix Workspace app 2701 for Windows",
           "version": "",
           "summary": "New downloads are available for Citrix Workspace app",
@@ -92164,20 +92206,6 @@
           "cve": "",
           "source": "Microsoft FSLogix",
           "published": "2026-12-12T06:41:38+00:00"
-        },
-        {
-          "title": "New - Virtual Channel SDKs",
-          "version": "",
-          "summary": "New downloads are available for Citrix Workspace app",
-          "url": "http://www.citrix.com/downloads/workspace-app/virtual-channel-sdks/virtual-channel-sdk.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Workspace App",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix Workspace App Updates",
-          "published": "2026-12-11T23:30:00+00:00"
         },
         {
           "title": "New - Citrix Workspace app 2611 for ChromeOS",
@@ -93527,7 +93555,7 @@
           "title": "New - Citrix Workspace app 2610 for Windows",
           "version": "",
           "summary": "New downloads are available for Citrix Workspace app",
-          "url": "http://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest.html",
+          "url": "http://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest-2610.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "Workspace App",
@@ -99427,6 +99455,20 @@
     "blogs": {
       "title": "Product Blogs & Vendor News",
       "items": [
+        {
+          "title": "How Do I: Migrate to Post Quantum Cryptography on NetScaler?",
+          "version": "",
+          "summary": "Why do enterprises need to migrate to Post Quantum Cryptography? The cryptographic algorithms responsible for securing data transmitted over the wire using the TLS protocol can broadly be classified into two categories:  Asymmetric Cryptography: - Asymmetric cryptography is primarily responsible for key exchange and digital signatures. From a TLS 1.3 perspective, the commonly used algorithms include:  Key Exchange: ECDHE with Elliptic Curves of X25519/P256/P384/P521  Digital Signature: ECDSA with Elliptic Curves of P256/P384 and RSA with key sizes of 2048/3072/4096  Symmetric Cryptography: - Symmetric cryptography is responsible for encrypting data and ensuring its integrity. Common algorithms used in TLS include:  Encryption: AES-128-GCM, AES-256-GCM, etc.  Integrity: SHA256, SHA384, etc.    It is predicted that by 2030, a Cryptographically Relevant Quantum Computer (CRQC) would become a reality. With that, the very foundation of the asymmetric cryptography stack that makes it unbreakable today, i.e., factorisation of semi prime numbers for RSA and discrete logarithm problem for Elliptic Curve Cryptography could be brute forced due to the unparalleled compute power that a quantum computer would bring.      Showcasing quantum-resistant cryptography algorithms     National Institute of Standards and Technology (NIST) has already provided the deadline for the deprecation and disallowance of the entire Asymmetric Cryptography stack, i.e., by 2030 (NIST's Deadline).     NIST’s deadline for Asymmetric Cryptography stack    As quantum computers become capable of breaking today's asymmetric cryptographic algorithms, they introduce two major security threats:  Harvest Now Decrypt Later (HNDL): - This is an immediate threat with potentially serious long-term consequences. In this scenario, an attacker intercepts and stores encrypted data transmitted over the network today, with the intention of decrypting it once sufficiently powerful quantum computers become available. This makes HNDL particularly concerning for sensitive information that needs to remain confidential for many years.    Trust Now Forge Later (TNFL): - This is primarily a future threat that targets the digital signatures used to establish trust and authenticate identities. A sufficiently powerful quantum computer could break today's RSA and ECC-based signature algorithms, potentially enabling attackers to forge digital signatures and impersonate trusted entities. However, unlike HNDL, the immediate risk to TLS certificate authentication is relatively limited, as certificates have short validity periods.    Impact of AI Recently, it has been claimed that unreleased AI models at Anthropic have identified weaknesses in the P256 Elliptic Curve.    Such claims have led to the following major developments:  National Security Agency (NSA) releasing an advisory to migrate to Post Quantum Cryptography immediately rather than considering 2030 as the deadline (NSA Advisory).  Google Chrome (Chrome's Deadline), Microsoft Edge (Edge's Deadline) and Mozilla Firefox (Firefox's Deadline) have given a deadline of March 15, 2027, after which they will stop trusting P256 Elliptic Curve, with the following being the actionable steps/strong recommendations:  Protocol: TLS 1.3 (move away from TLS 1.2 effective immediately).  Key Exchange: ECDHE with Hybrid PQC supported group, i.e., X25519+ML-KEM768 (move away from ECDHE with P256/X25519 effective immediately).  Digital Signature: ECDSA with P384 (move away from ECDSA with P256) or RSA3072/4096 (move away from RSA 2048 effective immediately).    NSA’s Immediate Post Quantum Transition Advisory    Google’s deadline for P256 Elliptic Curve    So, we can conclude that it is the need of the hour for enterprises to migrate to Post Quantum Cryptography (PQC) due to the following factors:  Threat vectors due to the emergence of quantum computers soon.  Identification of weaknesses by advanced AI capabilities in the classical asymmetric cryptography.  Hard deadlines imposed by governing/regulatory/big-tech organisations for the migration to Post Quantum Cryptography (PQC).  What does NetScaler offer for the migration? NetScaler supports Hybrid PQC, i.e., ECDHE with X25519+ML-KEM768 on the client-side to protect enterprises from Harvest Now Decrypt Later (HNDL) threat vector (NetScaler Documentation).  Pre-requisites:  NetScaler 14.1-51.80 or later.  Migrate to Enhanced SSL Profile (Migration to Enhanced SSL Profile).  Enable TLS 1.3 on the Enhanced SSL Profile.  Bind TLS 1.3 ciphers to the Enhanced SSL Profile.    How to migrate to Post Quantum Cryptography with NetScaler?   Migrate to Enhanced SSL Profile (skip this if already migrated)  In this example, there are two virtual servers namely v1 and v2. On v1 there are SSL parameter settings directly on to it and on v2, the SSL parameter settings are bound to it via a legacy SSL Profile.  v1 ---&gt;    Virtual Server v1’s SSL settings    v2 ---&gt;     Virtual Server v2’s SSL settings via Legacy SSL Profile    Step 1: Save the configuration on the NetScaler.  Note: Take a backup of the current ns.conf    Step 2: Use the SSL Profile Converter Tool to convert the SSL settings to Enhanced SSL Profile  In the NetScaler, go to Configuration ---&gt; Traffic Management ---&gt; SSL ---&gt; Tools ---&gt; SSL Profile Converter     SSL Profile Converter Tool    Step 3: Convert the SSL settings   Select the checkbox ---&gt; Click on “Run SSL Profile Conversion” button ---&gt; Click on “View File” button for review (optional) ---&gt; Click on “Download” button for downloading the output file for review (optional)    Showcasing Successful Profile Conversion       Review of Converted Output File    Note: It is recommended that an admin reviews the converted file before batching.  In this example the following Enhanced SSL Profiles have been created automatically carrying over the identical settings:  vs_profile_1 for all the SSL settings pertaining to virtual server v1.  ssl_profile_vserver_v2 for all the SSL settings in the legacy SSL Profile pertaining to virtual server v2.  Step 4: Enable Default Profile on NetScaler  SSH into NetScaler’s CLI ---&gt; execute “set ssl parameter -defaultProfile ENABLED” command    Enable Default SSL Profile on NetScaler    Step 5: Batch the output file on NetScaler  On the NetScaler’s CLI ---&gt; execute “batch -filename /nsconfig/sslprofile_cmds.txt” command    Batching the Output File  After batching of the output file, the entire conversion comes into effect.  In this example, you can see that both the virtual servers v1 and v2 no longer have entity level SSL settings or legacy SSL Profile respectively, rather both have the newly created Enhanced SSL Profiles bound to them.   Showcasing that both the virtual servers have the right Enhanced SSL Profile bound   Review the SSL Settings Make sure the following things are in place:  TLS 1.3 is enabled on the Profile.  Necessary TLS 1.3 ciphers are bound to the Profile.  By default, Hybrid PQC supported group, i.e., X25519+ML-KEM768 would be enabled on the Profile.  In this example, the following are the details for Enhanced SSL Profile vs_profile_1 bound to virtual server v1 and ssl_profile_vserver_v2 bound to virtual server v2:         Showcasing the default availability of Hybrid PQC supported group    With virtual servers v1 and v2 configured to use the hybrid PQC key exchange group X25519MLKEM768, enterprise can now protect their TLS communications against Harvest Now Decrypt Later (HNDL) attack.    Showcasing the negotiation of Hybrid PQC with the clients   FAQs Is there any performance degradation associated with this migration?  Since ML-KEM768 in X25519+ML-KEM768 cannot currently be hardware accelerated on NetScaler, we do not anticipate a CPU overhead of more than 10% to 15%, with a maximum of 20% to 25% under extreme load.  Should the migration to Enhanced SSL Profile be done with some downtime?  Yes, it is our recommendation to have a planned window for the migration with some minimal downtime.  Are there any plans to bring Hybrid PQC on the server-side as well? Yes, the work is in progress and is targeted for 15.1-20.x, i.e., March 2027.  Are there any plans to bring the quantum-safe Digital Signature Algorithm, i.e., ML-DSA?  Yes, it is in our roadmap, and we shall try to bring its support in 2027.",
+          "url": "https://community.citrix.com/techzone-blogs/netscaler/how-do-i-migrate-to-post-quantum-cryptography-on-netscaler-r1673/",
+          "category": "blogs",
+          "vendor": "Citrix",
+          "product": "Tech Zone",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix Tech Zone Blogs",
+          "published": "2026-12-17T06:05:07+00:00"
+        },
         {
           "title": "Horizon Cloud updates: lower cost, tighter control",
           "version": "",
