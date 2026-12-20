@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-20T08:09:08.448792+00:00",
+  "generated": "2026-12-20T08:24:06.209425+00:00",
   "article_count": 7225,
   "days_to_keep": 365,
   "latest_releases": [
     {
       "title": "What's new in Azure Virtual Desktop? - Azure - Azure Virtual Desktop",
       "version": "",
-      "summary": "Learn about new features and product updates for Azure Virtual Desktop.",
+      "summary": "May 2026 Here's what changed in May 2026: FSLogix support for cloud-only and external identities is now generally available You can now provide FSLogix profile containers for both cloud-only and external identities. With this functionality, you can provide the same user experience on a pooled ... November 2025 Here's what changed in November 2025:.",
       "url": "https://learn.microsoft.com/en-us/azure/virtual-desktop/whats-new",
       "category": "releases",
       "vendor": "Microsoft",
@@ -216,7 +216,7 @@
     {
       "title": "Feature deprecation - FSLogix",
       "version": "",
-      "summary": "Troubleshooting article that outlines what features have been or will be deprecated.",
+      "summary": "Documentation index: https://learn.microsoft.com/llms.txt FSLogix feature deprecation Summarize this article for me In this article Important An upcoming change to Windows, included in the April 2026 Windows Server update, the default Kerberos encryption type is changing from RC4 to AES-SHA1. File shares hosting FSLogix containers that aren't.",
       "url": "https://learn.microsoft.com/en-us/fslogix/troubleshooting-feature-deprecation",
       "category": "releases",
       "vendor": "Microsoft",
@@ -230,7 +230,7 @@
     {
       "title": "FSLogix documentation - FSLogix",
       "version": "",
-      "summary": "Learn how to support virtual desktops and application management for non-persistent or dedicated environments using FSLogix - Tutorials, Concepts, How-To Guides, and Reference documentation.",
+      "summary": "Documentation index: https://learn.microsoft.com/llms.txt FSLogix documentation Virtual desktops and published remote applications are a critical, and growing part for many businesses. About FSLogi... Container high availability Business continuity and disaster recovery Troubleshooting and Support Training FSLogix product support Issues with old,.",
       "url": "https://learn.microsoft.com/en-us/fslogix/",
       "category": "releases",
       "vendor": "Microsoft",
@@ -244,7 +244,7 @@
     {
       "title": "OneDrive stops picking up SharePoint changes in Windows Server 2025 RemoteApp sessions with FSLogix - Microsoft Q&A",
       "version": "",
-      "summary": "Has anyone run into this with classic RDS RemoteApp and FSLogix? A user creates a file in a synced SharePoint library on their laptop. It shows up in SharePoint Online, but the same user still sees the old folder contents when they open the file picker in our published finance app.\nWe reproduced it by creating a\ndirectly in the SharePoint library. While the file was missing in the RemoteApp, we checked the library’s registered sync path on the session host. The file was missing there too. FSLogix logged\n, and\nand the published app were running under the same user and session ID.\nOur setup:\nTwo Windows Server 2025 session hosts behind an RD Connection Broker. Users open published apps only.\nFSLogix Apps 26.08 (\n), with one profile VHDX per user on Azure Files.\nOneDrive\n, installed per machine on both hosts.\nThe library has been configured this way since May. Users only started reporting the issue recently, and it persisted after both hosts were restarted.\nFor anyone who’s seen this on\nclassic RDS\n, what turned out to be the cause, and what fixed it? I’d be especially interested if you traced it to a particular OneDrive or FSLogix build. We need sync to work when users open the published app, without asking them to sign in to a full desktop or relink the library.",
+      "summary": "The FSLogix 26.08 release notes list several OneDrive-related fixes, which shows this area changed in that release. Microsoft references: OneDrive sync app on virtual desktops: https://learn.microsoft.com/sharepoint/sync-vdi-support OneDrive with a RemoteApp in Azure Virtual Desktop:.",
       "url": "https://learn.microsoft.com/en-us/answers/questions/6088714/onedrive-stops-picking-up-sharepoint-changes-in-wi",
       "category": "releases",
       "vendor": "Microsoft",
@@ -706,7 +706,7 @@
     {
       "title": "OneDrive Crash SQLITE_ERROR - Microsoft Q&A",
       "version": "",
-      "summary": "Hi,\nI'm experiencing a similar issue in our Citrix VDI environment and would appreciate any suggestions.\nOur environment is configured as follows:\nCitrix non-persistent pooled VDIs (PVS).\nFSLogix ODFC is configured to manage OneDrive data.\nCitrix UPM is used for user profile management.\nWhile analyzing the OneDrive logs, I noticed the following SQLite error:\nSQLITE_ERROR\nno such table: od_UnrealizedFile_Records\nHas anyone encountered this error in a similar Citrix/FSLogix environment?\nIs there any recommended troubleshooting procedure or known Microsoft fix for this issue?\nAny guidance would be appreciated.\nThanks!",
+      "summary": "Non-persistent OneDrive deployments require current FSLogix and a per-machine OneDrive installation. ^3^ This is particularly relevant because FSLogix 26.08 fixed an issue where OneDrive cloud-only placeholders could become corrupted during container mirror-back, producing sync errors or a sync-client crash loop. ^4^ That release note does not.",
       "url": "https://learn.microsoft.com/en-us/answers/questions/6096829/onedrive-crash-sqlite-error",
       "category": "releases",
       "vendor": "Microsoft",
@@ -1462,7 +1462,7 @@
     {
       "title": "FSLogix Release Notes - FSLogix",
       "version": "",
-      "summary": "Provides a list of updates, changes, and fixes in FSLogix official releases.",
+      "summary": "FSLogix Release Notes Summarize this article for me In this article Important An upcoming change to Windows, included in the April 2026 Windows Server update, the default Kerberos encryption type is changing from RC4 to AES-SHA1. For more information, see FSLogix pro... FSLogix 26.08 Version: 3.26.826.17182 Date published: August 31, 2026 Summary.",
       "url": "https://learn.microsoft.com/en-us/fslogix/overview-release-notes",
       "category": "releases",
       "vendor": "Microsoft",
@@ -2736,7 +2736,7 @@
     {
       "title": "58TM1 - Remote desktop server farm FSLogix 25.09 - Microsoft Q&A",
       "version": "",
-      "summary": "Hi guys,\nback again - not easy to fix this issue. I need more ideas, successfuel workarounds or your best practise configuration.\nEvery day again to logon is not  an option for many customers.\nFSLogix Version 26.01 is currently not installed - different problems here also reported.\nFSLogix 25.09\nVersion:\n3.25.822.19044\nOS: Server 2022 Standard / Datacenter\nRemote Desktop Serverfarm with Profile and ODFC Containers\nProfile Settings\n-Roam Identity - Enabled\nODFC Settings\nInclude Office Activation Enabled\nredirections.xml\nIssue on the User Profile - after every logon\nManually fixes - not working every time:\nand also remove the crendentials stored locally on the remote desktop server.\nSometimes it helped to logoff in word/ excel and login again. Close Teams and OneDrive before.\n#Update 10:25Uhr:\nIn this current configuration all apps, but not OneDrive are working after logon with the saved credentials.\nThank you for your reply!",
+      "summary": "FSLogix 25.09 Version: 3.25.822.19044 OS: Server 2022 Standard / Datacenter Remote Desktop Serverfarm with Profile and ODFC Containers Profile Settings -Roam Identity - Enabled ODFC Settings Include Office Activation Enabled redirec... FSLogix 25.09 (3.25.822.19044) is known to have issues. Reference: Known Issues - FSLogix | Microsoft Learn.",
       "url": "https://learn.microsoft.com/en-us/answers/questions/5750595/58tm1-remote-desktop-server-farm-fslogix-25-09",
       "category": "releases",
       "vendor": "Microsoft",
@@ -3702,7 +3702,7 @@
     {
       "title": "What is FSLogix - FSLogix",
       "version": "",
-      "summary": "An overview of FSLogix Containers, Application Masking and Java Version Control",
+      "summary": "What is FSLogix. Summarize this article for me In this article Important An upcoming change to Windows, included in the April 2026 Windows Server update, the default Kerberos encryption type is changing from RC4 to AES-SHA1. Application Rule Sets significantly decreas... Next steps FSLogix Prerequisites FSLogix Release Notes Feedback Was this page.",
       "url": "https://learn.microsoft.com/en-us/fslogix/overview-what-is-fslogix",
       "category": "releases",
       "vendor": "Microsoft",
@@ -3716,7 +3716,7 @@
     {
       "title": "Prerequisites for FSLogix - FSLogix",
       "version": "",
-      "summary": "Provides an overview of prerequisite items to consider before implementing FSLogix",
+      "summary": "Prerequisites Summarize this article for me In this article Important An upcoming change to Windows, included in the April 2026 Windows Server update, the default Kerberos encryption type is changing from RC4 to AES-SHA1. Note We recommend customers upgrade to the latest version of FSLogix as quickly as... FSLogix provides hotfix releases that.",
       "url": "https://learn.microsoft.com/en-us/fslogix/overview-prerequisites",
       "category": "releases",
       "vendor": "Microsoft",
@@ -95318,7 +95318,7 @@
         {
           "title": "What's new in Azure Virtual Desktop? - Azure - Azure Virtual Desktop",
           "version": "",
-          "summary": "Learn about new features and product updates for Azure Virtual Desktop.",
+          "summary": "May 2026 Here's what changed in May 2026: FSLogix support for cloud-only and external identities is now generally available You can now provide FSLogix profile containers for both cloud-only and external identities. With this functionality, you can provide the same user experience on a pooled ... November 2025 Here's what changed in November 2025:.",
           "url": "https://learn.microsoft.com/en-us/azure/virtual-desktop/whats-new",
           "category": "releases",
           "vendor": "Microsoft",
@@ -95528,7 +95528,7 @@
         {
           "title": "Feature deprecation - FSLogix",
           "version": "",
-          "summary": "Troubleshooting article that outlines what features have been or will be deprecated.",
+          "summary": "Documentation index: https://learn.microsoft.com/llms.txt FSLogix feature deprecation Summarize this article for me In this article Important An upcoming change to Windows, included in the April 2026 Windows Server update, the default Kerberos encryption type is changing from RC4 to AES-SHA1. File shares hosting FSLogix containers that aren't.",
           "url": "https://learn.microsoft.com/en-us/fslogix/troubleshooting-feature-deprecation",
           "category": "releases",
           "vendor": "Microsoft",
@@ -95542,7 +95542,7 @@
         {
           "title": "FSLogix documentation - FSLogix",
           "version": "",
-          "summary": "Learn how to support virtual desktops and application management for non-persistent or dedicated environments using FSLogix - Tutorials, Concepts, How-To Guides, and Reference documentation.",
+          "summary": "Documentation index: https://learn.microsoft.com/llms.txt FSLogix documentation Virtual desktops and published remote applications are a critical, and growing part for many businesses. About FSLogi... Container high availability Business continuity and disaster recovery Troubleshooting and Support Training FSLogix product support Issues with old,.",
           "url": "https://learn.microsoft.com/en-us/fslogix/",
           "category": "releases",
           "vendor": "Microsoft",
@@ -95556,7 +95556,7 @@
         {
           "title": "OneDrive stops picking up SharePoint changes in Windows Server 2025 RemoteApp sessions with FSLogix - Microsoft Q&A",
           "version": "",
-          "summary": "Has anyone run into this with classic RDS RemoteApp and FSLogix? A user creates a file in a synced SharePoint library on their laptop. It shows up in SharePoint Online, but the same user still sees the old folder contents when they open the file picker in our published finance app.\nWe reproduced it by creating a\ndirectly in the SharePoint library. While the file was missing in the RemoteApp, we checked the library’s registered sync path on the session host. The file was missing there too. FSLogix logged\n, and\nand the published app were running under the same user and session ID.\nOur setup:\nTwo Windows Server 2025 session hosts behind an RD Connection Broker. Users open published apps only.\nFSLogix Apps 26.08 (\n), with one profile VHDX per user on Azure Files.\nOneDrive\n, installed per machine on both hosts.\nThe library has been configured this way since May. Users only started reporting the issue recently, and it persisted after both hosts were restarted.\nFor anyone who’s seen this on\nclassic RDS\n, what turned out to be the cause, and what fixed it? I’d be especially interested if you traced it to a particular OneDrive or FSLogix build. We need sync to work when users open the published app, without asking them to sign in to a full desktop or relink the library.",
+          "summary": "The FSLogix 26.08 release notes list several OneDrive-related fixes, which shows this area changed in that release. Microsoft references: OneDrive sync app on virtual desktops: https://learn.microsoft.com/sharepoint/sync-vdi-support OneDrive with a RemoteApp in Azure Virtual Desktop:.",
           "url": "https://learn.microsoft.com/en-us/answers/questions/6088714/onedrive-stops-picking-up-sharepoint-changes-in-wi",
           "category": "releases",
           "vendor": "Microsoft",
@@ -96018,7 +96018,7 @@
         {
           "title": "OneDrive Crash SQLITE_ERROR - Microsoft Q&A",
           "version": "",
-          "summary": "Hi,\nI'm experiencing a similar issue in our Citrix VDI environment and would appreciate any suggestions.\nOur environment is configured as follows:\nCitrix non-persistent pooled VDIs (PVS).\nFSLogix ODFC is configured to manage OneDrive data.\nCitrix UPM is used for user profile management.\nWhile analyzing the OneDrive logs, I noticed the following SQLite error:\nSQLITE_ERROR\nno such table: od_UnrealizedFile_Records\nHas anyone encountered this error in a similar Citrix/FSLogix environment?\nIs there any recommended troubleshooting procedure or known Microsoft fix for this issue?\nAny guidance would be appreciated.\nThanks!",
+          "summary": "Non-persistent OneDrive deployments require current FSLogix and a per-machine OneDrive installation. ^3^ This is particularly relevant because FSLogix 26.08 fixed an issue where OneDrive cloud-only placeholders could become corrupted during container mirror-back, producing sync errors or a sync-client crash loop. ^4^ That release note does not.",
           "url": "https://learn.microsoft.com/en-us/answers/questions/6096829/onedrive-crash-sqlite-error",
           "category": "releases",
           "vendor": "Microsoft",
@@ -96774,7 +96774,7 @@
         {
           "title": "FSLogix Release Notes - FSLogix",
           "version": "",
-          "summary": "Provides a list of updates, changes, and fixes in FSLogix official releases.",
+          "summary": "FSLogix Release Notes Summarize this article for me In this article Important An upcoming change to Windows, included in the April 2026 Windows Server update, the default Kerberos encryption type is changing from RC4 to AES-SHA1. For more information, see FSLogix pro... FSLogix 26.08 Version: 3.26.826.17182 Date published: August 31, 2026 Summary.",
           "url": "https://learn.microsoft.com/en-us/fslogix/overview-release-notes",
           "category": "releases",
           "vendor": "Microsoft",
@@ -98048,7 +98048,7 @@
         {
           "title": "58TM1 - Remote desktop server farm FSLogix 25.09 - Microsoft Q&A",
           "version": "",
-          "summary": "Hi guys,\nback again - not easy to fix this issue. I need more ideas, successfuel workarounds or your best practise configuration.\nEvery day again to logon is not  an option for many customers.\nFSLogix Version 26.01 is currently not installed - different problems here also reported.\nFSLogix 25.09\nVersion:\n3.25.822.19044\nOS: Server 2022 Standard / Datacenter\nRemote Desktop Serverfarm with Profile and ODFC Containers\nProfile Settings\n-Roam Identity - Enabled\nODFC Settings\nInclude Office Activation Enabled\nredirections.xml\nIssue on the User Profile - after every logon\nManually fixes - not working every time:\nand also remove the crendentials stored locally on the remote desktop server.\nSometimes it helped to logoff in word/ excel and login again. Close Teams and OneDrive before.\n#Update 10:25Uhr:\nIn this current configuration all apps, but not OneDrive are working after logon with the saved credentials.\nThank you for your reply!",
+          "summary": "FSLogix 25.09 Version: 3.25.822.19044 OS: Server 2022 Standard / Datacenter Remote Desktop Serverfarm with Profile and ODFC Containers Profile Settings -Roam Identity - Enabled ODFC Settings Include Office Activation Enabled redirec... FSLogix 25.09 (3.25.822.19044) is known to have issues. Reference: Known Issues - FSLogix | Microsoft Learn.",
           "url": "https://learn.microsoft.com/en-us/answers/questions/5750595/58tm1-remote-desktop-server-farm-fslogix-25-09",
           "category": "releases",
           "vendor": "Microsoft",
@@ -99014,7 +99014,7 @@
         {
           "title": "What is FSLogix - FSLogix",
           "version": "",
-          "summary": "An overview of FSLogix Containers, Application Masking and Java Version Control",
+          "summary": "What is FSLogix. Summarize this article for me In this article Important An upcoming change to Windows, included in the April 2026 Windows Server update, the default Kerberos encryption type is changing from RC4 to AES-SHA1. Application Rule Sets significantly decreas... Next steps FSLogix Prerequisites FSLogix Release Notes Feedback Was this page.",
           "url": "https://learn.microsoft.com/en-us/fslogix/overview-what-is-fslogix",
           "category": "releases",
           "vendor": "Microsoft",
@@ -99028,7 +99028,7 @@
         {
           "title": "Prerequisites for FSLogix - FSLogix",
           "version": "",
-          "summary": "Provides an overview of prerequisite items to consider before implementing FSLogix",
+          "summary": "Prerequisites Summarize this article for me In this article Important An upcoming change to Windows, included in the April 2026 Windows Server update, the default Kerberos encryption type is changing from RC4 to AES-SHA1. Note We recommend customers upgrade to the latest version of FSLogix as quickly as... FSLogix provides hotfix releases that.",
           "url": "https://learn.microsoft.com/en-us/fslogix/overview-prerequisites",
           "category": "releases",
           "vendor": "Microsoft",
