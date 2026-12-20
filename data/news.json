@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-20T08:39:09.185231+00:00",
-  "article_count": 7225,
+  "generated": "2026-12-20T08:54:08.909152+00:00",
+  "article_count": 7224,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -158,34 +158,6 @@
       "published": "2026-12-16T10:00:00+00:00"
     },
     {
-      "title": "New - Virtual Channel SDKs",
-      "version": "",
-      "summary": "New downloads are available for Citrix Workspace app",
-      "url": "http://www.citrix.com/downloads/workspace-app/virtual-channel-sdks/virtual-channel-sdk.html",
-      "category": "releases",
-      "vendor": "Citrix",
-      "product": "Workspace App",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Citrix Workspace App Updates",
-      "published": "2026-12-15T10:00:00+00:00"
-    },
-    {
-      "title": "New - Citrix Workspace app 2701 for Windows",
-      "version": "",
-      "summary": "New downloads are available for Citrix Workspace app",
-      "url": "http://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest.html",
-      "category": "releases",
-      "vendor": "Citrix",
-      "product": "Workspace App",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Citrix Workspace App Updates",
-      "published": "2026-12-15T10:00:00+00:00"
-    },
-    {
       "title": "New - Fast Connect API for Citrix Workspace app 2701 for Windows",
       "version": "",
       "summary": "New downloads are available for Citrix Workspace app",
@@ -254,6 +226,20 @@
       "cve": "",
       "source": "Microsoft FSLogix",
       "published": "2026-12-12T06:41:38+00:00"
+    },
+    {
+      "title": "New - Virtual Channel SDKs",
+      "version": "",
+      "summary": "New downloads are available for Citrix Workspace app",
+      "url": "http://www.citrix.com/downloads/workspace-app/virtual-channel-sdks/virtual-channel-sdk.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "Workspace App",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix Workspace App Updates",
+      "published": "2026-12-11T23:30:00+00:00"
     },
     {
       "title": "New - Citrix Workspace app 2611 for ChromeOS",
@@ -1589,7 +1575,7 @@
       "title": "New - Citrix Workspace app 2610 for Windows",
       "version": "",
       "summary": "New downloads are available for Citrix Workspace app",
-      "url": "http://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest-2610.html",
+      "url": "http://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest.html",
       "category": "releases",
       "vendor": "Citrix",
       "product": "Workspace App",
@@ -1625,7 +1611,7 @@
       "cvss": "",
       "cve": "",
       "source": "Citrix DaaS Local",
-      "published": "2026-10-19T09:00:00+00:00"
+      "published": "2026-10-19T21:00:00+00:00"
     },
     {
       "title": "New - Session Recording 2609",
@@ -1639,7 +1625,7 @@
       "cvss": "",
       "cve": "",
       "source": "Citrix DaaS Local",
-      "published": "2026-10-15T09:00:00+00:00"
+      "published": "2026-10-15T21:00:00+00:00"
     },
     {
       "title": "New - Download UniconOS (eLux) Migration Tools",
@@ -1975,7 +1961,7 @@
       "cvss": "",
       "cve": "",
       "source": "Citrix DaaS Local",
-      "published": "2026-09-03T09:00:00+00:00"
+      "published": "2026-09-03T21:00:00+00:00"
     },
     {
       "title": "2026-09-03: New ESXi 9.1 patch released!",
@@ -2003,7 +1989,7 @@
       "cvss": "",
       "cve": "",
       "source": "Citrix DaaS Local",
-      "published": "2026-09-02T09:00:00+00:00"
+      "published": "2026-09-02T21:00:00+00:00"
     },
     {
       "title": "New - NetScaler Console Release (Maintenance Phase) 14.1 Build 73.36",
@@ -2031,7 +2017,7 @@
       "cvss": "",
       "cve": "",
       "source": "Citrix DaaS Local",
-      "published": "2026-09-01T09:00:00+00:00"
+      "published": "2026-09-01T21:00:00+00:00"
     },
     {
       "title": "New - Citrix Workspace app LTSR 2607 for Windows - Certificate Identity Declaration SDK",
@@ -2244,6 +2230,34 @@
       "published": "2026-08-18T23:30:00+00:00"
     },
     {
+      "title": "New - Citrix Probe Agent 2607",
+      "version": "",
+      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/app-probe-agent.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "Citrix DaaS",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix DaaS Local",
+      "published": "2026-08-18T21:00:00+00:00"
+    },
+    {
+      "title": "New - Workspace Environment Management 2607",
+      "version": "",
+      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/workspace-environment-management-2607.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "Citrix DaaS",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix DaaS Local",
+      "published": "2026-08-18T21:00:00+00:00"
+    },
+    {
       "title": "Nutanix Objects 5.3.1.1",
       "version": "",
       "summary": "Nutanix Objects 5.3.1.1 delivers important security updates to help keep object storage environments protected and up to date. Review the detailed release notes before deploying any product updates. Improvements Strengthens security with fixes for Common Vulnerabilities and Exposures (CVEs) included with MSP 3.0.1.8. Updates the MSP cluster automatically as part of the Nutanix Objects upgrade, ensuring the required security fixes are applied. Before You Upgrade Upgrade to the latest MSP version before deploying or upgrading a Nutanix Objects cluster. Use the MSP Platform bundle for dark-site deployments and upgrades running Prism Central 7.5 with Objects 5.3. Known Issues This release includes several known issues affecting specific configurations and workflows. Key considerations include: Configure erasure coding manually when deploying Objects 5.3.x on AOS 7.6 clusters using a 1N:2D configuration to avoid suboptimal performance. Recreate legacy destination buckets before configuring replication from buckets that use the newer multipart delimiters. Use the corresponding floating IP address if the Objects Browser does not load correctly for an object store deployed on a VPC with NAT. Review certificate requirements before upgrading from a version earlier than 5.0. Certificate chains containing keys smaller than 2048 bits can prevent the upgrade from completing. For the complete list of known issues, workarounds, and supported versions, refer to the Nutanix Objects 5.3.1.1 Release Notes and the Software Interoperability Matrix in the Nutanix Support Portal. Want to dig deeper, share what you’re seeing, or swap ideas with other users? Keep the conversation going in the Nutanix Objects forum , your next great solution might be one reply away.",
@@ -2270,34 +2284,6 @@
       "cve": "",
       "source": "Nutanix Product Updates",
       "published": "2026-08-18T15:59:17+02:00"
-    },
-    {
-      "title": "New - Citrix Probe Agent 2607",
-      "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
-      "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/app-probe-agent.html",
-      "category": "releases",
-      "vendor": "Citrix",
-      "product": "Citrix DaaS",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Citrix DaaS Local",
-      "published": "2026-08-18T09:00:00+00:00"
-    },
-    {
-      "title": "New - Workspace Environment Management 2607",
-      "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
-      "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/workspace-environment-management-2607.html",
-      "category": "releases",
-      "vendor": "Citrix",
-      "product": "Citrix DaaS",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Citrix DaaS Local",
-      "published": "2026-08-18T09:00:00+00:00"
     },
     {
       "title": "New - Citrix Virtual Apps and Desktops 7 2507 LTSR, Cumulative Update 2 – All Editions",
@@ -4491,7 +4477,7 @@
     },
     {
       "product": "Workspace App",
-      "count": 82
+      "count": 81
     },
     {
       "product": "Citrix DaaS",
@@ -95470,34 +95456,6 @@
           "published": "2026-12-16T10:00:00+00:00"
         },
         {
-          "title": "New - Virtual Channel SDKs",
-          "version": "",
-          "summary": "New downloads are available for Citrix Workspace app",
-          "url": "http://www.citrix.com/downloads/workspace-app/virtual-channel-sdks/virtual-channel-sdk.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Workspace App",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix Workspace App Updates",
-          "published": "2026-12-15T10:00:00+00:00"
-        },
-        {
-          "title": "New - Citrix Workspace app 2701 for Windows",
-          "version": "",
-          "summary": "New downloads are available for Citrix Workspace app",
-          "url": "http://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Workspace App",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix Workspace App Updates",
-          "published": "2026-12-15T10:00:00+00:00"
-        },
-        {
           "title": "New - Fast Connect API for Citrix Workspace app 2701 for Windows",
           "version": "",
           "summary": "New downloads are available for Citrix Workspace app",
@@ -95566,6 +95524,20 @@
           "cve": "",
           "source": "Microsoft FSLogix",
           "published": "2026-12-12T06:41:38+00:00"
+        },
+        {
+          "title": "New - Virtual Channel SDKs",
+          "version": "",
+          "summary": "New downloads are available for Citrix Workspace app",
+          "url": "http://www.citrix.com/downloads/workspace-app/virtual-channel-sdks/virtual-channel-sdk.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Workspace App",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix Workspace App Updates",
+          "published": "2026-12-11T23:30:00+00:00"
         },
         {
           "title": "New - Citrix Workspace app 2611 for ChromeOS",
@@ -96901,7 +96873,7 @@
           "title": "New - Citrix Workspace app 2610 for Windows",
           "version": "",
           "summary": "New downloads are available for Citrix Workspace app",
-          "url": "http://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest-2610.html",
+          "url": "http://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "Workspace App",
@@ -96937,7 +96909,7 @@
           "cvss": "",
           "cve": "",
           "source": "Citrix DaaS Local",
-          "published": "2026-10-19T09:00:00+00:00"
+          "published": "2026-10-19T21:00:00+00:00"
         },
         {
           "title": "New - Session Recording 2609",
@@ -96951,7 +96923,7 @@
           "cvss": "",
           "cve": "",
           "source": "Citrix DaaS Local",
-          "published": "2026-10-15T09:00:00+00:00"
+          "published": "2026-10-15T21:00:00+00:00"
         },
         {
           "title": "New - Download UniconOS (eLux) Migration Tools",
@@ -97287,7 +97259,7 @@
           "cvss": "",
           "cve": "",
           "source": "Citrix DaaS Local",
-          "published": "2026-09-03T09:00:00+00:00"
+          "published": "2026-09-03T21:00:00+00:00"
         },
         {
           "title": "2026-09-03: New ESXi 9.1 patch released!",
@@ -97315,7 +97287,7 @@
           "cvss": "",
           "cve": "",
           "source": "Citrix DaaS Local",
-          "published": "2026-09-02T09:00:00+00:00"
+          "published": "2026-09-02T21:00:00+00:00"
         },
         {
           "title": "New - NetScaler Console Release (Maintenance Phase) 14.1 Build 73.36",
@@ -97343,7 +97315,7 @@
           "cvss": "",
           "cve": "",
           "source": "Citrix DaaS Local",
-          "published": "2026-09-01T09:00:00+00:00"
+          "published": "2026-09-01T21:00:00+00:00"
         },
         {
           "title": "New - Citrix Workspace app LTSR 2607 for Windows - Certificate Identity Declaration SDK",
@@ -97556,6 +97528,34 @@
           "published": "2026-08-18T23:30:00+00:00"
         },
         {
+          "title": "New - Citrix Probe Agent 2607",
+          "version": "",
+          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/app-probe-agent.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Citrix DaaS",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix DaaS Local",
+          "published": "2026-08-18T21:00:00+00:00"
+        },
+        {
+          "title": "New - Workspace Environment Management 2607",
+          "version": "",
+          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/workspace-environment-management-2607.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Citrix DaaS",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix DaaS Local",
+          "published": "2026-08-18T21:00:00+00:00"
+        },
+        {
           "title": "Nutanix Objects 5.3.1.1",
           "version": "",
           "summary": "Nutanix Objects 5.3.1.1 delivers important security updates to help keep object storage environments protected and up to date. Review the detailed release notes before deploying any product updates. Improvements Strengthens security with fixes for Common Vulnerabilities and Exposures (CVEs) included with MSP 3.0.1.8. Updates the MSP cluster automatically as part of the Nutanix Objects upgrade, ensuring the required security fixes are applied. Before You Upgrade Upgrade to the latest MSP version before deploying or upgrading a Nutanix Objects cluster. Use the MSP Platform bundle for dark-site deployments and upgrades running Prism Central 7.5 with Objects 5.3. Known Issues This release includes several known issues affecting specific configurations and workflows. Key considerations include: Configure erasure coding manually when deploying Objects 5.3.x on AOS 7.6 clusters using a 1N:2D configuration to avoid suboptimal performance. Recreate legacy destination buckets before configuring replication from buckets that use the newer multipart delimiters. Use the corresponding floating IP address if the Objects Browser does not load correctly for an object store deployed on a VPC with NAT. Review certificate requirements before upgrading from a version earlier than 5.0. Certificate chains containing keys smaller than 2048 bits can prevent the upgrade from completing. For the complete list of known issues, workarounds, and supported versions, refer to the Nutanix Objects 5.3.1.1 Release Notes and the Software Interoperability Matrix in the Nutanix Support Portal. Want to dig deeper, share what you’re seeing, or swap ideas with other users? Keep the conversation going in the Nutanix Objects forum , your next great solution might be one reply away.",
@@ -97582,34 +97582,6 @@
           "cve": "",
           "source": "Nutanix Product Updates",
           "published": "2026-08-18T15:59:17+02:00"
-        },
-        {
-          "title": "New - Citrix Probe Agent 2607",
-          "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
-          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/app-probe-agent.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Citrix DaaS",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix DaaS Local",
-          "published": "2026-08-18T09:00:00+00:00"
-        },
-        {
-          "title": "New - Workspace Environment Management 2607",
-          "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
-          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/workspace-environment-management-2607.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Citrix DaaS",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix DaaS Local",
-          "published": "2026-08-18T09:00:00+00:00"
         },
         {
           "title": "New - Citrix Virtual Apps and Desktops 7 2507 LTSR, Cumulative Update 2 – All Editions",
