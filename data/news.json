@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T15:09:14.637891+00:00",
+  "generated": "2026-12-21T15:24:09.166160+00:00",
   "article_count": 7225,
   "days_to_keep": 365,
   "latest_releases": [
@@ -99812,7 +99812,7 @@
           "cvss": "",
           "cve": "",
           "source": "Nerdio What's New",
-          "published": "2026-12-21T15:08:59+00:00"
+          "published": "2026-12-21T15:09:17+00:00"
         },
         {
           "title": "[Launched] Generally Available: Azure Databricks Private network gateway",
