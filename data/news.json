@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T18:54:09.135174+00:00",
-  "article_count": 7226,
+  "generated": "2026-12-21T19:09:09.057396+00:00",
+  "article_count": 7228,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -99828,6 +99828,34 @@
     "cloud": {
       "title": "Cloud Platform Updates",
       "items": [
+        {
+          "title": "[Launched] Generally Available: Vector data type support in mssql-python",
+          "version": "",
+          "summary": "mssql-python 1.20.0 adds native support for the SQL Server\nvector data type, including float32 and float16 vectors, bulk copy, and Arrow.\nPython applications can read and write embeddings natively instead of as JSON\nstrings, giving them the foundation for",
+          "url": "https://azure.microsoft.com/updates?id=583697",
+          "category": "cloud",
+          "vendor": "Microsoft",
+          "product": "Azure Tech Zone",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Azure Updates",
+          "published": "2026-12-21T22:59:04+00:00"
+        },
+        {
+          "title": "[Launched] Generally Available: Vector data type support in tedious for Node.js",
+          "version": "",
+          "summary": "The tedious driver for Node.js now supports the SQL Server\nvector data type. Applications can send vector parameters and read vector\ncolumns natively, giving Node.js and TypeScript libraries the foundation to\nsupport vector search on Azure SQL Database an",
+          "url": "https://azure.microsoft.com/updates?id=583702",
+          "category": "cloud",
+          "vendor": "Microsoft",
+          "product": "Azure Tech Zone",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Azure Updates",
+          "published": "2026-12-21T22:58:24+00:00"
+        },
         {
           "title": "Removed ability to migrate to different resource group:",
           "version": "",
