@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T14:54:12.495263+00:00",
+  "generated": "2026-12-21T15:09:14.637891+00:00",
   "article_count": 7225,
   "days_to_keep": 365,
   "latest_releases": [
@@ -99801,6 +99801,20 @@
       "title": "Cloud Platform Updates",
       "items": [
         {
+          "title": "Removed ability to migrate to different resource group:",
+          "version": "",
+          "summary": "The option to move a VM to a different Azure resource group during AVD migration has been removed due to resource group lock conflicts affecting both source and destination groups. This feature is being refactored and will be re-introduced in a future release.",
+          "url": "https://nmehelp.getnerdio.com/hc/en-us/articles/19837802929677-Release-Notes",
+          "category": "cloud",
+          "vendor": "Nerdio",
+          "product": "Nerdio",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Nerdio What's New",
+          "published": "2026-12-21T15:08:59+00:00"
+        },
+        {
           "title": "[Launched] Generally Available: Azure Databricks Private network gateway",
           "version": "",
           "summary": "Private network gateway for Azure Databricks is now generally\navailable. It connects Azure Databricks serverless compute to resources in a\ncustomer's virtual network (VNet), and to networks connected to it, through a\nsingle managed gateway. Customers can",
@@ -99981,20 +99995,6 @@
           "cve": "",
           "source": "Azure Updates",
           "published": "2026-12-03T22:00:34+00:00"
-        },
-        {
-          "title": "Removed ability to migrate to different resource group:",
-          "version": "",
-          "summary": "The option to move a VM to a different Azure resource group during AVD migration has been removed due to resource group lock conflicts affecting both source and destination groups. This feature is being refactored and will be re-introduced in a future release.",
-          "url": "https://nmehelp.getnerdio.com/hc/en-us/articles/19837802929677-Release-Notes",
-          "category": "cloud",
-          "vendor": "Nerdio",
-          "product": "Nerdio",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Nerdio What's New",
-          "published": "2026-12-03T16:25:22+00:00"
         },
         {
           "title": "[In preview] Public Preview: Shared capacity in Azure Virtual Network routing appliance",
