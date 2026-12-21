@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T08:54:12.482289+00:00",
+  "generated": "2026-12-21T09:09:09.689669+00:00",
   "article_count": 7225,
   "days_to_keep": 365,
   "latest_releases": [
@@ -2358,7 +2358,7 @@
     {
       "title": "New - StoreFront 2507 LTSR,Cumulative Update 2",
       "version": "",
-      "summary": "New downloads are available for Citrix StoreFront Local",
+      "summary": "New downloads are available for StoreFront",
       "url": "http://www.citrix.com/downloads/storefront/product-software/storefront-in-2507-ltsr-cu2.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -2372,7 +2372,7 @@
     {
       "title": "New - StoreFront 2607 LTSR",
       "version": "",
-      "summary": "New downloads are available for Citrix StoreFront Local",
+      "summary": "New downloads are available for StoreFront",
       "url": "http://www.citrix.com/downloads/storefront/product-software/storefront-2607.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -3212,7 +3212,7 @@
     {
       "title": "New - StoreFront 2402 LTSR,Cumulative Update 4",
       "version": "",
-      "summary": "New downloads are available for Citrix StoreFront Local",
+      "summary": "New downloads are available for StoreFront",
       "url": "http://www.citrix.com/downloads/storefront/product-software/storefront-2402-CU4.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -3380,7 +3380,7 @@
     {
       "title": "New - StoreFront 2603",
       "version": "",
-      "summary": "New downloads are available for Citrix StoreFront Local",
+      "summary": "New downloads are available for StoreFront",
       "url": "http://www.citrix.com/downloads/storefront/product-software/storefront-2603.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -4430,7 +4430,7 @@
     {
       "title": "New - StoreFront 2511",
       "version": "",
-      "summary": "New downloads are available for Citrix StoreFront Local",
+      "summary": "New downloads are available for StoreFront",
       "url": "http://www.citrix.com/downloads/storefront/product-software/storefront-2511.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -97670,7 +97670,7 @@
         {
           "title": "New - StoreFront 2507 LTSR,Cumulative Update 2",
           "version": "",
-          "summary": "New downloads are available for Citrix StoreFront Local",
+          "summary": "New downloads are available for StoreFront",
           "url": "http://www.citrix.com/downloads/storefront/product-software/storefront-in-2507-ltsr-cu2.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -97684,7 +97684,7 @@
         {
           "title": "New - StoreFront 2607 LTSR",
           "version": "",
-          "summary": "New downloads are available for Citrix StoreFront Local",
+          "summary": "New downloads are available for StoreFront",
           "url": "http://www.citrix.com/downloads/storefront/product-software/storefront-2607.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -98524,7 +98524,7 @@
         {
           "title": "New - StoreFront 2402 LTSR,Cumulative Update 4",
           "version": "",
-          "summary": "New downloads are available for Citrix StoreFront Local",
+          "summary": "New downloads are available for StoreFront",
           "url": "http://www.citrix.com/downloads/storefront/product-software/storefront-2402-CU4.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -98692,7 +98692,7 @@
         {
           "title": "New - StoreFront 2603",
           "version": "",
-          "summary": "New downloads are available for Citrix StoreFront Local",
+          "summary": "New downloads are available for StoreFront",
           "url": "http://www.citrix.com/downloads/storefront/product-software/storefront-2603.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -99742,7 +99742,7 @@
         {
           "title": "New - StoreFront 2511",
           "version": "",
-          "summary": "New downloads are available for Citrix StoreFront Local",
+          "summary": "New downloads are available for StoreFront",
           "url": "http://www.citrix.com/downloads/storefront/product-software/storefront-2511.html",
           "category": "releases",
           "vendor": "Citrix",
