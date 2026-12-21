@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T08:24:19.345117+00:00",
-  "article_count": 7224,
+  "generated": "2026-12-21T08:39:08.722266+00:00",
+  "article_count": 7225,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -158,6 +158,34 @@
       "published": "2026-12-16T10:00:00+00:00"
     },
     {
+      "title": "New - Virtual Channel SDKs",
+      "version": "",
+      "summary": "New downloads are available for Citrix Workspace app",
+      "url": "http://www.citrix.com/downloads/workspace-app/virtual-channel-sdks/virtual-channel-sdk.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "Workspace App",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix Workspace App Updates",
+      "published": "2026-12-15T10:00:00+00:00"
+    },
+    {
+      "title": "New - Citrix Workspace app 2701 for Windows",
+      "version": "",
+      "summary": "New downloads are available for Citrix Workspace app",
+      "url": "http://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "Workspace App",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix Workspace App Updates",
+      "published": "2026-12-15T10:00:00+00:00"
+    },
+    {
       "title": "New - Fast Connect API for Citrix Workspace app 2701 for Windows",
       "version": "",
       "summary": "New downloads are available for Citrix Workspace app",
@@ -226,20 +254,6 @@
       "cve": "",
       "source": "Microsoft FSLogix",
       "published": "2026-12-12T06:41:38+00:00"
-    },
-    {
-      "title": "New - Virtual Channel SDKs",
-      "version": "",
-      "summary": "New downloads are available for Citrix Workspace app",
-      "url": "http://www.citrix.com/downloads/workspace-app/virtual-channel-sdks/virtual-channel-sdk.html",
-      "category": "releases",
-      "vendor": "Citrix",
-      "product": "Workspace App",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Citrix Workspace App Updates",
-      "published": "2026-12-11T23:30:00+00:00"
     },
     {
       "title": "New - Citrix Workspace app 2611 for ChromeOS",
@@ -1575,7 +1589,7 @@
       "title": "New - Citrix Workspace app 2610 for Windows",
       "version": "",
       "summary": "New downloads are available for Citrix Workspace app",
-      "url": "http://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest.html",
+      "url": "http://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest-2610.html",
       "category": "releases",
       "vendor": "Citrix",
       "product": "Workspace App",
@@ -2344,7 +2358,7 @@
     {
       "title": "New - StoreFront 2507 LTSR,Cumulative Update 2",
       "version": "",
-      "summary": "New downloads are available for StoreFront",
+      "summary": "New downloads are available for Citrix StoreFront Local",
       "url": "http://www.citrix.com/downloads/storefront/product-software/storefront-in-2507-ltsr-cu2.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -2358,7 +2372,7 @@
     {
       "title": "New - StoreFront 2607 LTSR",
       "version": "",
-      "summary": "New downloads are available for StoreFront",
+      "summary": "New downloads are available for Citrix StoreFront Local",
       "url": "http://www.citrix.com/downloads/storefront/product-software/storefront-2607.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -3198,7 +3212,7 @@
     {
       "title": "New - StoreFront 2402 LTSR,Cumulative Update 4",
       "version": "",
-      "summary": "New downloads are available for StoreFront",
+      "summary": "New downloads are available for Citrix StoreFront Local",
       "url": "http://www.citrix.com/downloads/storefront/product-software/storefront-2402-CU4.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -3366,7 +3380,7 @@
     {
       "title": "New - StoreFront 2603",
       "version": "",
-      "summary": "New downloads are available for StoreFront",
+      "summary": "New downloads are available for Citrix StoreFront Local",
       "url": "http://www.citrix.com/downloads/storefront/product-software/storefront-2603.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -4416,7 +4430,7 @@
     {
       "title": "New - StoreFront 2511",
       "version": "",
-      "summary": "New downloads are available for StoreFront",
+      "summary": "New downloads are available for Citrix StoreFront Local",
       "url": "http://www.citrix.com/downloads/storefront/product-software/storefront-2511.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -4477,7 +4491,7 @@
     },
     {
       "product": "Workspace App",
-      "count": 81
+      "count": 82
     },
     {
       "product": "Citrix DaaS",
@@ -95456,6 +95470,34 @@
           "published": "2026-12-16T10:00:00+00:00"
         },
         {
+          "title": "New - Virtual Channel SDKs",
+          "version": "",
+          "summary": "New downloads are available for Citrix Workspace app",
+          "url": "http://www.citrix.com/downloads/workspace-app/virtual-channel-sdks/virtual-channel-sdk.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Workspace App",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix Workspace App Updates",
+          "published": "2026-12-15T10:00:00+00:00"
+        },
+        {
+          "title": "New - Citrix Workspace app 2701 for Windows",
+          "version": "",
+          "summary": "New downloads are available for Citrix Workspace app",
+          "url": "http://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Workspace App",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix Workspace App Updates",
+          "published": "2026-12-15T10:00:00+00:00"
+        },
+        {
           "title": "New - Fast Connect API for Citrix Workspace app 2701 for Windows",
           "version": "",
           "summary": "New downloads are available for Citrix Workspace app",
@@ -95524,20 +95566,6 @@
           "cve": "",
           "source": "Microsoft FSLogix",
           "published": "2026-12-12T06:41:38+00:00"
-        },
-        {
-          "title": "New - Virtual Channel SDKs",
-          "version": "",
-          "summary": "New downloads are available for Citrix Workspace app",
-          "url": "http://www.citrix.com/downloads/workspace-app/virtual-channel-sdks/virtual-channel-sdk.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Workspace App",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix Workspace App Updates",
-          "published": "2026-12-11T23:30:00+00:00"
         },
         {
           "title": "New - Citrix Workspace app 2611 for ChromeOS",
@@ -96873,7 +96901,7 @@
           "title": "New - Citrix Workspace app 2610 for Windows",
           "version": "",
           "summary": "New downloads are available for Citrix Workspace app",
-          "url": "http://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest.html",
+          "url": "http://www.citrix.com/downloads/workspace-app/windows/workspace-app-for-windows-latest-2610.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "Workspace App",
@@ -97642,7 +97670,7 @@
         {
           "title": "New - StoreFront 2507 LTSR,Cumulative Update 2",
           "version": "",
-          "summary": "New downloads are available for StoreFront",
+          "summary": "New downloads are available for Citrix StoreFront Local",
           "url": "http://www.citrix.com/downloads/storefront/product-software/storefront-in-2507-ltsr-cu2.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -97656,7 +97684,7 @@
         {
           "title": "New - StoreFront 2607 LTSR",
           "version": "",
-          "summary": "New downloads are available for StoreFront",
+          "summary": "New downloads are available for Citrix StoreFront Local",
           "url": "http://www.citrix.com/downloads/storefront/product-software/storefront-2607.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -98496,7 +98524,7 @@
         {
           "title": "New - StoreFront 2402 LTSR,Cumulative Update 4",
           "version": "",
-          "summary": "New downloads are available for StoreFront",
+          "summary": "New downloads are available for Citrix StoreFront Local",
           "url": "http://www.citrix.com/downloads/storefront/product-software/storefront-2402-CU4.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -98664,7 +98692,7 @@
         {
           "title": "New - StoreFront 2603",
           "version": "",
-          "summary": "New downloads are available for StoreFront",
+          "summary": "New downloads are available for Citrix StoreFront Local",
           "url": "http://www.citrix.com/downloads/storefront/product-software/storefront-2603.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -99714,7 +99742,7 @@
         {
           "title": "New - StoreFront 2511",
           "version": "",
-          "summary": "New downloads are available for StoreFront",
+          "summary": "New downloads are available for Citrix StoreFront Local",
           "url": "http://www.citrix.com/downloads/storefront/product-software/storefront-2511.html",
           "category": "releases",
           "vendor": "Citrix",
