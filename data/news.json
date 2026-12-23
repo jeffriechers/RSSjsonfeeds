@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T09:09:06.779661+00:00",
+  "generated": "2026-12-23T09:24:13.045100+00:00",
   "article_count": 7260,
   "days_to_keep": 365,
   "latest_releases": [
@@ -1835,7 +1835,7 @@
       "cvss": "",
       "cve": "",
       "source": "Citrix DaaS Local",
-      "published": "2026-10-15T09:00:00+00:00"
+      "published": "2026-10-14T21:00:00+00:00"
     },
     {
       "title": "New - Download StickWizz",
@@ -97609,7 +97609,7 @@
           "cvss": "",
           "cve": "",
           "source": "Citrix DaaS Local",
-          "published": "2026-10-15T09:00:00+00:00"
+          "published": "2026-10-14T21:00:00+00:00"
         },
         {
           "title": "New - Download StickWizz",
