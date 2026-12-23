@@ -1,8 +1,22 @@
 {
-  "generated": "2026-12-23T13:54:09.106458+00:00",
-  "article_count": 7260,
+  "generated": "2026-12-23T14:09:13.874124+00:00",
+  "article_count": 7261,
   "days_to_keep": 365,
   "latest_releases": [
+    {
+      "title": "New - Download UniconOS 2612 Technical Preview",
+      "version": "",
+      "summary": "New downloads are available for Citrix UniconOS Download",
+      "url": "http://www.citrix.com/downloads/Elux-Download-Pages/EARDownloads/eLux-Software-Packages-2612.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "UniconOS",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix UniconOS",
+      "published": "2026-12-24T04:00:00+00:00"
+    },
     {
       "title": "New - Download UniconOS (eLux) Migration Tools",
       "version": "",
@@ -4680,12 +4694,12 @@
       "count": 58
     },
     {
-      "product": "Nutanix",
+      "product": "UniconOS",
       "count": 16
     },
     {
-      "product": "UniconOS",
-      "count": 15
+      "product": "Nutanix",
+      "count": 16
     },
     {
       "product": "VMWare",
@@ -95777,6 +95791,20 @@
     "releases": {
       "title": "Product Releases & Updates",
       "items": [
+        {
+          "title": "New - Download UniconOS 2612 Technical Preview",
+          "version": "",
+          "summary": "New downloads are available for Citrix UniconOS Download",
+          "url": "http://www.citrix.com/downloads/Elux-Download-Pages/EARDownloads/eLux-Software-Packages-2612.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "UniconOS",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix UniconOS",
+          "published": "2026-12-24T04:00:00+00:00"
+        },
         {
           "title": "New - Download UniconOS (eLux) Migration Tools",
           "version": "",
