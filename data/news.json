@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T13:49:58.057109+00:00",
-  "article_count": 7254,
+  "generated": "2026-12-23T13:51:54.090551+00:00",
+  "article_count": 7260,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -718,6 +718,20 @@
       "published": "2026-12-10T23:30:00+00:00"
     },
     {
+      "title": "winscp",
+      "version": "6.7.2",
+      "summary": "Open source free SFTP client, SCP client, FTPS client and FTP client",
+      "url": "https://community.chocolatey.org/packages/winscp/6.7.2",
+      "category": "releases",
+      "vendor": "Chocolatey",
+      "product": "winscp",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Chocolatey Packages",
+      "published": "2026-12-10T23:21:04+00:00"
+    },
+    {
       "title": "OneDrive Crash SQLITE_ERROR - Microsoft Q&A",
       "version": "",
       "summary": "Non-persistent OneDrive deployments require current FSLogix and a per-machine OneDrive installation. ^3^ This is particularly relevant because FSLogix 26.08 fixed an issue where OneDrive cloud-only placeholders could become corrupted during container mirror-back, producing sync errors or a sync-client crash loop. ^4^ That release note does not.",
@@ -772,6 +786,20 @@
       "cve": "",
       "source": "Citrix UniconOS",
       "published": "2026-12-10T04:00:00+00:00"
+    },
+    {
+      "title": "adobereader",
+      "version": "2026.3.22210",
+      "summary": "View, print, sign, and annotate PDF files.",
+      "url": "https://community.chocolatey.org/packages/adobereader/2026.3.22210",
+      "category": "releases",
+      "vendor": "Chocolatey",
+      "product": "adobereader",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Chocolatey Packages",
+      "published": "2026-12-09T17:12:41+00:00"
     },
     {
       "title": "New - Citrix Workspace App 2611 Technology Preview for macOS",
@@ -872,6 +900,20 @@
       "published": "2026-12-04T04:00:00+00:00"
     },
     {
+      "title": "microsoft-edge",
+      "version": "158.0.4370.61",
+      "summary": "Microsoft Edge browser, based on the Chromium open source browser.",
+      "url": "https://community.chocolatey.org/packages/microsoft-edge/158.0.4370.61",
+      "category": "releases",
+      "vendor": "Chocolatey",
+      "product": "microsoft-edge",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Chocolatey Packages",
+      "published": "2026-12-04T03:28:20+00:00"
+    },
+    {
       "title": "New - Citrix Virtual Desktop Assistant",
       "version": "",
       "summary": "New downloads are available for Tools and Utilities",
@@ -884,6 +926,48 @@
       "cve": "",
       "source": "Citrix Tools",
       "published": "2026-12-03T10:00:00+00:00"
+    },
+    {
+      "title": "GoogleChrome",
+      "version": "159.0.8154.59",
+      "summary": "",
+      "url": "https://community.chocolatey.org/packages/GoogleChrome/159.0.8154.59",
+      "category": "releases",
+      "vendor": "Chocolatey",
+      "product": "GoogleChrome",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Chocolatey Packages",
+      "published": "2026-12-03T05:13:46+00:00"
+    },
+    {
+      "title": "vscode",
+      "version": "1.149.0",
+      "summary": "Visual Studio Code",
+      "url": "https://community.chocolatey.org/packages/vscode/1.149.0",
+      "category": "releases",
+      "vendor": "Chocolatey",
+      "product": "vscode",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Chocolatey Packages",
+      "published": "2026-12-02T23:19:11+00:00"
+    },
+    {
+      "title": "Firefox",
+      "version": "161.0.1",
+      "summary": "Bringing together all kinds of awesomeness to make browsing better for you",
+      "url": "https://community.chocolatey.org/packages/Firefox/161.0.1",
+      "category": "releases",
+      "vendor": "Chocolatey",
+      "product": "Firefox",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Chocolatey Packages",
+      "published": "2026-12-02T23:12:00+00:00"
     },
     {
       "title": "New - Citrix CDF Control Tool",
@@ -4626,6 +4710,30 @@
     {
       "product": "Provisioning Services",
       "count": 7
+    },
+    {
+      "product": "winscp",
+      "count": 1
+    },
+    {
+      "product": "adobereader",
+      "count": 1
+    },
+    {
+      "product": "microsoft-edge",
+      "count": 1
+    },
+    {
+      "product": "GoogleChrome",
+      "count": 1
+    },
+    {
+      "product": "vscode",
+      "count": 1
+    },
+    {
+      "product": "Firefox",
+      "count": 1
     },
     {
       "product": "Secure Private Access",
@@ -96384,6 +96492,20 @@
           "published": "2026-12-10T23:30:00+00:00"
         },
         {
+          "title": "winscp",
+          "version": "6.7.2",
+          "summary": "Open source free SFTP client, SCP client, FTPS client and FTP client",
+          "url": "https://community.chocolatey.org/packages/winscp/6.7.2",
+          "category": "releases",
+          "vendor": "Chocolatey",
+          "product": "winscp",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Chocolatey Packages",
+          "published": "2026-12-10T23:21:04+00:00"
+        },
+        {
           "title": "OneDrive Crash SQLITE_ERROR - Microsoft Q&A",
           "version": "",
           "summary": "Non-persistent OneDrive deployments require current FSLogix and a per-machine OneDrive installation. ^3^ This is particularly relevant because FSLogix 26.08 fixed an issue where OneDrive cloud-only placeholders could become corrupted during container mirror-back, producing sync errors or a sync-client crash loop. ^4^ That release note does not.",
@@ -96438,6 +96560,20 @@
           "cve": "",
           "source": "Citrix UniconOS",
           "published": "2026-12-10T04:00:00+00:00"
+        },
+        {
+          "title": "adobereader",
+          "version": "2026.3.22210",
+          "summary": "View, print, sign, and annotate PDF files.",
+          "url": "https://community.chocolatey.org/packages/adobereader/2026.3.22210",
+          "category": "releases",
+          "vendor": "Chocolatey",
+          "product": "adobereader",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Chocolatey Packages",
+          "published": "2026-12-09T17:12:41+00:00"
         },
         {
           "title": "New - Citrix Workspace App 2611 Technology Preview for macOS",
@@ -96538,6 +96674,20 @@
           "published": "2026-12-04T04:00:00+00:00"
         },
         {
+          "title": "microsoft-edge",
+          "version": "158.0.4370.61",
+          "summary": "Microsoft Edge browser, based on the Chromium open source browser.",
+          "url": "https://community.chocolatey.org/packages/microsoft-edge/158.0.4370.61",
+          "category": "releases",
+          "vendor": "Chocolatey",
+          "product": "microsoft-edge",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Chocolatey Packages",
+          "published": "2026-12-04T03:28:20+00:00"
+        },
+        {
           "title": "New - Citrix Virtual Desktop Assistant",
           "version": "",
           "summary": "New downloads are available for Tools and Utilities",
@@ -96550,6 +96700,48 @@
           "cve": "",
           "source": "Citrix Tools",
           "published": "2026-12-03T10:00:00+00:00"
+        },
+        {
+          "title": "GoogleChrome",
+          "version": "159.0.8154.59",
+          "summary": "",
+          "url": "https://community.chocolatey.org/packages/GoogleChrome/159.0.8154.59",
+          "category": "releases",
+          "vendor": "Chocolatey",
+          "product": "GoogleChrome",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Chocolatey Packages",
+          "published": "2026-12-03T05:13:46+00:00"
+        },
+        {
+          "title": "vscode",
+          "version": "1.149.0",
+          "summary": "Visual Studio Code",
+          "url": "https://community.chocolatey.org/packages/vscode/1.149.0",
+          "category": "releases",
+          "vendor": "Chocolatey",
+          "product": "vscode",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Chocolatey Packages",
+          "published": "2026-12-02T23:19:11+00:00"
+        },
+        {
+          "title": "Firefox",
+          "version": "161.0.1",
+          "summary": "Bringing together all kinds of awesomeness to make browsing better for you",
+          "url": "https://community.chocolatey.org/packages/Firefox/161.0.1",
+          "category": "releases",
+          "vendor": "Chocolatey",
+          "product": "Firefox",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Chocolatey Packages",
+          "published": "2026-12-02T23:12:00+00:00"
         },
         {
           "title": "New - Citrix CDF Control Tool",
