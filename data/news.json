@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T22:09:10.870032+00:00",
-  "article_count": 7261,
+  "generated": "2026-12-23T22:24:10.154110+00:00",
+  "article_count": 7262,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -4758,6 +4758,20 @@
     "security": {
       "title": "Security Advisories",
       "items": [
+        {
+          "title": "ADV260003 SMB AES-GMAC Signing Nonce Reuse (CVE-2026-126983)",
+          "version": "",
+          "summary": "Microsoft is aware of [CVE-2026-126983](https://www.cve.org/CVERecord?id=CVE-2026-126983), a nonce reuse weakness in SMB 3.1.1 that impacts many SMB implementations including Windows. \n\nAn attacker who can intercept a victim's SMB traffic, on a session that negotiated the AES-GMAC signing algorithm, could forge validly signed SMB requests and responses for that session. The attacker could then read, modify or delete any files the signed-in user can access. No account on the server is required. Systems that do not negotiate AES-GMAC signing are not exposed to this issue.\n\nMicrosoft is developing a security update. Until it is released, administrators can apply one of the three mitigations described in this advisory: enforce SMB encryption, remove AES-GMAC from the signing algorithm order, or disable SMB Multichannel. Each mitigation trades some performance or functionality for protection, so customers should choose the option that fits their environment, with particular care for systems using SMB over RDMA.\n\n### Vulnerability details\n\nAES-GMAC is a counter-mode authentication scheme: its security depends on never using the same nonce twice with the same key. In SMB 3.1.1, the GMAC signing nonce is built from the SMB message ID. Message IDs are unique on a single connection, but they start again when a session is bound to a new connection, and the binding exchange remains on the existing session's signing key. \n\nAn attacker in a position to intercept SMB traffic (a man-in-the-middle position) can capture two signatures that share a key and nonce. Nonce reuse in GMAC can reveal the authentication subkey, after which the attacker can produce valid signatures. Forged requests are processed as the signed-in user, so the attacker could read files that user can read and modify or delete files that user can change.\n\nExploitation requires that the attacker already be able to intercept the victim's traffic and that the session negotiated AES-GMAC signing. No account on the server is required. SMB encryption, where enforced, protects traffic against this forgery.\n\n**Third-party SMB implementations.** Customers in mixed environments should note that the same flaw may impact other third-party implementations, including on other platforms. Contact the vendor of any non-Microsoft SMB server or client for guidance.\n\n### Mitigations\n\nBefore Microsoft releases the complete fix, administrators can reduce exposure using the following mitigations. These are workarounds that eliminate the vulnerable code path at the cost of reduced performance or functionality. \n\n**Important for SMB over RDMA.** A pre-existing issue in RDMA payload signing causes a system bugcheck (Bug Check 0x27: RDR_FILE_SYSTEM) when a signing algorithm other than AES-GMAC is used. Microsoft will release a fix for this issue, but in the meantime systems using SMB over RDMA should use only Option 1 (Enforce SMB encryption).\n\n| Option | What it does | Takes effect | Main trade-off | Suitable for SMB over RDMA |\n|----|----|----|----|----|\n| 1. Enforce SMB encryption | Protects encrypted traffic against forged signatures | Immediately; reboot recommended | Clients without SMB 3.0 or later cannot connect | Yes |\n| 2. Remove AES-GMAC from the signing algorithm order | Negotiates AES-CMAC instead of AES-GMAC | After reboot  | Reduced signing throughput | No |\n| 3. Disable SMB Multichannel | Prevents session binding entirely | Immediately; reboot recommended  |Significant performance loss in multi-NIC and RDMA environments; disables SMB Direct | No |\n\n### Option 1: Enforce SMB encryption\n\nRequiring SMB encryption protects encrypted traffic against forged SMB signatures. This is the only mitigation supported on systems that use SMB over RDMA.\n\nSMB server (require encryption for all shares):\n\n* Registry: set \n         `HKLM\\SYSTEM\\CurrentControlSet\\Services\\LanmanServer\\Parameters\\EncryptData (DWORD)` \n    to 1\n\n```\nSet-SmbServerConfiguration -EncryptData $true -Force\nreg add \"HKLM\\SYSTEM\\CurrentControlSet\\Services\\LanmanServer\\Parameters\" /v EncryptData /t REG_DWORD /d 1 /f\n```\n\nSMB client (reject unencrypted connections):\n\n* Registry: set \n        `HKLM\\SYSTEM\\CurrentControlSet\\Services\\LanmanWorkstation\\Parameters\\RequireEncryption (DWORD)`\n    to 1\n\n```\nSet-SmbClientConfiguration -RequireEncryption $true -Force\nreg add \"HKLM\\SYSTEM\\CurrentControlSet\\Services\\LanmanWorkstation\\Parameters\" /v RequireEncryption /t REG_DWORD /d 1 /f\n```\n\nThe change takes effect immediately; however, a reboot is recommended to protect sessions established before the change. Pre-existing sessions can be listed on the SMB server with Get-SmbSession.\n\n**Impact**: Enforcing encryption requires SMB 3.0 or later on both sides. Legacy SMB1 or SMB 2.x clients that do not support encryption will be unable to connect to encrypted shares. For more detail, see SMB security enhancements on Microsoft Learn: [SMB security enhancements](https://learn.microsoft.com/en-us/windows-server/storage/file-server/smb-security).\n\n### Option 2: Remove AES-GMAC from the signing algorithm order\n\nRemoving AES-GMAC from the signing algorithm negotiation order prevents it from being selected during SMB2 NEGOTIATE. When GMAC is not negotiated, the connection uses AES-CMAC (the next preferred algorithm), which is not vulnerable to nonce reuse because it is a PRF-based MAC.\n\nConfigure this through Group Policy or the equivalent registry value:\n\n* Client policy path: HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\LanmanWorkstation\n* Server policy path: HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\LanmanServer\n* Value: SigningAlgorithmOrder (REG_MULTI_SZ)\n* Data: AES_CMAC and HMAC_SHA_256, one per line (AES_GMAC omitted)\n\nPowerShell, SMB client:\n\n```\n[Microsoft.Win32.Registry]::SetValue(\n    'HKEY_LOCAL_MACHINE\\SOFTWARE\\Policies\\Microsoft\\Windows\\LanmanWorkstation',\n    'SigningAlgorithmOrder',\n    [string[]]@('AES_CMAC', 'HMAC_SHA_256'),\n    [Microsoft.Win32.RegistryValueKind]::MultiString)\n```\n\nPowerShell, SMB server:\n\n```\n[Microsoft.Win32.Registry]::SetValue(\n    'HKEY_LOCAL_MACHINE\\SOFTWARE\\Policies\\Microsoft\\Windows\\LanmanServer',\n    'SigningAlgorithmOrder',\n    [string[]]@('AES_CMAC', 'HMAC_SHA_256'),\n    [Microsoft.Win32.RegistryValueKind]::MultiString)\n```\n\nCommand prompt, SMB client:\n\n``` \nreg.exe add \n\"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\LanmanWorkstation\" /v SigningAlgorithmOrder /t REG_MULTI_SZ /d \"AES_CMAC\\0HMAC_SHA_256\" /f\n```\n\nCommand prompt, SMB server:\n\n```\nreg.exe add \n\"HKLM\\SOFTWARE\\Policies\\Microsoft\\Windows\\LanmanServer\" /v SigningAlgorithmOrder /t REG_MULTI_SZ /d \"AES_CMAC\\0HMAC_SHA_256\" /f\n```\n\nA reboot is required for the change to take effect.\n\n**Impact**: The performance impact is limited to signing throughput. AES-CMAC is slower than AES-GMAC for large payloads, but for typical SMB workloads the difference is modest. Do not apply this option to systems using SMB over RDMA (see the note above).\n\n### Option 3: Disable SMB Multichannel\n\nDisabling Multichannel prevents session binding entirely, which eliminates the session-binding nonce reuse path.\n\nSMB client (redirector):\n\n* Registry:\n         `set HKLM\\SYSTEM\\CurrentControlSet\\Services\\LanmanWorkstation\\Parameters\\DisableMultiChannel (DWORD)`\n   \tto 1\n\n```\nSet-SmbClientConfiguration -EnableMultichannel $false -Force\nreg add \"HKLM\\SYSTEM\\CurrentControlSet\\Services\\LanmanWorkstation\\Parameters\" /v DisableMultiChannel /t REG_DWORD /d 1 /f\n```\n\nSMB server:\n\n*\tRegistry: \n        `set HKLM\\SYSTEM\\CurrentControlSet\\Services\\LanmanServer\\Parameters\\DisableMultiChannel (DWORD)`\n    to 1\n\n```\n\tSet-SmbServerConfiguration -EnableMultichannel $false -Force \n  reg add \n\t\"HKLM\\SYSTEM\\CurrentControlSet\\Services\\LanmanServer\\Parameters\" /v DisableMultiChannel /t REG_DWORD /d 1 /f \n```\t\n\nThe change takes effect immediately; however, a reboot is recommended to protect sessions established before the change. Pre-existing sessions can be listed on the SMB server with the PowerShell command Get-SmbSession.\n\n**Impact**: This mitigation significantly reduces performance in multi-NIC and RDMA environments, because SMB is limited to a single TCP connection per session. It also disables SMB Direct, since RDMA requires Multichannel to function.\n\n### Recommended actions\n\n1. Identify systems that negotiate AES-GMAC signing, and separately identify systems that use SMB over RDMA. ([Verify SMB Signing status](https://learn.microsoft.com/en-us/windows-server/storage/file-server/smb-signing?source=recommendations&amp;tabs=group-policy#verify-smb-signing-status), [Review RDMA capable network interfaces](https://learn.microsoft.com/en-us/powershell/module/smbshare/get-smbservernetworkinterface?view=windowsserver2025-ps), [Review where SMB Multichannel is enabled](https://learn.microsoft.com/en-us/windows-server/storage/storage-spaces/manage-smb-multichannel)) \n2. For systems using SMB over RDMA, apply Option 1 only.\n3. For other systems, apply Option 1 , or Option 2  as per the requirements of the deployment.\n4. Restrict SMB traffic (TCP 445) to trusted network segments to make interception harder. This reduces exposure but does not eliminate the vulnerability.\n5. Install the Microsoft security update when it is released, then review whether each mitigation should remain in place.\n\n### Frequently asked questions\n\n**What might an attacker use this vulnerability to do?** \n\nAn attacker who can intercept SMB traffic for a session that negotiated AES-GMAC signing could forge signed SMB messages for that session. The attacker could then read, modify or delete files that the signed-in user can access.\n\n**Does the attacker need credentials?**  \n\nNo. The attacker needs a network position that allows interception of the victim's SMB traffic, but does not need an account on the server.\n\n**Am I protected if SMB encryption is enabled?**\n\nTraffic protected by enforced SMB encryption is protected against this forgery. Option 1 describes how to require encryption on servers and clients.\n\n**Do the mitigations need to be applied to both clients and servers?**\n\nOptions 1 and 2 have separate client and server settings.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/ADV260003",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2026-126983",
+          "source": "Microsoft CVE",
+          "published": "2026-12-23T21:00:00+00:00"
+        },
         {
           "title": "Chromium CVE-2026-141751: Use after free in Writing Assistance in Google Chrome",
           "version": "",
@@ -88339,6 +88353,20 @@
           "published": "2026-09-30T19:00:00+00:00"
         },
         {
+          "title": "CVE-2026-70125 Microsoft Office Outlook Remote Code Execution Vulnerability",
+          "version": "",
+          "summary": "CWE added. Informational change only.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70125",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2026-70125",
+          "source": "Microsoft CVE",
+          "published": "2026-09-30T19:00:00+00:00"
+        },
+        {
           "title": "CVE-2026-69451 Windows Management Instrumentation Elevation of Privilege Vulnerability",
           "version": "",
           "summary": "Updated an acknowledgement. This is an informational change only.",
@@ -90579,6 +90607,76 @@
           "published": "2026-09-25T14:21:44+00:00"
         },
         {
+          "title": "Chromium CVE-2026-87612: Type confusion in V8",
+          "version": "",
+          "summary": "Information published.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87612",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2026-87612",
+          "source": "Microsoft CVE",
+          "published": "2026-09-25T13:45:31+00:00"
+        },
+        {
+          "title": "Chromium CVE-2026-87489: Memory corruption in V8",
+          "version": "",
+          "summary": "Information published.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87489",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2026-87489",
+          "source": "Microsoft CVE",
+          "published": "2026-09-25T13:45:03+00:00"
+        },
+        {
+          "title": "Chromium CVE-2026-87536: Use after free in V8",
+          "version": "",
+          "summary": "Information published.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87536",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2026-87536",
+          "source": "Microsoft CVE",
+          "published": "2026-09-25T13:44:45+00:00"
+        },
+        {
+          "title": "Chromium CVE-2026-87625: Use after free in V8",
+          "version": "",
+          "summary": "Information published.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87625",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2026-87625",
+          "source": "Microsoft CVE",
+          "published": "2026-09-25T13:44:32+00:00"
+        },
+        {
+          "title": "Chromium CVE-2026-87601: Race condition in V8",
+          "version": "",
+          "summary": "Information published.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87601",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2026-87601",
+          "source": "Microsoft CVE",
+          "published": "2026-09-25T13:44:22+00:00"
+        },
+        {
           "title": "CVE-2026-69409 Microsoft Office SharePoint Information Disclosure Vulnerability",
           "version": "",
           "summary": "Updated an acknowledgement. This is an informational change only.",
@@ -90803,20 +90901,6 @@
           "published": "2026-09-24T19:00:00+00:00"
         },
         {
-          "title": "CVE-2026-70125 Microsoft Outlook Remote Code Execution Vulnerability",
-          "version": "",
-          "summary": "Information published. This CVE was addressed by updates that were released in September 2026, but the CVE was inadvertently omitted from the September 2026 Security Updates. This is an informational change only. Customers who have already installed the September 2026 updates do not need to take any further action.",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70125",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-70125",
-          "source": "Microsoft CVE",
-          "published": "2026-09-23T19:00:00+00:00"
-        },
-        {
           "title": "Chromium CVE-2026-87564: Type confusion in V8",
           "version": "",
           "summary": "Information published.",
@@ -90828,7 +90912,7 @@
           "cvss": "",
           "cve": "CVE-2026-87564",
           "source": "Microsoft CVE",
-          "published": "2026-09-23T14:54:18+00:00"
+          "published": "2026-09-24T13:44:17+00:00"
         },
         {
           "title": "Chromium CVE-2026-87587: Use after free in V8",
@@ -90842,77 +90926,7 @@
           "cvss": "",
           "cve": "CVE-2026-87587",
           "source": "Microsoft CVE",
-          "published": "2026-09-23T14:53:48+00:00"
-        },
-        {
-          "title": "Chromium CVE-2026-87612: Type confusion in V8",
-          "version": "",
-          "summary": "Information published.",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87612",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-87612",
-          "source": "Microsoft CVE",
-          "published": "2026-09-23T13:43:38+00:00"
-        },
-        {
-          "title": "Chromium CVE-2026-87489: Memory corruption in V8",
-          "version": "",
-          "summary": "Information published.",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87489",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-87489",
-          "source": "Microsoft CVE",
-          "published": "2026-09-23T13:43:17+00:00"
-        },
-        {
-          "title": "Chromium CVE-2026-87536: Use after free in V8",
-          "version": "",
-          "summary": "Information published.",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87536",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-87536",
-          "source": "Microsoft CVE",
-          "published": "2026-09-23T13:42:58+00:00"
-        },
-        {
-          "title": "Chromium CVE-2026-87625: Use after free in V8",
-          "version": "",
-          "summary": "Information published.",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87625",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-87625",
-          "source": "Microsoft CVE",
-          "published": "2026-09-23T13:42:46+00:00"
-        },
-        {
-          "title": "Chromium CVE-2026-87601: Race condition in V8",
-          "version": "",
-          "summary": "Information published.",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87601",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-87601",
-          "source": "Microsoft CVE",
-          "published": "2026-09-23T13:42:35+00:00"
+          "published": "2026-09-24T13:43:38+00:00"
         },
         {
           "title": "CVE-2026-57099 ASP.NET Core Denial of Service Vulnerability",
