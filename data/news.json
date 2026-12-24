@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-24T09:57:19.576776+00:00",
-  "article_count": 7262,
+  "generated": "2026-12-24T10:12:20.552749+00:00",
+  "article_count": 7261,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -4664,20 +4664,6 @@
       "cve": "",
       "source": "Citrix Workspace App Updates",
       "published": "2025-12-24T23:30:00+00:00"
-    },
-    {
-      "title": "New - Citrix Provisioning 2511",
-      "version": "",
-      "summary": "New downloads are available for Citrix Provisioning",
-      "url": "http://www.citrix.com/downloads/provisioning-services/product-software/citrix-provisioning-2511.html",
-      "category": "releases",
-      "vendor": "Citrix",
-      "product": "Provisioning Services",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Citrix PVS",
-      "published": "2025-12-24T10:00:00+00:00"
     }
   ],
   "release_activity": [
@@ -4723,7 +4709,7 @@
     },
     {
       "product": "Provisioning Services",
-      "count": 7
+      "count": 6
     },
     {
       "product": "winscp",
@@ -100466,20 +100452,6 @@
           "cve": "",
           "source": "Citrix Workspace App Updates",
           "published": "2025-12-24T23:30:00+00:00"
-        },
-        {
-          "title": "New - Citrix Provisioning 2511",
-          "version": "",
-          "summary": "New downloads are available for Citrix Provisioning",
-          "url": "http://www.citrix.com/downloads/provisioning-services/product-software/citrix-provisioning-2511.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Provisioning Services",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix PVS",
-          "published": "2025-12-24T10:00:00+00:00"
         }
       ]
     },
