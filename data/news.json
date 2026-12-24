@@ -1,13 +1,55 @@
 {
-  "generated": "2026-12-24T21:24:11.417530+00:00",
-  "article_count": 7264,
+  "generated": "2026-12-24T21:39:15.992925+00:00",
+  "article_count": 7267,
   "days_to_keep": 365,
   "latest_releases": [
     {
+      "title": "New - Citrix Virtual Delivery Agent for macOS 2611",
+      "version": "",
+      "summary": "New downloads are available for Citrix DaaS Local",
+      "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/mac-vda-26071.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "Citrix DaaS",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix DaaS Local",
+      "published": "2026-12-24T21:00:00+00:00"
+    },
+    {
       "title": "New - Citrix DaaS Local 2611 CR, All Editions",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-daas-local-alleditions-2611.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "Citrix DaaS",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix DaaS Local",
+      "published": "2026-12-24T10:00:00+00:00"
+    },
+    {
+      "title": "New - Linux Virtual Delivery Agent 2611",
+      "version": "",
+      "summary": "New downloads are available for Citrix DaaS Local",
+      "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/linux-vda-2611.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "Citrix DaaS",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix DaaS Local",
+      "published": "2026-12-24T10:00:00+00:00"
+    },
+    {
+      "title": "New - Workspace Environment Management 2611",
+      "version": "",
+      "summary": "New downloads are available for Citrix DaaS Local",
+      "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/workspace-environment-management-2611.html",
       "category": "releases",
       "vendor": "Citrix",
       "product": "Citrix DaaS",
@@ -174,7 +216,7 @@
     {
       "title": "New - Linux Virtual Delivery Agent 2607 LTSR, Cumulative Update 1",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/linux-vda-2607-ltsr-cu1.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -188,7 +230,7 @@
     {
       "title": "New - Citrix Virtual Apps and Desktops 7 2607 LTSR, Cumulative Update 1",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2607ltsr-cu1.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -202,7 +244,7 @@
     {
       "title": "New - Citrix Virtual Apps and Desktops 7 2607 LTSR, Cumulative Update 1 – All Editions",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2607ltsr-cu1-all-editions.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -1868,7 +1910,7 @@
     {
       "title": "New - Citrix DaaS MCP Server Local - Tech Preview",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/citrix-daas-mcp-local.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -1882,7 +1924,7 @@
     {
       "title": "New - Session Recording 2609",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/session-recording-2609.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -2204,7 +2246,7 @@
     {
       "title": "New - Citrix Virtual Delivery Agent for macOS 2607",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/mac-vda-2607.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -2232,7 +2274,7 @@
     {
       "title": "New - Linux Virtual Delivery Agent 2607",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/linux-vda-2607.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -2260,7 +2302,7 @@
     {
       "title": "New - Session Recording Agent for Endpoint Devices 2607",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/session-recording-agent-for-endpoint-devices-2607.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -2372,7 +2414,7 @@
     {
       "title": "New - Citrix Infra Monitor",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/Citrix-Infra-Monitor.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -2512,7 +2554,7 @@
     {
       "title": "New - Citrix Probe Agent 2607",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/app-probe-agent.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -2526,7 +2568,7 @@
     {
       "title": "New - Workspace Environment Management 2607",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/workspace-environment-management-2607.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -2540,7 +2582,7 @@
     {
       "title": "New - Citrix Virtual Apps and Desktops 7 2507 LTSR, Cumulative Update 2 – All Editions",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2507ltsr-cu2-all-editions.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -2554,7 +2596,7 @@
     {
       "title": "New - Linux Virtual Delivery Agent 2507 LTSR, Cumulative Update 2",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/linux-vda-2507-ltsr-cu2.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -2568,7 +2610,7 @@
     {
       "title": "New - Citrix Virtual Apps and Desktops 7 2507 LTSR, Cumulative Update 2",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2507ltsr-cu2.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -2582,7 +2624,7 @@
     {
       "title": "New - Citrix Virtual Apps and Desktops 7 2607 LTSR, All Editions",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-alleditions-2607.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -2694,7 +2736,7 @@
     {
       "title": "New - Citrix Virtual Apps and Desktops 7 2402 LTSR CU4 Update 1",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2402-CU4-Update1.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -2708,7 +2750,7 @@
     {
       "title": "New - Citrix Virtual Apps and Desktops 7 2203 LTSR CU7 Update 4",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2203-CU7-Update4.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -3212,7 +3254,7 @@
     {
       "title": "New - Session Recording Agent for Endpoint Devices 2603",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/session-recording-agent-for-endpoint-devices-2603.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -3366,7 +3408,7 @@
     {
       "title": "New - Citrix Virtual Apps and Desktops 7 2402 LTSR, Cumulative Update 4 – All Editions",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2402ltsr-cu4-all-editions.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -3380,7 +3422,7 @@
     {
       "title": "New - Citrix Virtual Apps and Desktops 7 2402 LTSR, Cumulative Update 4 – Premium Edition Components",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/edition-software/premium-2402-ltsr-cu4.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -3394,7 +3436,7 @@
     {
       "title": "New - Citrix Virtual Apps and Desktops 7 2402 LTSR, Cumulative Update 4 – Advanced Edition Components",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/edition-software/advanced-2402-ltsr-cu4.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -3408,7 +3450,7 @@
     {
       "title": "New - Citrix Virtual Desktops 7 2402 LTSR, Cumulative Update 4 – Standard Edition Components",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/edition-software/vdi-2402-ltsr-cu4.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -3422,7 +3464,7 @@
     {
       "title": "New - Citrix Virtual Apps and Desktops 7 2402 LTSR, Cumulative Update 4",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2402ltsr-cu4.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -3436,7 +3478,7 @@
     {
       "title": "New - Linux Virtual Delivery Agent 2402 LTSR, Cumulative Update 4",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/linux-vda-2402-ltsr-cu4.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -3506,7 +3548,7 @@
     {
       "title": "New - Session Recording Media Task Service 2603",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/session-recording-task-service-2603.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -3534,7 +3576,7 @@
     {
       "title": "New - Linux Virtual Delivery Agent 2603",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/linux-vda-2603.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -3548,7 +3590,7 @@
     {
       "title": "New - Citrix Virtual Delivery Agent for macOS 2603",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/mac-vda-2603.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -3576,7 +3618,7 @@
     {
       "title": "New - Citrix Virtual Apps and Desktops 7 2603, All Editions",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-alleditions-2603.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -3590,7 +3632,7 @@
     {
       "title": "New - Citrix Probe Agent 2603",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/app-probe-agent-2603.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -3604,7 +3646,7 @@
     {
       "title": "New - Workspace Environment Management 2603",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/workspace-environment-management-2603.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -3646,7 +3688,7 @@
     {
       "title": "New - Citrix Virtual Apps and Desktops 7 2507 LTSR CU1 Update 3",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2507-CU1-Update3.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -3660,7 +3702,7 @@
     {
       "title": "New - Citrix Virtual Apps and Desktops 7 2203 LTSR CU7 Update 2",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2203-CU7-Update2.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -3674,7 +3716,7 @@
     {
       "title": "New - Citrix Virtual Apps and Desktops 7 2402 LTSR CU3 Update 2",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2402-CU3-Update2.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -3688,7 +3730,7 @@
     {
       "title": "New - Citrix Virtual Apps and Desktops 7 2507 LTSR CU1 Update 4",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2507-CU1-Update4.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -3702,7 +3744,7 @@
     {
       "title": "New - Citrix Virtual Apps and Desktops 7 2203 LTSR CU7 Update 3",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2203-CU7-Update3.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -3716,7 +3758,7 @@
     {
       "title": "New - Citrix Virtual Apps and Desktops 7 2507 LTSR Update 2",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2507-Update2.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -3730,7 +3772,7 @@
     {
       "title": "New - Citrix Virtual Apps and Desktops 7 2511 Update 3",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2511-Update3.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -3772,7 +3814,7 @@
     {
       "title": "New - Citrix Virtual Apps and Desktops 7 2507 LTSR Update 1",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2507-Update1.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -3786,7 +3828,7 @@
     {
       "title": "New - Citrix Virtual Apps and Desktops 7 2511 Update 2",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2511-Update2.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -3800,7 +3842,7 @@
     {
       "title": "New - Citrix Virtual Apps and Desktops 7 2507 LTSR CU1 Update 2",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2507-CU1-Update2.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -3814,7 +3856,7 @@
     {
       "title": "New - Citrix Virtual Apps and Desktops 7 2203 LTSR CU7 Update 1",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2203-CU7-Update1.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -3828,7 +3870,7 @@
     {
       "title": "New - Citrix Virtual Apps and Desktops 7 2203 LTSR On Demand Updates",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2203ltsr-On-Demand-Updates.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -3842,7 +3884,7 @@
     {
       "title": "New - Citrix Virtual Apps and Desktops 7 2402 LTSR CU3 Update 1",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2402-CU3-Update1.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -4248,7 +4290,7 @@
     {
       "title": "New - Session Recording 2511.1",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/session-recording-2511.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -4262,7 +4304,7 @@
     {
       "title": "New - Session Recording Media Task Service 2511",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/session-recording-task-service-2511.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -4332,7 +4374,7 @@
     {
       "title": "New - Citrix Virtual Apps and Desktops 7 2511 Update 1",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2511-Update1.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -4346,7 +4388,7 @@
     {
       "title": "New - Citrix Virtual Apps and Desktops 7 2511 On Demand Updates",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2511-On-Demand-Updates.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -4360,7 +4402,7 @@
     {
       "title": "New - Citrix Virtual Apps and Desktops 7 2507 LTSR CU1 Update 1",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2507-CU1-Update1.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -4374,7 +4416,7 @@
     {
       "title": "New - Citrix Virtual Apps and Desktops 7 2507 LTSR On Demand Updates",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2507ltsr-On-Demand-Updates.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -4388,7 +4430,7 @@
     {
       "title": "New - Session Recording 2509",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/session-recording-2509.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -4570,7 +4612,7 @@
     {
       "title": "New - Citrix Probe Agent 2511",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/app-probe-agent-2511.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -4584,7 +4626,7 @@
     {
       "title": "New - Citrix Virtual Delivery Agent for macOS 2511",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/mac-vda-2511.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -4598,7 +4640,7 @@
     {
       "title": "New - Citrix Virtual Apps and Desktops 7 2511, All Editions",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-alleditions-2511.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -4612,7 +4654,7 @@
     {
       "title": "New - Citrix Virtual Apps and Desktops 7 2511, Premium Edition Components",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/edition-software/premium-2511.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -4626,7 +4668,7 @@
     {
       "title": "New - Citrix Virtual Desktops 7 2511, Standard Edition Components",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/edition-software/cvd-standard-2511.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -4640,7 +4682,7 @@
     {
       "title": "New - Citrix Virtual Apps and Desktops 7 2511, Advanced Edition Components",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/edition-software/advanced-2511.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -4654,7 +4696,7 @@
     {
       "title": "New - Linux Virtual Delivery Agent 2511",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/linux-vda-2511.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -4682,7 +4724,7 @@
     {
       "title": "New - Workspace Environment Management 2511",
       "version": "",
-      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/workspace-environment-management-2511.html",
       "category": "releases",
       "vendor": "Citrix",
@@ -4719,7 +4761,7 @@
     },
     {
       "product": "Citrix DaaS",
-      "count": 59
+      "count": 62
     },
     {
       "product": "UniconOS",
@@ -95834,10 +95876,52 @@
       "title": "Product Releases & Updates",
       "items": [
         {
+          "title": "New - Citrix Virtual Delivery Agent for macOS 2611",
+          "version": "",
+          "summary": "New downloads are available for Citrix DaaS Local",
+          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/mac-vda-26071.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Citrix DaaS",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix DaaS Local",
+          "published": "2026-12-24T21:00:00+00:00"
+        },
+        {
           "title": "New - Citrix DaaS Local 2611 CR, All Editions",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-daas-local-alleditions-2611.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Citrix DaaS",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix DaaS Local",
+          "published": "2026-12-24T10:00:00+00:00"
+        },
+        {
+          "title": "New - Linux Virtual Delivery Agent 2611",
+          "version": "",
+          "summary": "New downloads are available for Citrix DaaS Local",
+          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/linux-vda-2611.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Citrix DaaS",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix DaaS Local",
+          "published": "2026-12-24T10:00:00+00:00"
+        },
+        {
+          "title": "New - Workspace Environment Management 2611",
+          "version": "",
+          "summary": "New downloads are available for Citrix DaaS Local",
+          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/workspace-environment-management-2611.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "Citrix DaaS",
@@ -96004,7 +96088,7 @@
         {
           "title": "New - Linux Virtual Delivery Agent 2607 LTSR, Cumulative Update 1",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/linux-vda-2607-ltsr-cu1.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -96018,7 +96102,7 @@
         {
           "title": "New - Citrix Virtual Apps and Desktops 7 2607 LTSR, Cumulative Update 1",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2607ltsr-cu1.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -96032,7 +96116,7 @@
         {
           "title": "New - Citrix Virtual Apps and Desktops 7 2607 LTSR, Cumulative Update 1 – All Editions",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2607ltsr-cu1-all-editions.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -97698,7 +97782,7 @@
         {
           "title": "New - Citrix DaaS MCP Server Local - Tech Preview",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/citrix-daas-mcp-local.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -97712,7 +97796,7 @@
         {
           "title": "New - Session Recording 2609",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/session-recording-2609.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -98034,7 +98118,7 @@
         {
           "title": "New - Citrix Virtual Delivery Agent for macOS 2607",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/mac-vda-2607.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -98062,7 +98146,7 @@
         {
           "title": "New - Linux Virtual Delivery Agent 2607",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/linux-vda-2607.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -98090,7 +98174,7 @@
         {
           "title": "New - Session Recording Agent for Endpoint Devices 2607",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/session-recording-agent-for-endpoint-devices-2607.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -98202,7 +98286,7 @@
         {
           "title": "New - Citrix Infra Monitor",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/Citrix-Infra-Monitor.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -98342,7 +98426,7 @@
         {
           "title": "New - Citrix Probe Agent 2607",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/app-probe-agent.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -98356,7 +98440,7 @@
         {
           "title": "New - Workspace Environment Management 2607",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/workspace-environment-management-2607.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -98370,7 +98454,7 @@
         {
           "title": "New - Citrix Virtual Apps and Desktops 7 2507 LTSR, Cumulative Update 2 – All Editions",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2507ltsr-cu2-all-editions.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -98384,7 +98468,7 @@
         {
           "title": "New - Linux Virtual Delivery Agent 2507 LTSR, Cumulative Update 2",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/linux-vda-2507-ltsr-cu2.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -98398,7 +98482,7 @@
         {
           "title": "New - Citrix Virtual Apps and Desktops 7 2507 LTSR, Cumulative Update 2",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2507ltsr-cu2.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -98412,7 +98496,7 @@
         {
           "title": "New - Citrix Virtual Apps and Desktops 7 2607 LTSR, All Editions",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-alleditions-2607.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -98524,7 +98608,7 @@
         {
           "title": "New - Citrix Virtual Apps and Desktops 7 2402 LTSR CU4 Update 1",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2402-CU4-Update1.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -98538,7 +98622,7 @@
         {
           "title": "New - Citrix Virtual Apps and Desktops 7 2203 LTSR CU7 Update 4",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2203-CU7-Update4.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -99042,7 +99126,7 @@
         {
           "title": "New - Session Recording Agent for Endpoint Devices 2603",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/session-recording-agent-for-endpoint-devices-2603.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -99196,7 +99280,7 @@
         {
           "title": "New - Citrix Virtual Apps and Desktops 7 2402 LTSR, Cumulative Update 4 – All Editions",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2402ltsr-cu4-all-editions.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -99210,7 +99294,7 @@
         {
           "title": "New - Citrix Virtual Apps and Desktops 7 2402 LTSR, Cumulative Update 4 – Premium Edition Components",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/edition-software/premium-2402-ltsr-cu4.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -99224,7 +99308,7 @@
         {
           "title": "New - Citrix Virtual Apps and Desktops 7 2402 LTSR, Cumulative Update 4 – Advanced Edition Components",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/edition-software/advanced-2402-ltsr-cu4.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -99238,7 +99322,7 @@
         {
           "title": "New - Citrix Virtual Desktops 7 2402 LTSR, Cumulative Update 4 – Standard Edition Components",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/edition-software/vdi-2402-ltsr-cu4.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -99252,7 +99336,7 @@
         {
           "title": "New - Citrix Virtual Apps and Desktops 7 2402 LTSR, Cumulative Update 4",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2402ltsr-cu4.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -99266,7 +99350,7 @@
         {
           "title": "New - Linux Virtual Delivery Agent 2402 LTSR, Cumulative Update 4",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/linux-vda-2402-ltsr-cu4.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -99336,7 +99420,7 @@
         {
           "title": "New - Session Recording Media Task Service 2603",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/session-recording-task-service-2603.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -99364,7 +99448,7 @@
         {
           "title": "New - Linux Virtual Delivery Agent 2603",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/linux-vda-2603.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -99378,7 +99462,7 @@
         {
           "title": "New - Citrix Virtual Delivery Agent for macOS 2603",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/mac-vda-2603.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -99406,7 +99490,7 @@
         {
           "title": "New - Citrix Virtual Apps and Desktops 7 2603, All Editions",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-alleditions-2603.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -99420,7 +99504,7 @@
         {
           "title": "New - Citrix Probe Agent 2603",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/app-probe-agent-2603.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -99434,7 +99518,7 @@
         {
           "title": "New - Workspace Environment Management 2603",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/workspace-environment-management-2603.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -99476,7 +99560,7 @@
         {
           "title": "New - Citrix Virtual Apps and Desktops 7 2507 LTSR CU1 Update 3",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2507-CU1-Update3.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -99490,7 +99574,7 @@
         {
           "title": "New - Citrix Virtual Apps and Desktops 7 2203 LTSR CU7 Update 2",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2203-CU7-Update2.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -99504,7 +99588,7 @@
         {
           "title": "New - Citrix Virtual Apps and Desktops 7 2402 LTSR CU3 Update 2",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2402-CU3-Update2.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -99518,7 +99602,7 @@
         {
           "title": "New - Citrix Virtual Apps and Desktops 7 2507 LTSR CU1 Update 4",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2507-CU1-Update4.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -99532,7 +99616,7 @@
         {
           "title": "New - Citrix Virtual Apps and Desktops 7 2203 LTSR CU7 Update 3",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2203-CU7-Update3.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -99546,7 +99630,7 @@
         {
           "title": "New - Citrix Virtual Apps and Desktops 7 2507 LTSR Update 2",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2507-Update2.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -99560,7 +99644,7 @@
         {
           "title": "New - Citrix Virtual Apps and Desktops 7 2511 Update 3",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2511-Update3.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -99602,7 +99686,7 @@
         {
           "title": "New - Citrix Virtual Apps and Desktops 7 2507 LTSR Update 1",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2507-Update1.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -99616,7 +99700,7 @@
         {
           "title": "New - Citrix Virtual Apps and Desktops 7 2511 Update 2",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2511-Update2.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -99630,7 +99714,7 @@
         {
           "title": "New - Citrix Virtual Apps and Desktops 7 2507 LTSR CU1 Update 2",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2507-CU1-Update2.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -99644,7 +99728,7 @@
         {
           "title": "New - Citrix Virtual Apps and Desktops 7 2203 LTSR CU7 Update 1",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2203-CU7-Update1.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -99658,7 +99742,7 @@
         {
           "title": "New - Citrix Virtual Apps and Desktops 7 2203 LTSR On Demand Updates",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2203ltsr-On-Demand-Updates.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -99672,7 +99756,7 @@
         {
           "title": "New - Citrix Virtual Apps and Desktops 7 2402 LTSR CU3 Update 1",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2402-CU3-Update1.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -100078,7 +100162,7 @@
         {
           "title": "New - Session Recording 2511.1",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/session-recording-2511.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -100092,7 +100176,7 @@
         {
           "title": "New - Session Recording Media Task Service 2511",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/session-recording-task-service-2511.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -100162,7 +100246,7 @@
         {
           "title": "New - Citrix Virtual Apps and Desktops 7 2511 Update 1",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2511-Update1.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -100176,7 +100260,7 @@
         {
           "title": "New - Citrix Virtual Apps and Desktops 7 2511 On Demand Updates",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2511-On-Demand-Updates.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -100190,7 +100274,7 @@
         {
           "title": "New - Citrix Virtual Apps and Desktops 7 2507 LTSR CU1 Update 1",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2507-CU1-Update1.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -100204,7 +100288,7 @@
         {
           "title": "New - Citrix Virtual Apps and Desktops 7 2507 LTSR On Demand Updates",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-2507ltsr-On-Demand-Updates.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -100218,7 +100302,7 @@
         {
           "title": "New - Session Recording 2509",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/session-recording-2509.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -100400,7 +100484,7 @@
         {
           "title": "New - Citrix Probe Agent 2511",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/app-probe-agent-2511.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -100414,7 +100498,7 @@
         {
           "title": "New - Citrix Virtual Delivery Agent for macOS 2511",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/mac-vda-2511.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -100428,7 +100512,7 @@
         {
           "title": "New - Citrix Virtual Apps and Desktops 7 2511, All Editions",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-alleditions-2511.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -100442,7 +100526,7 @@
         {
           "title": "New - Citrix Virtual Apps and Desktops 7 2511, Premium Edition Components",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/edition-software/premium-2511.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -100456,7 +100540,7 @@
         {
           "title": "New - Citrix Virtual Desktops 7 2511, Standard Edition Components",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/edition-software/cvd-standard-2511.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -100470,7 +100554,7 @@
         {
           "title": "New - Citrix Virtual Apps and Desktops 7 2511, Advanced Edition Components",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/edition-software/advanced-2511.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -100484,7 +100568,7 @@
         {
           "title": "New - Linux Virtual Delivery Agent 2511",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/linux-vda-2511.html",
           "category": "releases",
           "vendor": "Citrix",
@@ -100512,7 +100596,7 @@
         {
           "title": "New - Workspace Environment Management 2511",
           "version": "",
-          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/workspace-environment-management-2511.html",
           "category": "releases",
           "vendor": "Citrix",
