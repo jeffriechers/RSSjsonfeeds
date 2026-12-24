@@ -1,8 +1,50 @@
 {
-  "generated": "2026-12-24T21:09:13.218396+00:00",
-  "article_count": 7261,
+  "generated": "2026-12-24T21:24:11.417530+00:00",
+  "article_count": 7264,
   "days_to_keep": 365,
   "latest_releases": [
+    {
+      "title": "New - Citrix DaaS Local 2611 CR, All Editions",
+      "version": "",
+      "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+      "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-daas-local-alleditions-2611.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "Citrix DaaS",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix DaaS Local",
+      "published": "2026-12-24T10:00:00+00:00"
+    },
+    {
+      "title": "New - Citrix® StoreFront Local 2611",
+      "version": "",
+      "summary": "New downloads are available for Citrix StoreFront Local",
+      "url": "http://www.citrix.com/downloads/storefront/product-software/storefront-2611.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "StoreFront",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix StoreFront Local",
+      "published": "2026-12-24T10:00:00+00:00"
+    },
+    {
+      "title": "New - Citrix Provisioning 2611",
+      "version": "",
+      "summary": "New downloads are available for Citrix Provisioning",
+      "url": "http://www.citrix.com/downloads/provisioning-services/product-software/provisioning-services-2611.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "Provisioning Services",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix PVS",
+      "published": "2026-12-24T10:00:00+00:00"
+    },
     {
       "title": "New - Download UniconOS 2612 Technical Preview",
       "version": "",
@@ -4677,7 +4719,7 @@
     },
     {
       "product": "Citrix DaaS",
-      "count": 58
+      "count": 59
     },
     {
       "product": "UniconOS",
@@ -4700,16 +4742,16 @@
       "count": 9
     },
     {
+      "product": "StoreFront",
+      "count": 8
+    },
+    {
       "product": "NetScaler Console",
       "count": 8
     },
     {
-      "product": "StoreFront",
-      "count": 7
-    },
-    {
       "product": "Provisioning Services",
-      "count": 6
+      "count": 7
     },
     {
       "product": "winscp",
@@ -95791,6 +95833,48 @@
     "releases": {
       "title": "Product Releases & Updates",
       "items": [
+        {
+          "title": "New - Citrix DaaS Local 2611 CR, All Editions",
+          "version": "",
+          "summary": "New downloads are available for Citrix Virtual Apps and Desktops",
+          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-daas-local-alleditions-2611.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Citrix DaaS",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix DaaS Local",
+          "published": "2026-12-24T10:00:00+00:00"
+        },
+        {
+          "title": "New - Citrix® StoreFront Local 2611",
+          "version": "",
+          "summary": "New downloads are available for Citrix StoreFront Local",
+          "url": "http://www.citrix.com/downloads/storefront/product-software/storefront-2611.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "StoreFront",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix StoreFront Local",
+          "published": "2026-12-24T10:00:00+00:00"
+        },
+        {
+          "title": "New - Citrix Provisioning 2611",
+          "version": "",
+          "summary": "New downloads are available for Citrix Provisioning",
+          "url": "http://www.citrix.com/downloads/provisioning-services/product-software/provisioning-services-2611.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Provisioning Services",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix PVS",
+          "published": "2026-12-24T10:00:00+00:00"
+        },
         {
           "title": "New - Download UniconOS 2612 Technical Preview",
           "version": "",
