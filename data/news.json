@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-28T17:09:09.416127+00:00",
-  "article_count": 7414,
+  "generated": "2026-12-28T17:24:11.291179+00:00",
+  "article_count": 7415,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -102776,6 +102776,20 @@
     "cloud": {
       "title": "Cloud Platform Updates",
       "items": [
+        {
+          "title": "[In preview] Public Preview: One click upgrade to Hyperscale",
+          "version": "",
+          "summary": "The new upgrade to Azure SQL Database Hyperscale experience in SQL Server Management Studio (SSMS) provides an integrated, end-to-end path to modernize SQL Server databases to Azure. Directly from SSMS, you can assess your databases for Hyperscale readine",
+          "url": "https://azure.microsoft.com/updates?id=583246",
+          "category": "cloud",
+          "vendor": "Microsoft",
+          "product": "Azure Tech Zone",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Azure Updates",
+          "published": "2026-12-28T21:59:02+00:00"
+        },
         {
           "title": "[Launched] Generally Available: Vector data type support in mssql-python",
           "version": "",
