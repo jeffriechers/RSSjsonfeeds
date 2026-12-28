@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-28T23:39:16.180450+00:00",
-  "article_count": 7415,
+  "generated": "2026-12-28T23:54:12.189840+00:00",
+  "article_count": 7416,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -105833,6 +105833,20 @@
     "blogs": {
       "title": "Product Blogs & Vendor News",
       "items": [
+        {
+          "title": "NetScaler WAF Signatures Update v192",
+          "version": "",
+          "summary": "NetScaler has released a new version of its integrated Web App Firewall signatures to help customers mitigate several CVEs with varying CVSS scores.   CTX697472: Citrix Endpoint Management (XenMobile Server) is an enterprise mobility management platform used to securely manage mobile devices, applications, and corporate data. Citrix published security bulletin CTX697472 addressing the potential impact of CVE-2026-90436 on XenMobile Server deployments. The advisory concerns a security vulnerability that may affect the confidentiality, integrity, or availability of managed environments, depending on the underlying exposure and deployment configuration. Organizations should review the bulletin to determine their exposure and follow the applicable remediation guidance.    CVE-2026-145705: Microsoft Windows HTTP.sys is a kernel-mode HTTP protocol stack used by Windows services and applications, including Internet Information Services (IIS), to process incoming HTTP requests. HTTP.sys is affected by an out-of-bounds read vulnerability (CWE-125) that allows unauthorized attackers to disclose sensitive information over a network. Rated CVSS 7.5 (High), the vulnerability can be exploited remotely without authentication or user interaction. Attackers can exploit this flaw to access information from vulnerable systems, potentially exposing sensitive data and compromising confidentiality. The affected and patched versions are not specified in the GitHub advisory     Signatures included in v192 Signature rule  CVE ID  Description  998034  CVE-2026-145705  WEB-MISC Windows HTTP.sys - Information Disclosure Vulnerability (CVE-2026-145705)  998035   CTX697472  WEB-MISC CEM Apache Axis 1.x - CEM-Specific Mitigation Via Invalid Host Header   998036  CTX697472  WEB-MISC CEM Apache Axis 1.x - CEM-Specific Mitigation Via /zdm/services Access  998037  CTX697472  WEB-MISC CEM Apache Axis 1.x - CEM-Specific Mitigation Via WEB-INF / META-INF Access  998038   CTX697472  WEB-MISC CEM Apache Axis 1.x - CEM-Specific Mitigation Via Axis Servlet Access               998039   CTX697472  WEB-MISC CEM Apache Axis 1.x - CEM-Specific Mitigation Via .jws / .jwr Access  998040   CTX697472  WEB-MISC CEM Apache Axis 1.x - CEM-Specific Mitigation Via Path Evasion              |      NetScaler customers can quickly import the above signatures to help reduce risk and lower exposure associated with these vulnerabilities. Signatures are compatible with NetScaler (formerly Citrix ADC) software versions 12.1, 13.0, 13.1, and 14.1.  NOTE: Software versions 11.1 and 12.0 are end of life, and you should consider upgrading for continued support. Learn more about the NetScaler software release lifecycle.    If you are already using NetScaler Web App Firewall with the signature auto-update feature enabled, verify that your signature file version is 192 or later and then follow these steps.  Search your signatures for &lt;number&gt;  Select the results with ID   Choose “Enable Rules” and click OK     NetScaler WAF Best Practices NetScaler recommends that WAF users always download the latest signature version, enable signature auto-update, and subscribe to receive signature alert notifications. NetScaler will continue to monitor this dynamic situation and provide updates as new mitigations become available.    Handling false positives If app availability is affected by false positives that result from the above mitigation policies, relaxations can be applied. NetScaler recommends the following modifications to the policy.     Modifications to NetScaler Web App Firewall Policy:  add policy patset exception_list  # (Example: bind policy patset exception_list “/exception_url”)   Prepend the existing WAF policy with:  HTTP.REQ.URL.CONTAINS_ANY(“exception_list”).NOT  # (Example:  set appfw policy my_WAF_policy q^HTTP.REQ.URL.CONTAINS_ANY(“exception_list”).NOT &amp;&amp; &lt;existing rule&gt;^  NOTE: Any endpoint covered by the exception_list may expose the associated assets to risks    Additional Information NetScaler Web App Firewall benefits from a single code base across all its form-factors (physical, virtual, bare-metal, and containers). This signature update applies to all form factors and deployment models of NetScaler Web App Firewall.  Learn more about NetScaler Web App Firewall. Read our alert articles and bot signature articles to learn more about NetScaler WAF signatures, and find out how you can receive signature alert notifications.  Please join the NetScaler Community today and engage with your peers to learn more about how they are protecting their businesses with NetScaler WAF.",
+          "url": "https://community.citrix.com/techzone-blogs/110_security-updates/netscaler-waf-signatures-update-v192-r1676/",
+          "category": "blogs",
+          "vendor": "Citrix",
+          "product": "Tech Zone",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix Tech Zone Blogs",
+          "published": "2026-12-29T04:53:26+00:00"
+        },
         {
           "title": "Notice of Security Incident: Citrix Endpoint Management Cloud Service",
           "version": "",
