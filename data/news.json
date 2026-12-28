@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-28T20:54:11.353912+00:00",
-  "article_count": 7416,
+  "generated": "2026-12-28T21:09:12.097806+00:00",
+  "article_count": 7415,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -5084,20 +5084,6 @@
       "cve": "",
       "source": "Citrix StoreFront Local",
       "published": "2025-12-29T10:00:00+00:00"
-    },
-    {
-      "title": "New - Workspace Environment Management 2511",
-      "version": "",
-      "summary": "New downloads are available for Citrix DaaS Local",
-      "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/workspace-environment-management-2511.html",
-      "category": "releases",
-      "vendor": "Citrix",
-      "product": "Citrix DaaS",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Citrix DaaS Local",
-      "published": "2025-12-28T21:00:00+00:00"
     }
   ],
   "release_activity": [
@@ -5111,7 +5097,7 @@
     },
     {
       "product": "Citrix DaaS",
-      "count": 63
+      "count": 62
     },
     {
       "product": "UniconOS",
@@ -102756,20 +102742,6 @@
           "cve": "",
           "source": "Citrix StoreFront Local",
           "published": "2025-12-29T10:00:00+00:00"
-        },
-        {
-          "title": "New - Workspace Environment Management 2511",
-          "version": "",
-          "summary": "New downloads are available for Citrix DaaS Local",
-          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/workspace-environment-management-2511.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Citrix DaaS",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix DaaS Local",
-          "published": "2025-12-28T21:00:00+00:00"
         }
       ]
     },
