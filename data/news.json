@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T16:24:07.978399+00:00",
+  "generated": "2026-12-28T16:39:12.450620+00:00",
   "article_count": 7403,
   "days_to_keep": 365,
   "latest_releases": [
@@ -105691,7 +105691,7 @@
           "cvss": "",
           "cve": "",
           "source": "Citrix Tech Zone Blogs",
-          "published": "2026-12-28T21:07:40+00:00"
+          "published": "2026-12-28T21:07:00+00:00"
         },
         {
           "title": "Now generally available: Regional resiliency for Azure Virtual Desktop",
