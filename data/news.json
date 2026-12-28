@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-28T18:09:08.910702+00:00",
-  "article_count": 7415,
+  "generated": "2026-12-28T18:24:13.815034+00:00",
+  "article_count": 7416,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -105729,6 +105729,20 @@
           "cve": "",
           "source": "Citrix Cloud What's New",
           "published": "2026-11-01T00:00:00+00:00"
+        },
+        {
+          "title": "[Launched] Generally Available: IPv6 support for Application Gateway WAF",
+          "version": "",
+          "summary": "Pv6 support for Azure Application Gateway Web Application Firewall (WAF) is now generally available. WAF inspects and enforces policy on IPv6 traffic in dual-stack Application Gateway v2 deployments, so you can adopt IPv6 with the same protection you use",
+          "url": "https://azure.microsoft.com/updates?id=573861",
+          "category": "cloud",
+          "vendor": "Microsoft",
+          "product": "Azure Tech Zone",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Azure Updates",
+          "published": "2026-10-05T22:41:41+00:00"
         },
         {
           "title": "[Launched] Generally Available: Network egress controls for hosted agents in Microsoft Foundry",
