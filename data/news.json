@@ -1,8 +1,22 @@
 {
-  "generated": "2026-12-28T01:39:10.237059+00:00",
-  "article_count": 7309,
+  "generated": "2026-12-28T01:54:12.485942+00:00",
+  "article_count": 7310,
   "days_to_keep": 365,
   "latest_releases": [
+    {
+      "title": "New - Citrix Probe Agent 2611",
+      "version": "",
+      "summary": "New downloads are available for Citrix DaaS Local",
+      "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/app-probe-agent.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "Citrix DaaS",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix DaaS Local",
+      "published": "2026-12-25T21:00:00+00:00"
+    },
     {
       "title": "New - Citrix Virtual Delivery Agent for macOS 2611",
       "version": "",
@@ -2804,20 +2818,6 @@
       "published": "2026-08-18T15:59:17+02:00"
     },
     {
-      "title": "New - Citrix Probe Agent 2607",
-      "version": "",
-      "summary": "New downloads are available for Citrix DaaS Local",
-      "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/app-probe-agent.html",
-      "category": "releases",
-      "vendor": "Citrix",
-      "product": "Citrix DaaS",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Citrix DaaS Local",
-      "published": "2026-08-18T09:00:00+00:00"
-    },
-    {
       "title": "New - Workspace Environment Management 2607",
       "version": "",
       "summary": "New downloads are available for Citrix DaaS Local",
@@ -2878,6 +2878,20 @@
       "version": "",
       "summary": "New downloads are available for Citrix DaaS Local",
       "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-alleditions-2607.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "Citrix DaaS",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix DaaS Local",
+      "published": "2026-08-18T09:00:00+00:00"
+    },
+    {
+      "title": "New - Citrix Probe Agent 2607",
+      "version": "",
+      "summary": "New downloads are available for Citrix DaaS Local",
+      "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/app-probe-agent-2607.html",
       "category": "releases",
       "vendor": "Citrix",
       "product": "Citrix DaaS",
@@ -5097,7 +5111,7 @@
     },
     {
       "product": "Citrix DaaS",
-      "count": 62
+      "count": 63
     },
     {
       "product": "UniconOS",
@@ -96220,6 +96234,20 @@
       "title": "Product Releases & Updates",
       "items": [
         {
+          "title": "New - Citrix Probe Agent 2611",
+          "version": "",
+          "summary": "New downloads are available for Citrix DaaS Local",
+          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/app-probe-agent.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Citrix DaaS",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix DaaS Local",
+          "published": "2026-12-25T21:00:00+00:00"
+        },
+        {
           "title": "New - Citrix Virtual Delivery Agent for macOS 2611",
           "version": "",
           "summary": "New downloads are available for Citrix DaaS Local",
@@ -99020,20 +99048,6 @@
           "published": "2026-08-18T15:59:17+02:00"
         },
         {
-          "title": "New - Citrix Probe Agent 2607",
-          "version": "",
-          "summary": "New downloads are available for Citrix DaaS Local",
-          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/app-probe-agent.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Citrix DaaS",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix DaaS Local",
-          "published": "2026-08-18T09:00:00+00:00"
-        },
-        {
           "title": "New - Workspace Environment Management 2607",
           "version": "",
           "summary": "New downloads are available for Citrix DaaS Local",
@@ -99094,6 +99108,20 @@
           "version": "",
           "summary": "New downloads are available for Citrix DaaS Local",
           "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-alleditions-2607.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Citrix DaaS",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix DaaS Local",
+          "published": "2026-08-18T09:00:00+00:00"
+        },
+        {
+          "title": "New - Citrix Probe Agent 2607",
+          "version": "",
+          "summary": "New downloads are available for Citrix DaaS Local",
+          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/app-probe-agent-2607.html",
           "category": "releases",
           "vendor": "Citrix",
           "product": "Citrix DaaS",
