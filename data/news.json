@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-28T00:54:09.127728+00:00",
-  "article_count": 7266,
+  "generated": "2026-12-28T01:09:08.543399+00:00",
+  "article_count": 7309,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -144,6 +144,20 @@
       "published": "2026-12-19T02:29:00+00:00"
     },
     {
+      "title": "XCP-ng 9.0 Alpha",
+      "version": "",
+      "summary": "The first alpha of XCP-ng 9.0 is out: a new platform from the bottom up, with Xen 4.21 and Linux 6.12. Not for production, but ready for your tests.",
+      "url": "https://xcp-ng.org/blog/2026/12/18/xcp-ng-9-0-alpha/",
+      "category": "releases",
+      "vendor": "XCP-NG",
+      "product": "XCP-NG",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "XCP-NG Updates",
+      "published": "2026-12-18T23:34:42+00:00"
+    },
+    {
       "title": "New - Citrix Workspace app 2611 for Linux",
       "version": "",
       "summary": "New downloads are available for Citrix Workspace app",
@@ -282,6 +296,20 @@
       "cve": "",
       "source": "Citrix StoreFront Local",
       "published": "2026-12-16T10:00:00+00:00"
+    },
+    {
+      "title": "December 2026 Updates #1 for XCP-ng 8.3 LTS",
+      "version": "",
+      "summary": "Security fixes for the Xen hypervisor and the dom0 kernel, including a critical one on AMD hosts, plus fixes and improvements all across the platform, from storage to XAPI and XO Lite.",
+      "url": "https://xcp-ng.org/blog/2026/12/15/december-2026-updates-1-for-xcp-ng-8-3-lts/",
+      "category": "releases",
+      "vendor": "XCP-NG",
+      "product": "XCP-NG",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "XCP-NG Updates",
+      "published": "2026-12-15T23:44:48+00:00"
     },
     {
       "title": "New - Virtual Channel SDKs",
@@ -1068,6 +1096,20 @@
       "published": "2026-12-02T23:12:00+00:00"
     },
     {
+      "title": "Proxmox Datacenter Manager 1.2 released!",
+      "version": "",
+      "summary": "<div class=\"bbWrapper\">We are happy to announce the release of Proxmox Datacenter Manager 1.2!<br />\n<br />\nWith this release, Proxmox Datacenter Manager covers many more of the day-to-day tasks you need across multiple clusters, all from a single central interface. Version 1.2 adds remote folders with granular permissions, direct VM and container consoles, bulk guest actions, centralized APT update logs, and Ceph maintenance controls.<br />\n<br />\nProxmox Datacenter Manager 1.2 is based on Debian 13.8 &quot;Trixie&quot;, uses Linux kernel 7.0 as...<br />\n<br />\n<a class=\"link link--internal\" href=\"https://forum.proxmox.com/threads/proxmox-datacenter-manager-1-2-released.187923/\">Read more</a></div>",
+      "url": "https://forum.proxmox.com/threads/proxmox-datacenter-manager-1-2-released.187923/",
+      "category": "releases",
+      "vendor": "Proxmox",
+      "product": "Proxmox",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Proxmox Updates",
+      "published": "2026-12-02T19:03:53+00:00"
+    },
+    {
       "title": "New - Citrix CDF Control Tool",
       "version": "",
       "summary": "New downloads are available for Tools and Utilities",
@@ -1124,6 +1166,20 @@
       "published": "2026-11-30T23:30:00+00:00"
     },
     {
+      "title": "November 2026 Security Updates #5 for XCP-ng 8.3 LTS",
+      "version": "",
+      "summary": "Critical Xen security update for XCP-ng 8.3 LTS.",
+      "url": "https://xcp-ng.org/blog/2026/11/30/november-2026-security-updates-5-for-xcp-ng-8-3-lts/",
+      "category": "releases",
+      "vendor": "XCP-NG",
+      "product": "XCP-NG",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "XCP-NG Updates",
+      "published": "2026-11-30T20:38:38+00:00"
+    },
+    {
       "title": "New - Citrix Workspace app for Windows LTSR 2607 Hotfix 2",
       "version": "",
       "summary": "New downloads are available for Citrix Workspace app",
@@ -1178,6 +1234,34 @@
       "cve": "",
       "source": "Citrix Workspace App Updates",
       "published": "2026-11-25T23:30:00+00:00"
+    },
+    {
+      "title": "November 2026 Updates #4 for XCP-ng 8.3 LTS",
+      "version": "",
+      "summary": "Security fixes for Xen on AMD hosts and for the Linux kernel, OpenSSH 9.9 with a hardened configuration, new Windows guest tools, faster storage migrations and XOSTOR scans, and a new XO Lite. Please read the precautions before updating.",
+      "url": "https://xcp-ng.org/blog/2026/11/25/november-2026-updates-4-for-xcp-ng-8-3-lts/",
+      "category": "releases",
+      "vendor": "XCP-NG",
+      "product": "XCP-NG",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "XCP-NG Updates",
+      "published": "2026-11-25T22:37:36+00:00"
+    },
+    {
+      "title": "Proxmox Virtual Environment 9.3 released!",
+      "version": "",
+      "summary": "<div class=\"bbWrapper\">We are excited to announce the release of Proxmox Virtual Environment 9.3! This release focuses on simplifying SAN and multipath setups across clusters, enabling reliable guest tracking across migrations and backups via unique guest identities, improving routine maintenance and troubleshooting in the web UI, and expanding Software-Defined Networking (SDN) and installer security capabilities.<br />\n<br />\nProxmox VE 9.3 is based on Debian 13.8 &quot;Trixie&quot; and includes Linux kernel 7.0 as the stable default...<br />\n<br />\n<a class=\"link link--internal\" href=\"https://forum.proxmox.com/threads/proxmox-virtual-environment-9-3-released.187799/\">Read more</a></div>",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-9-3-released.187799/",
+      "category": "releases",
+      "vendor": "Proxmox",
+      "product": "Proxmox",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Proxmox Updates",
+      "published": "2026-11-25T19:42:22+00:00"
     },
     {
       "title": "New - Citrix Workspace app for Linux 2611 - Technology Preview",
@@ -1586,6 +1670,20 @@
       "published": "2026-11-12T23:30:00+00:00"
     },
     {
+      "title": "November 2026 Security Updates #3 for XCP-ng 8.3 LTS",
+      "version": "",
+      "summary": "Critical security update for XCP-ng 8.3 LTS. Including critical fixes for XAPI and kernel and a moderate severity fix for EDK2.",
+      "url": "https://xcp-ng.org/blog/2026/11/10/november-2026-security-updates-3-for-xcp-ng-8-3-lts/",
+      "category": "releases",
+      "vendor": "XCP-NG",
+      "product": "XCP-NG",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "XCP-NG Updates",
+      "published": "2026-11-11T00:40:04+00:00"
+    },
+    {
       "title": "New - NetScaler VPX FIPS Release (Maintenance Phase) 14.1 Build 73.56 for AWS",
       "version": "",
       "summary": "New downloads are available for NetScaler",
@@ -1754,6 +1852,20 @@
       "published": "2026-11-09T23:30:00+00:00"
     },
     {
+      "title": "November 2026 Security Updates #2 for XCP-ng 8.3 LTS",
+      "version": "",
+      "summary": "The fix for the critical Linux kernel vulnerability CVE-2026-98432, announced in our previous post, is now available. It can be triggered remotely on XCP-ng 8.3 hosts. Update and reboot as soon as possible,\n  or apply the mitigation until you can.",
+      "url": "https://xcp-ng.org/blog/2026/11/04/november-2026-security-updates-2-for-xcp-ng-8-3-lts/",
+      "category": "releases",
+      "vendor": "XCP-NG",
+      "product": "XCP-NG",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "XCP-NG Updates",
+      "published": "2026-11-04T19:10:20+00:00"
+    },
+    {
       "title": "FSLogix Release Notes - FSLogix",
       "version": "",
       "summary": "FSLogix Release Notes Summarize this article for me In this article Important An upcoming change to Windows, included in the April 2026 Windows Server update, the default Kerberos encryption type is changing from RC4 to AES-SHA1. For more information, see FSLogix pro... FSLogix 26.08 Version: 3.26.826.17182 Date published: August 31, 2026 Summary.",
@@ -1780,6 +1892,20 @@
       "cve": "",
       "source": "Citrix Tools",
       "published": "2026-11-03T23:30:00+00:00"
+    },
+    {
+      "title": "November 2026 Security and Maintenance Updates #1 for XCP-ng 8.3 LTS",
+      "version": "",
+      "summary": "Critical security update for XCP-ng 8.3 LTS, along with other maintenance updates.",
+      "url": "https://xcp-ng.org/blog/2026/11/03/november-2026-security-and-maintenance-updates-1-for-xcp-ng-8-3-lts/",
+      "category": "releases",
+      "vendor": "XCP-NG",
+      "product": "XCP-NG",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "XCP-NG Updates",
+      "published": "2026-11-03T18:45:18+00:00"
     },
     {
       "title": "New - Browser Content Redirection",
@@ -1878,6 +2004,48 @@
       "cve": "",
       "source": "Citrix Tools",
       "published": "2026-10-27T23:30:00+00:00"
+    },
+    {
+      "title": "Reading temperature of Intel CPUs by (carefully) making a hole in the Matrix",
+      "version": "",
+      "summary": "CPU temperature readings break under Xen on Intel. Teddy Astie explains why, and how XCP-ng now reads them with xenpm get-core-temp.",
+      "url": "https://xcp-ng.org/blog/2026/10/25/intel-cpu-temperature-xcp-ng/",
+      "category": "releases",
+      "vendor": "XCP-NG",
+      "product": "XCP-NG",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "XCP-NG Updates",
+      "published": "2026-10-25T14:00:08+00:00"
+    },
+    {
+      "title": "XCP-ng and Xen Orchestra on RISC-V: a progress report from the emulator",
+      "version": "",
+      "summary": "XCP-ng on RISC-V now runs in QEMU, managed by Xen Orchestra, with a Debian guest running Docker and K3s. It’s a prototype, and here’s where it stands.",
+      "url": "https://xcp-ng.org/blog/2026/10/23/xcp-ng-and-xen-orchestra-on-risc-v-a-progress-report-from-the-emulator/",
+      "category": "releases",
+      "vendor": "XCP-NG",
+      "product": "XCP-NG",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "XCP-NG Updates",
+      "published": "2026-10-23T15:00:06+00:00"
+    },
+    {
+      "title": "October 2026 Security Updates #3 for XCP-ng 8.3 LTS",
+      "version": "",
+      "summary": "New security and maintenance updates are available for XCP-ng 8.3 LTS. This updates the ca-certificates package to remove comprised CA intermediate.",
+      "url": "https://xcp-ng.org/blog/2026/10/22/october-2026-security-updates-3-for-xcp-ng-8-3-lts/",
+      "category": "releases",
+      "vendor": "XCP-NG",
+      "product": "XCP-NG",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "XCP-NG Updates",
+      "published": "2026-10-22T21:12:50+00:00"
     },
     {
       "title": "New - Citrix Workspace app 2610 for Windows",
@@ -2006,6 +2174,20 @@
       "published": "2026-10-13T23:30:00+00:00"
     },
     {
+      "title": "October 2026 Security Updates #2 for XCP-ng 8.3 LTS",
+      "version": "",
+      "summary": "New security and maintenance updates are available for XCP-ng 8.3 LTS. This includes update to Xen and tapdisk.",
+      "url": "https://xcp-ng.org/blog/2026/10/13/october-2026-security-updates-2-for-xcp-ng-8-3-lts/",
+      "category": "releases",
+      "vendor": "XCP-NG",
+      "product": "XCP-NG",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "XCP-NG Updates",
+      "published": "2026-10-13T21:04:20+00:00"
+    },
+    {
       "title": "Nutanix Move 6.3.3",
       "version": "",
       "summary": "Nutanix Move 6.3.3 introduces DirectPath, a new migration method that transfers virtual machine (VM) disk data directly from VMware ESXi to Nutanix AHV without requiring the VMware Virtual Disk Development Kit (VDDK). The release also includes security updates, UI improvements, and bug fixes. For administrators planning a migration, the most important consideration is deployment compatibility: Move 6.3.3 supports new deployments only. Review the detailed release notes before deploying any product updates. Action required: New deployments only Nutanix Move 6.3.3 cannot be installed through an upgrade from an earlier release. Upgrading from 6.3.3 to another version is also unsupported. Before deploying, administrators should review the supported platform versions, required VMware permissions, and known migration limitations. VM migrations using ESXi as the source require two permissions: Provisioning: Allow virtual machine download Cryptographic Operations: Direct Access Administrators should ensure the necessary permissions are configured before starting migrations. What's new and improved DirectPath: VM migration without VDDK DirectPath introduces a new approach to transferring VM disk data from VMware ESXi to Nutanix AHV. Instead of requiring VDDK, DirectPath transfers disk data directly between the source and destination platforms. This removes the VDDK dependency from the migration method. For infrastructure teams, DirectPath provides an additional option when planning ESXi-to-AHV migrations. Security, UI, and bug fixes Move 6.3.3 includes security improvements, user interface enhancements, and resolved issues. The release notes do not provide individual details for these changes. Availability and compatibility Move 6.3.3 supports the following platform versions: Platform Supported versions Nutanix AOS 6.10, 7.0, 7.3, 7.5, 7.6 Prism Central pc.2024.3, pc.7.3, pc.7.5, pc.7.6 VMware ESXi 6.5, 6.7, 7.0 (including Updates 1–3), 8.0 (including Updates 1 and 3) VMware vCenter 6.7, 7.0 (including Updates 1–3), 8.0, 8.0 Update 3, 9.0 ESXi hosts using a free license are not supported. The supported Nutanix VirtIO version is 1.2.5 . Known issues and migration considerations Several known issues may affect migration planning and cutover operations. DirectPath datastore naming conflicts. Migrations can fail when two clusters in the same datacenter contain datastores with identical names but different contents. To resolve this issue, assign unique datastore names and mount the datastore to another host as required. Cutover failures. If a cutover fails because target VM properties exceed available cluster resources, resizing the VM alone may not resolve the issue. Delete the previously created target VM from Prism Element or Prism Central before retrying the cutover. Secure Boot compatibility. CentOS 8.4 and 8.5 VMs configured with Secure Boot may fail to boot on AHV after migration. The documented workarounds are to disable Secure Boot or reset its keys th",
@@ -2060,6 +2242,34 @@
       "cve": "",
       "source": "Citrix Workspace App Updates",
       "published": "2026-10-06T23:30:00+00:00"
+    },
+    {
+      "title": "October 2026 Updates #1 for XCP-ng 8.3 LTS",
+      "version": "",
+      "summary": "New maintenance updates for XCP-ng 8.3 LTS bring much faster storage migration, better performance for large QCOW2 disks, storage reliability fixes, new Windows guest tools that fix a data corruption issue, and an update to OpenSSL 3.5, the current long-term support version.",
+      "url": "https://xcp-ng.org/blog/2026/10/05/october-2026-updates-1-for-xcp-ng-8-3-lts/",
+      "category": "releases",
+      "vendor": "XCP-NG",
+      "product": "XCP-NG",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "XCP-NG Updates",
+      "published": "2026-10-05T20:05:56+00:00"
+    },
+    {
+      "title": "Xen on RISC-V boots on the Spacemit K3: our first RVA23 board!",
+      "version": "",
+      "summary": "Xen now boots on the Spacemit K3, the first RVA23-compliant RISC-V board. A contributor from ISCAS picked up our P550 patches and booted a board we don't even have yet, which is exactly how open source hardware should work.",
+      "url": "https://xcp-ng.org/blog/2026/09/29/xen-on-riscv-boots-on-the-spacemit-k3-our-first-rva23-board/",
+      "category": "releases",
+      "vendor": "XCP-NG",
+      "product": "XCP-NG",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "XCP-NG Updates",
+      "published": "2026-09-29T19:00:30+00:00"
     },
     {
       "title": "New - Citrix Workspace app 2607 for Android",
@@ -2230,6 +2440,20 @@
       "published": "2026-09-10T23:30:00+00:00"
     },
     {
+      "title": "September 2026 Security Updates #1 for XCP-ng 8.3 LTS",
+      "version": "",
+      "summary": "New security and maintenance updates are available for XCP-ng 8.3 LTS. This includes update to Xen, oxenstored and blktap.",
+      "url": "https://xcp-ng.org/blog/2026/09/08/september-2026-security-updates-1-for-xcp-ng-8-3-lts/",
+      "category": "releases",
+      "vendor": "XCP-NG",
+      "product": "XCP-NG",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "XCP-NG Updates",
+      "published": "2026-09-08T19:07:29+00:00"
+    },
+    {
       "title": "New - NetScaler SDX Bundle (Maintenance Phase) 13.1-64.22",
       "version": "",
       "summary": "New downloads are available for NetScaler",
@@ -2242,6 +2466,20 @@
       "cve": "",
       "source": "Citrix NetScaler",
       "published": "2026-09-03T23:30:00+00:00"
+    },
+    {
+      "title": "Xen on RISC-V just ran on real hardware!",
+      "version": "",
+      "summary": "Xen now boots a guest domain on physical RISC-V hardware, not just in QEMU. The board we used ships a CPU designed before the hypervisor extension was ratified, which turned out to be the whole challenge.",
+      "url": "https://xcp-ng.org/blog/2026/09/03/xen-on-risc-v-just-ran-on-real-hardware/",
+      "category": "releases",
+      "vendor": "XCP-NG",
+      "product": "XCP-NG",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "XCP-NG Updates",
+      "published": "2026-09-03T13:00:27+00:00"
     },
     {
       "title": "New - Citrix Virtual Delivery Agent for macOS 2607",
@@ -2270,6 +2508,20 @@
       "cve": "",
       "source": "VMWare Updates",
       "published": "2026-09-03T08:12:20+00:00"
+    },
+    {
+      "title": "Proxmox announces global 24/7 enterprise support and launches Proxmox North America Inc.",
+      "version": "",
+      "summary": "<div class=\"bbWrapper\">We are pleased to share two major milestones that will help us better serve our customers and partners worldwide.<br />\n<br />\n<b>Global 24/7 enterprise support</b><br />\nStarting October 19, 2026, Proxmox Enterprise Support will be available around the clock, 365 days a year, across all time zones. Support will continue to be provided directly by Proxmox engineers, giving customers access to the people who develop and maintain our products. The expanded coverage applies to Proxmox Virtual Environment, Proxmox...<br />\n<br />\n<a class=\"link link--internal\" href=\"https://forum.proxmox.com/threads/proxmox-announces-global-24-7-enterprise-support-and-launches-proxmox-north-america-inc.186140/\">Read more</a></div>",
+      "url": "https://forum.proxmox.com/threads/proxmox-announces-global-24-7-enterprise-support-and-launches-proxmox-north-america-inc.186140/",
+      "category": "releases",
+      "vendor": "Proxmox",
+      "product": "Proxmox",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Proxmox Updates",
+      "published": "2026-09-02T21:28:18+00:00"
     },
     {
       "title": "New - Linux Virtual Delivery Agent 2607",
@@ -2762,6 +3014,20 @@
       "published": "2026-08-07T09:00:00+00:00"
     },
     {
+      "title": "Proxmox Virtual Environment now available for 64-bit ARM (arm64)!",
+      "version": "",
+      "summary": "<div class=\"bbWrapper\">We are excited to announce the first release of Proxmox Virtual Environment with official support for a second CPU architecture: 64-bit ARM (arm64/aarch64). Until now, Proxmox VE was available for x86-64 (amd64) only.<br />\n<br />\nProxmox VE 9.2 for arm64 shares the code base, package repositories, and release lifecycle with its x86-64 counterpart. It is built on Debian 13.5 &quot;Trixie&quot; with Linux kernel 7.0 as the stable default, and ships the same versions of our underlying key technologies, including...<br />\n<br />\n<a class=\"link link--internal\" href=\"https://forum.proxmox.com/threads/proxmox-virtual-environment-now-available-for-64-bit-arm-arm64.185526/\">Read more</a></div>",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-now-available-for-64-bit-arm-arm64.185526/",
+      "category": "releases",
+      "vendor": "Proxmox",
+      "product": "Proxmox",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Proxmox Updates",
+      "published": "2026-08-05T14:32:47+00:00"
+    },
+    {
       "title": "Nutanix Objects 5.4",
       "version": "",
       "summary": "Nutanix Objects 5.4 makes storage faster, upgrades smoother, and access control more flexible. This release also simplifies deployment by removing infrastructure dependencies and adds new APIs for easier automation. Review the detailed release notes before deploying any product updates. New Improve performance by removing load balancer VMs from supported AHV deployments, reducing infrastructure complexity while enabling unmanaged network deployments with manual network configuration. Reduce upgrade downtime with rolling upgrades that keep I/O disruption shorter during Nutanix Objects Service upgrades. Simplify MSP image management by automatically using the appropriate Microservices Platform (MSP) platform bundle for supported Prism Central and Objects versions. Protect data with more precise access controls by creating object-level bucket policies based on object name prefixes or tags directly from Prism Central, the CLI, or APIs. Automate more workflows with new v4 APIs for buckets, data movement targets, and storage backends. Improvements Deploy more flexibly by supporting unmanaged networks for AHV deployments without requiring an AHV-managed network. Modernize deployments and upgrades with improved compatibility between Nutanix Objects, Prism Central, and the MSP platform. Fixes Improve erasure coding performance by resolving an issue that could prevent the optimal strip size from being configured automatically on AOS 7.6 clusters using a 1N:2D configuration.",
@@ -2942,6 +3208,20 @@
       "cve": "",
       "source": "Citrix Workspace App Updates",
       "published": "2026-07-22T23:30:00+00:00"
+    },
+    {
+      "title": "New Debug Symbol (dbgsym) Package Repository",
+      "version": "",
+      "summary": "<div class=\"bbWrapper\">Today we&#039;re introducing a dedicated repository for debug symbol packages, reachable at <a class=\"link link--external\" href=\"https://dbgsym.proxmox.com/\" rel=\"noopener\" target=\"_blank\">https://dbgsym.proxmox.com/</a>.<br />\n<br />\nDebug symbol packages (named <code class=\"bbCodeInline\">&lt;package&gt;-dbgsym</code>) contain the detached debug information for their matching binary package. They are not needed for normal operation, but let tools such as <code class=\"bbCodeInline\">gdb</code>, <code class=\"bbCodeInline\">systemd-coredump</code> or <code class=\"bbCodeInline\">crash</code> produce useful backtraces when analyzing a crash or hang.<br />\n<br />\nEffective immediately, these packages are served from this separate...<br />\n<br />\n<a class=\"link link--internal\" href=\"https://forum.proxmox.com/threads/new-debug-symbol-dbgsym-package-repository.185189/\">Read more</a></div>",
+      "url": "https://forum.proxmox.com/threads/new-debug-symbol-dbgsym-package-repository.185189/",
+      "category": "releases",
+      "vendor": "Proxmox",
+      "product": "Proxmox",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Proxmox Updates",
+      "published": "2026-07-20T12:11:19+00:00"
     },
     {
       "title": "New - Citrix Workspace app for Linux - Certificate Identity Declaration SDK -2604",
@@ -3224,6 +3504,20 @@
       "published": "2026-06-11T23:30:00+00:00"
     },
     {
+      "title": "Proxmox Mail Gateway 9.1 released!",
+      "version": "",
+      "summary": "<div class=\"bbWrapper\">We are excited to announce the release of <b>Proxmox Mail Gateway 9.1</b>!<br />\n<br />\nThis release is based on Debian 13.5 &quot;Trixie&quot; and ships the Linux kernel 7.0 as the new stable default. It includes the latest versions of ZFS 2.4, PostgreSQL 17, SpamAssassin 4.0.2 (with updated rulesets), and ClamAV 1.4.4.<br />\n<br />\n<b>Some highlights of Proxmox Mail Gateway 9.1</b><br />\n<ul>\n<li>Several usability improvements for the spam quarantine, available in both the desktop and the mobile-friendly interface:<ul>\n<li>Mark mails...</li>\n</ul></li>\n</ul><br />\n<a class=\"link link--internal\" href=\"https://forum.proxmox.com/threads/proxmox-mail-gateway-9-1-released.184239/\">Read more</a></div>",
+      "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-9-1-released.184239/",
+      "category": "releases",
+      "vendor": "Proxmox",
+      "product": "Proxmox",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Proxmox Updates",
+      "published": "2026-06-11T17:00:56+00:00"
+    },
+    {
       "title": "New - Download UniconOS (eLux) packaging tool epkg",
       "version": "",
       "summary": "New downloads are available for Citrix UniconOS Download",
@@ -3308,6 +3602,20 @@
       "published": "2026-05-29T23:30:00+00:00"
     },
     {
+      "title": "Proxmox Datacenter Manager 1.1 released!",
+      "version": "",
+      "summary": "<div class=\"bbWrapper\">We are pleased to announce the release of Proxmox Datacenter Manager 1.1!<br />\n<br />\nThis point release focuses on expanding visibility and automation for large-scale, multi-site deployments. Our main focus for this iteration has been introducing integrated automation installation workflows and taking our first major steps toward comprehensive, cross-remote guest management. This helps you manage your virtualized environments safely and efficiently at scale.<br />\n<br />\nProxmox Datacenter Manager 1.1 is based on...<br />\n<br />\n<a class=\"link link--internal\" href=\"https://forum.proxmox.com/threads/proxmox-datacenter-manager-1-1-released.183902/\">Read more</a></div>",
+      "url": "https://forum.proxmox.com/threads/proxmox-datacenter-manager-1-1-released.183902/",
+      "category": "releases",
+      "vendor": "Proxmox",
+      "product": "Proxmox",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Proxmox Updates",
+      "published": "2026-05-28T16:48:12+00:00"
+    },
+    {
       "title": "2026-05-27: New ESXi 8.0 patch (Update 3j) released!",
       "version": "",
       "summary": "For details on imageprofiles and updated VIBs follow the <a href=\"https://esxi-patches.v-front.de/ESXi-8.0.0.html#2026-05-27\">link</a>.",
@@ -3362,6 +3670,20 @@
       "cve": "",
       "source": "Citrix Tools",
       "published": "2026-05-21T23:30:00+00:00"
+    },
+    {
+      "title": "Proxmox Virtual Environment 9.2 available!",
+      "version": "",
+      "summary": "<div class=\"bbWrapper\">We are excited to announce the release of Proxmox Virtual Environment 9.2. This release focuses heavily on platform refinement, stability, and core optimization.<br />\n<br />\nProxmox VE 9.2 is built on the robust Debian 13.5 &quot;Trixie&quot; and ships with Linux kernel 7.0 as the new stable default. In addition to core system enhancements, this update integrates the latest versions of our key underlying technologies, including QEMU 11.0, LXC 7.0, and ZFS 2.4. Storage capabilities have also been advanced with...<br />\n<br />\n<a class=\"link link--internal\" href=\"https://forum.proxmox.com/threads/proxmox-virtual-environment-9-2-available.183741/\">Read more</a></div>",
+      "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-9-2-available.183741/",
+      "category": "releases",
+      "vendor": "Proxmox",
+      "product": "Proxmox",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Proxmox Updates",
+      "published": "2026-05-21T18:04:14+00:00"
     },
     {
       "title": "2026-05-12: ESXi 9.1 (GA) was released.",
@@ -3656,6 +3978,20 @@
       "cve": "",
       "source": "Citrix DaaS Local",
       "published": "2026-04-29T21:00:00+00:00"
+    },
+    {
+      "title": "Proxmox Backup Server 4.2 released!",
+      "version": "",
+      "summary": "<div class=\"bbWrapper\">We&#039;re pleased to announce the release of <b>Proxmox Backup Server 4.2</b>.<br />\n<br />\nThis version is based on Debian 13.4 (&quot;Trixie&quot;), uses Linux kernel 7.0 as the new stable default for improved hardware support, and comes with ZFS 2.4 for reliable, enterprise-grade storage.<br />\n<br />\n<b>Here are the highlights</b><br />\n<ul>\n<li>Move groups and namespaces within a datastore for easier backup reorganization</li>\n<li>Server-side encryption/decryption for sync jobs</li>\n<li>Improved sync performance with concurrent group processing...</li>\n</ul><br />\n<a class=\"link link--internal\" href=\"https://forum.proxmox.com/threads/proxmox-backup-server-4-2-released.183129/\">Read more</a></div>",
+      "url": "https://forum.proxmox.com/threads/proxmox-backup-server-4-2-released.183129/",
+      "category": "releases",
+      "vendor": "Proxmox",
+      "product": "Proxmox",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Proxmox Updates",
+      "published": "2026-04-29T17:26:27+00:00"
     },
     {
       "title": "New - StoreFront 2603",
@@ -4596,6 +4932,20 @@
       "published": "2026-01-12T23:30:00+00:00"
     },
     {
+      "title": "New Archive CDN for End-of-Life (EOL) Releases",
+      "version": "",
+      "summary": "<div class=\"bbWrapper\">Today, we announce the availability of a new archive CDN dedicated to the long-term archival of our old and End-of-Life (EOL) releases.<br />\nEffective immediately, this archive hosts all repositories for releases based on <b>Debian 10 (Buster) and older</b>.<br />\n<br />\nThe archive is reachable via the following URLs:<br />\n<ul>\n<li><a class=\"link link--external\" href=\"http://archive.proxmox.com/\" rel=\"noopener\" target=\"_blank\">http://archive.proxmox.com/</a></li>\n<li><a class=\"link link--external\" href=\"https://archive.proxmox.com/\" rel=\"noopener\" target=\"_blank\">https://archive.proxmox.com/</a></li>\n</ul><br />\nTo use the archive for an EOL release, you will need to change the domain in the apt repository configuration...<br />\n<br />\n<a class=\"link link--internal\" href=\"https://forum.proxmox.com/threads/new-archive-cdn-for-end-of-life-eol-releases.178957/\">Read more</a></div>",
+      "url": "https://forum.proxmox.com/threads/new-archive-cdn-for-end-of-life-eol-releases.178957/",
+      "category": "releases",
+      "vendor": "Proxmox",
+      "product": "Proxmox",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Proxmox Updates",
+      "published": "2026-01-09T22:43:29+00:00"
+    },
+    {
       "title": "New - Citrix Provisioning 2507 LTSR, Cumulative update 1",
       "version": "",
       "summary": "New downloads are available for Citrix Provisioning",
@@ -4758,11 +5108,19 @@
       "count": 16
     },
     {
+      "product": "XCP-NG",
+      "count": 15
+    },
+    {
       "product": "VMWare",
       "count": 15
     },
     {
       "product": "Citrix Tools",
+      "count": 10
+    },
+    {
+      "product": "Proxmox",
       "count": 10
     },
     {
@@ -96002,6 +96360,20 @@
           "published": "2026-12-19T02:29:00+00:00"
         },
         {
+          "title": "XCP-ng 9.0 Alpha",
+          "version": "",
+          "summary": "The first alpha of XCP-ng 9.0 is out: a new platform from the bottom up, with Xen 4.21 and Linux 6.12. Not for production, but ready for your tests.",
+          "url": "https://xcp-ng.org/blog/2026/12/18/xcp-ng-9-0-alpha/",
+          "category": "releases",
+          "vendor": "XCP-NG",
+          "product": "XCP-NG",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "XCP-NG Updates",
+          "published": "2026-12-18T23:34:42+00:00"
+        },
+        {
           "title": "New - Citrix Workspace app 2611 for Linux",
           "version": "",
           "summary": "New downloads are available for Citrix Workspace app",
@@ -96140,6 +96512,20 @@
           "cve": "",
           "source": "Citrix StoreFront Local",
           "published": "2026-12-16T10:00:00+00:00"
+        },
+        {
+          "title": "December 2026 Updates #1 for XCP-ng 8.3 LTS",
+          "version": "",
+          "summary": "Security fixes for the Xen hypervisor and the dom0 kernel, including a critical one on AMD hosts, plus fixes and improvements all across the platform, from storage to XAPI and XO Lite.",
+          "url": "https://xcp-ng.org/blog/2026/12/15/december-2026-updates-1-for-xcp-ng-8-3-lts/",
+          "category": "releases",
+          "vendor": "XCP-NG",
+          "product": "XCP-NG",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "XCP-NG Updates",
+          "published": "2026-12-15T23:44:48+00:00"
         },
         {
           "title": "New - Virtual Channel SDKs",
@@ -96926,6 +97312,20 @@
           "published": "2026-12-02T23:12:00+00:00"
         },
         {
+          "title": "Proxmox Datacenter Manager 1.2 released!",
+          "version": "",
+          "summary": "<div class=\"bbWrapper\">We are happy to announce the release of Proxmox Datacenter Manager 1.2!<br />\n<br />\nWith this release, Proxmox Datacenter Manager covers many more of the day-to-day tasks you need across multiple clusters, all from a single central interface. Version 1.2 adds remote folders with granular permissions, direct VM and container consoles, bulk guest actions, centralized APT update logs, and Ceph maintenance controls.<br />\n<br />\nProxmox Datacenter Manager 1.2 is based on Debian 13.8 &quot;Trixie&quot;, uses Linux kernel 7.0 as...<br />\n<br />\n<a class=\"link link--internal\" href=\"https://forum.proxmox.com/threads/proxmox-datacenter-manager-1-2-released.187923/\">Read more</a></div>",
+          "url": "https://forum.proxmox.com/threads/proxmox-datacenter-manager-1-2-released.187923/",
+          "category": "releases",
+          "vendor": "Proxmox",
+          "product": "Proxmox",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Proxmox Updates",
+          "published": "2026-12-02T19:03:53+00:00"
+        },
+        {
           "title": "New - Citrix CDF Control Tool",
           "version": "",
           "summary": "New downloads are available for Tools and Utilities",
@@ -96982,6 +97382,20 @@
           "published": "2026-11-30T23:30:00+00:00"
         },
         {
+          "title": "November 2026 Security Updates #5 for XCP-ng 8.3 LTS",
+          "version": "",
+          "summary": "Critical Xen security update for XCP-ng 8.3 LTS.",
+          "url": "https://xcp-ng.org/blog/2026/11/30/november-2026-security-updates-5-for-xcp-ng-8-3-lts/",
+          "category": "releases",
+          "vendor": "XCP-NG",
+          "product": "XCP-NG",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "XCP-NG Updates",
+          "published": "2026-11-30T20:38:38+00:00"
+        },
+        {
           "title": "New - Citrix Workspace app for Windows LTSR 2607 Hotfix 2",
           "version": "",
           "summary": "New downloads are available for Citrix Workspace app",
@@ -97036,6 +97450,34 @@
           "cve": "",
           "source": "Citrix Workspace App Updates",
           "published": "2026-11-25T23:30:00+00:00"
+        },
+        {
+          "title": "November 2026 Updates #4 for XCP-ng 8.3 LTS",
+          "version": "",
+          "summary": "Security fixes for Xen on AMD hosts and for the Linux kernel, OpenSSH 9.9 with a hardened configuration, new Windows guest tools, faster storage migrations and XOSTOR scans, and a new XO Lite. Please read the precautions before updating.",
+          "url": "https://xcp-ng.org/blog/2026/11/25/november-2026-updates-4-for-xcp-ng-8-3-lts/",
+          "category": "releases",
+          "vendor": "XCP-NG",
+          "product": "XCP-NG",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "XCP-NG Updates",
+          "published": "2026-11-25T22:37:36+00:00"
+        },
+        {
+          "title": "Proxmox Virtual Environment 9.3 released!",
+          "version": "",
+          "summary": "<div class=\"bbWrapper\">We are excited to announce the release of Proxmox Virtual Environment 9.3! This release focuses on simplifying SAN and multipath setups across clusters, enabling reliable guest tracking across migrations and backups via unique guest identities, improving routine maintenance and troubleshooting in the web UI, and expanding Software-Defined Networking (SDN) and installer security capabilities.<br />\n<br />\nProxmox VE 9.3 is based on Debian 13.8 &quot;Trixie&quot; and includes Linux kernel 7.0 as the stable default...<br />\n<br />\n<a class=\"link link--internal\" href=\"https://forum.proxmox.com/threads/proxmox-virtual-environment-9-3-released.187799/\">Read more</a></div>",
+          "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-9-3-released.187799/",
+          "category": "releases",
+          "vendor": "Proxmox",
+          "product": "Proxmox",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Proxmox Updates",
+          "published": "2026-11-25T19:42:22+00:00"
         },
         {
           "title": "New - Citrix Workspace app for Linux 2611 - Technology Preview",
@@ -97444,6 +97886,20 @@
           "published": "2026-11-12T23:30:00+00:00"
         },
         {
+          "title": "November 2026 Security Updates #3 for XCP-ng 8.3 LTS",
+          "version": "",
+          "summary": "Critical security update for XCP-ng 8.3 LTS. Including critical fixes for XAPI and kernel and a moderate severity fix for EDK2.",
+          "url": "https://xcp-ng.org/blog/2026/11/10/november-2026-security-updates-3-for-xcp-ng-8-3-lts/",
+          "category": "releases",
+          "vendor": "XCP-NG",
+          "product": "XCP-NG",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "XCP-NG Updates",
+          "published": "2026-11-11T00:40:04+00:00"
+        },
+        {
           "title": "New - NetScaler VPX FIPS Release (Maintenance Phase) 14.1 Build 73.56 for AWS",
           "version": "",
           "summary": "New downloads are available for NetScaler",
@@ -97612,6 +98068,20 @@
           "published": "2026-11-09T23:30:00+00:00"
         },
         {
+          "title": "November 2026 Security Updates #2 for XCP-ng 8.3 LTS",
+          "version": "",
+          "summary": "The fix for the critical Linux kernel vulnerability CVE-2026-98432, announced in our previous post, is now available. It can be triggered remotely on XCP-ng 8.3 hosts. Update and reboot as soon as possible,\n  or apply the mitigation until you can.",
+          "url": "https://xcp-ng.org/blog/2026/11/04/november-2026-security-updates-2-for-xcp-ng-8-3-lts/",
+          "category": "releases",
+          "vendor": "XCP-NG",
+          "product": "XCP-NG",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "XCP-NG Updates",
+          "published": "2026-11-04T19:10:20+00:00"
+        },
+        {
           "title": "FSLogix Release Notes - FSLogix",
           "version": "",
           "summary": "FSLogix Release Notes Summarize this article for me In this article Important An upcoming change to Windows, included in the April 2026 Windows Server update, the default Kerberos encryption type is changing from RC4 to AES-SHA1. For more information, see FSLogix pro... FSLogix 26.08 Version: 3.26.826.17182 Date published: August 31, 2026 Summary.",
@@ -97638,6 +98108,20 @@
           "cve": "",
           "source": "Citrix Tools",
           "published": "2026-11-03T23:30:00+00:00"
+        },
+        {
+          "title": "November 2026 Security and Maintenance Updates #1 for XCP-ng 8.3 LTS",
+          "version": "",
+          "summary": "Critical security update for XCP-ng 8.3 LTS, along with other maintenance updates.",
+          "url": "https://xcp-ng.org/blog/2026/11/03/november-2026-security-and-maintenance-updates-1-for-xcp-ng-8-3-lts/",
+          "category": "releases",
+          "vendor": "XCP-NG",
+          "product": "XCP-NG",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "XCP-NG Updates",
+          "published": "2026-11-03T18:45:18+00:00"
         },
         {
           "title": "New - Browser Content Redirection",
@@ -97736,6 +98220,48 @@
           "cve": "",
           "source": "Citrix Tools",
           "published": "2026-10-27T23:30:00+00:00"
+        },
+        {
+          "title": "Reading temperature of Intel CPUs by (carefully) making a hole in the Matrix",
+          "version": "",
+          "summary": "CPU temperature readings break under Xen on Intel. Teddy Astie explains why, and how XCP-ng now reads them with xenpm get-core-temp.",
+          "url": "https://xcp-ng.org/blog/2026/10/25/intel-cpu-temperature-xcp-ng/",
+          "category": "releases",
+          "vendor": "XCP-NG",
+          "product": "XCP-NG",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "XCP-NG Updates",
+          "published": "2026-10-25T14:00:08+00:00"
+        },
+        {
+          "title": "XCP-ng and Xen Orchestra on RISC-V: a progress report from the emulator",
+          "version": "",
+          "summary": "XCP-ng on RISC-V now runs in QEMU, managed by Xen Orchestra, with a Debian guest running Docker and K3s. It’s a prototype, and here’s where it stands.",
+          "url": "https://xcp-ng.org/blog/2026/10/23/xcp-ng-and-xen-orchestra-on-risc-v-a-progress-report-from-the-emulator/",
+          "category": "releases",
+          "vendor": "XCP-NG",
+          "product": "XCP-NG",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "XCP-NG Updates",
+          "published": "2026-10-23T15:00:06+00:00"
+        },
+        {
+          "title": "October 2026 Security Updates #3 for XCP-ng 8.3 LTS",
+          "version": "",
+          "summary": "New security and maintenance updates are available for XCP-ng 8.3 LTS. This updates the ca-certificates package to remove comprised CA intermediate.",
+          "url": "https://xcp-ng.org/blog/2026/10/22/october-2026-security-updates-3-for-xcp-ng-8-3-lts/",
+          "category": "releases",
+          "vendor": "XCP-NG",
+          "product": "XCP-NG",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "XCP-NG Updates",
+          "published": "2026-10-22T21:12:50+00:00"
         },
         {
           "title": "New - Citrix Workspace app 2610 for Windows",
@@ -97864,6 +98390,20 @@
           "published": "2026-10-13T23:30:00+00:00"
         },
         {
+          "title": "October 2026 Security Updates #2 for XCP-ng 8.3 LTS",
+          "version": "",
+          "summary": "New security and maintenance updates are available for XCP-ng 8.3 LTS. This includes update to Xen and tapdisk.",
+          "url": "https://xcp-ng.org/blog/2026/10/13/october-2026-security-updates-2-for-xcp-ng-8-3-lts/",
+          "category": "releases",
+          "vendor": "XCP-NG",
+          "product": "XCP-NG",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "XCP-NG Updates",
+          "published": "2026-10-13T21:04:20+00:00"
+        },
+        {
           "title": "Nutanix Move 6.3.3",
           "version": "",
           "summary": "Nutanix Move 6.3.3 introduces DirectPath, a new migration method that transfers virtual machine (VM) disk data directly from VMware ESXi to Nutanix AHV without requiring the VMware Virtual Disk Development Kit (VDDK). The release also includes security updates, UI improvements, and bug fixes. For administrators planning a migration, the most important consideration is deployment compatibility: Move 6.3.3 supports new deployments only. Review the detailed release notes before deploying any product updates. Action required: New deployments only Nutanix Move 6.3.3 cannot be installed through an upgrade from an earlier release. Upgrading from 6.3.3 to another version is also unsupported. Before deploying, administrators should review the supported platform versions, required VMware permissions, and known migration limitations. VM migrations using ESXi as the source require two permissions: Provisioning: Allow virtual machine download Cryptographic Operations: Direct Access Administrators should ensure the necessary permissions are configured before starting migrations. What's new and improved DirectPath: VM migration without VDDK DirectPath introduces a new approach to transferring VM disk data from VMware ESXi to Nutanix AHV. Instead of requiring VDDK, DirectPath transfers disk data directly between the source and destination platforms. This removes the VDDK dependency from the migration method. For infrastructure teams, DirectPath provides an additional option when planning ESXi-to-AHV migrations. Security, UI, and bug fixes Move 6.3.3 includes security improvements, user interface enhancements, and resolved issues. The release notes do not provide individual details for these changes. Availability and compatibility Move 6.3.3 supports the following platform versions: Platform Supported versions Nutanix AOS 6.10, 7.0, 7.3, 7.5, 7.6 Prism Central pc.2024.3, pc.7.3, pc.7.5, pc.7.6 VMware ESXi 6.5, 6.7, 7.0 (including Updates 1–3), 8.0 (including Updates 1 and 3) VMware vCenter 6.7, 7.0 (including Updates 1–3), 8.0, 8.0 Update 3, 9.0 ESXi hosts using a free license are not supported. The supported Nutanix VirtIO version is 1.2.5 . Known issues and migration considerations Several known issues may affect migration planning and cutover operations. DirectPath datastore naming conflicts. Migrations can fail when two clusters in the same datacenter contain datastores with identical names but different contents. To resolve this issue, assign unique datastore names and mount the datastore to another host as required. Cutover failures. If a cutover fails because target VM properties exceed available cluster resources, resizing the VM alone may not resolve the issue. Delete the previously created target VM from Prism Element or Prism Central before retrying the cutover. Secure Boot compatibility. CentOS 8.4 and 8.5 VMs configured with Secure Boot may fail to boot on AHV after migration. The documented workarounds are to disable Secure Boot or reset its keys th",
@@ -97918,6 +98458,34 @@
           "cve": "",
           "source": "Citrix Workspace App Updates",
           "published": "2026-10-06T23:30:00+00:00"
+        },
+        {
+          "title": "October 2026 Updates #1 for XCP-ng 8.3 LTS",
+          "version": "",
+          "summary": "New maintenance updates for XCP-ng 8.3 LTS bring much faster storage migration, better performance for large QCOW2 disks, storage reliability fixes, new Windows guest tools that fix a data corruption issue, and an update to OpenSSL 3.5, the current long-term support version.",
+          "url": "https://xcp-ng.org/blog/2026/10/05/october-2026-updates-1-for-xcp-ng-8-3-lts/",
+          "category": "releases",
+          "vendor": "XCP-NG",
+          "product": "XCP-NG",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "XCP-NG Updates",
+          "published": "2026-10-05T20:05:56+00:00"
+        },
+        {
+          "title": "Xen on RISC-V boots on the Spacemit K3: our first RVA23 board!",
+          "version": "",
+          "summary": "Xen now boots on the Spacemit K3, the first RVA23-compliant RISC-V board. A contributor from ISCAS picked up our P550 patches and booted a board we don't even have yet, which is exactly how open source hardware should work.",
+          "url": "https://xcp-ng.org/blog/2026/09/29/xen-on-riscv-boots-on-the-spacemit-k3-our-first-rva23-board/",
+          "category": "releases",
+          "vendor": "XCP-NG",
+          "product": "XCP-NG",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "XCP-NG Updates",
+          "published": "2026-09-29T19:00:30+00:00"
         },
         {
           "title": "New - Citrix Workspace app 2607 for Android",
@@ -98088,6 +98656,20 @@
           "published": "2026-09-10T23:30:00+00:00"
         },
         {
+          "title": "September 2026 Security Updates #1 for XCP-ng 8.3 LTS",
+          "version": "",
+          "summary": "New security and maintenance updates are available for XCP-ng 8.3 LTS. This includes update to Xen, oxenstored and blktap.",
+          "url": "https://xcp-ng.org/blog/2026/09/08/september-2026-security-updates-1-for-xcp-ng-8-3-lts/",
+          "category": "releases",
+          "vendor": "XCP-NG",
+          "product": "XCP-NG",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "XCP-NG Updates",
+          "published": "2026-09-08T19:07:29+00:00"
+        },
+        {
           "title": "New - NetScaler SDX Bundle (Maintenance Phase) 13.1-64.22",
           "version": "",
           "summary": "New downloads are available for NetScaler",
@@ -98100,6 +98682,20 @@
           "cve": "",
           "source": "Citrix NetScaler",
           "published": "2026-09-03T23:30:00+00:00"
+        },
+        {
+          "title": "Xen on RISC-V just ran on real hardware!",
+          "version": "",
+          "summary": "Xen now boots a guest domain on physical RISC-V hardware, not just in QEMU. The board we used ships a CPU designed before the hypervisor extension was ratified, which turned out to be the whole challenge.",
+          "url": "https://xcp-ng.org/blog/2026/09/03/xen-on-risc-v-just-ran-on-real-hardware/",
+          "category": "releases",
+          "vendor": "XCP-NG",
+          "product": "XCP-NG",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "XCP-NG Updates",
+          "published": "2026-09-03T13:00:27+00:00"
         },
         {
           "title": "New - Citrix Virtual Delivery Agent for macOS 2607",
@@ -98128,6 +98724,20 @@
           "cve": "",
           "source": "VMWare Updates",
           "published": "2026-09-03T08:12:20+00:00"
+        },
+        {
+          "title": "Proxmox announces global 24/7 enterprise support and launches Proxmox North America Inc.",
+          "version": "",
+          "summary": "<div class=\"bbWrapper\">We are pleased to share two major milestones that will help us better serve our customers and partners worldwide.<br />\n<br />\n<b>Global 24/7 enterprise support</b><br />\nStarting October 19, 2026, Proxmox Enterprise Support will be available around the clock, 365 days a year, across all time zones. Support will continue to be provided directly by Proxmox engineers, giving customers access to the people who develop and maintain our products. The expanded coverage applies to Proxmox Virtual Environment, Proxmox...<br />\n<br />\n<a class=\"link link--internal\" href=\"https://forum.proxmox.com/threads/proxmox-announces-global-24-7-enterprise-support-and-launches-proxmox-north-america-inc.186140/\">Read more</a></div>",
+          "url": "https://forum.proxmox.com/threads/proxmox-announces-global-24-7-enterprise-support-and-launches-proxmox-north-america-inc.186140/",
+          "category": "releases",
+          "vendor": "Proxmox",
+          "product": "Proxmox",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Proxmox Updates",
+          "published": "2026-09-02T21:28:18+00:00"
         },
         {
           "title": "New - Linux Virtual Delivery Agent 2607",
@@ -98620,6 +99230,20 @@
           "published": "2026-08-07T09:00:00+00:00"
         },
         {
+          "title": "Proxmox Virtual Environment now available for 64-bit ARM (arm64)!",
+          "version": "",
+          "summary": "<div class=\"bbWrapper\">We are excited to announce the first release of Proxmox Virtual Environment with official support for a second CPU architecture: 64-bit ARM (arm64/aarch64). Until now, Proxmox VE was available for x86-64 (amd64) only.<br />\n<br />\nProxmox VE 9.2 for arm64 shares the code base, package repositories, and release lifecycle with its x86-64 counterpart. It is built on Debian 13.5 &quot;Trixie&quot; with Linux kernel 7.0 as the stable default, and ships the same versions of our underlying key technologies, including...<br />\n<br />\n<a class=\"link link--internal\" href=\"https://forum.proxmox.com/threads/proxmox-virtual-environment-now-available-for-64-bit-arm-arm64.185526/\">Read more</a></div>",
+          "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-now-available-for-64-bit-arm-arm64.185526/",
+          "category": "releases",
+          "vendor": "Proxmox",
+          "product": "Proxmox",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Proxmox Updates",
+          "published": "2026-08-05T14:32:47+00:00"
+        },
+        {
           "title": "Nutanix Objects 5.4",
           "version": "",
           "summary": "Nutanix Objects 5.4 makes storage faster, upgrades smoother, and access control more flexible. This release also simplifies deployment by removing infrastructure dependencies and adds new APIs for easier automation. Review the detailed release notes before deploying any product updates. New Improve performance by removing load balancer VMs from supported AHV deployments, reducing infrastructure complexity while enabling unmanaged network deployments with manual network configuration. Reduce upgrade downtime with rolling upgrades that keep I/O disruption shorter during Nutanix Objects Service upgrades. Simplify MSP image management by automatically using the appropriate Microservices Platform (MSP) platform bundle for supported Prism Central and Objects versions. Protect data with more precise access controls by creating object-level bucket policies based on object name prefixes or tags directly from Prism Central, the CLI, or APIs. Automate more workflows with new v4 APIs for buckets, data movement targets, and storage backends. Improvements Deploy more flexibly by supporting unmanaged networks for AHV deployments without requiring an AHV-managed network. Modernize deployments and upgrades with improved compatibility between Nutanix Objects, Prism Central, and the MSP platform. Fixes Improve erasure coding performance by resolving an issue that could prevent the optimal strip size from being configured automatically on AOS 7.6 clusters using a 1N:2D configuration.",
@@ -98800,6 +99424,20 @@
           "cve": "",
           "source": "Citrix Workspace App Updates",
           "published": "2026-07-22T23:30:00+00:00"
+        },
+        {
+          "title": "New Debug Symbol (dbgsym) Package Repository",
+          "version": "",
+          "summary": "<div class=\"bbWrapper\">Today we&#039;re introducing a dedicated repository for debug symbol packages, reachable at <a class=\"link link--external\" href=\"https://dbgsym.proxmox.com/\" rel=\"noopener\" target=\"_blank\">https://dbgsym.proxmox.com/</a>.<br />\n<br />\nDebug symbol packages (named <code class=\"bbCodeInline\">&lt;package&gt;-dbgsym</code>) contain the detached debug information for their matching binary package. They are not needed for normal operation, but let tools such as <code class=\"bbCodeInline\">gdb</code>, <code class=\"bbCodeInline\">systemd-coredump</code> or <code class=\"bbCodeInline\">crash</code> produce useful backtraces when analyzing a crash or hang.<br />\n<br />\nEffective immediately, these packages are served from this separate...<br />\n<br />\n<a class=\"link link--internal\" href=\"https://forum.proxmox.com/threads/new-debug-symbol-dbgsym-package-repository.185189/\">Read more</a></div>",
+          "url": "https://forum.proxmox.com/threads/new-debug-symbol-dbgsym-package-repository.185189/",
+          "category": "releases",
+          "vendor": "Proxmox",
+          "product": "Proxmox",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Proxmox Updates",
+          "published": "2026-07-20T12:11:19+00:00"
         },
         {
           "title": "New - Citrix Workspace app for Linux - Certificate Identity Declaration SDK -2604",
@@ -99082,6 +99720,20 @@
           "published": "2026-06-11T23:30:00+00:00"
         },
         {
+          "title": "Proxmox Mail Gateway 9.1 released!",
+          "version": "",
+          "summary": "<div class=\"bbWrapper\">We are excited to announce the release of <b>Proxmox Mail Gateway 9.1</b>!<br />\n<br />\nThis release is based on Debian 13.5 &quot;Trixie&quot; and ships the Linux kernel 7.0 as the new stable default. It includes the latest versions of ZFS 2.4, PostgreSQL 17, SpamAssassin 4.0.2 (with updated rulesets), and ClamAV 1.4.4.<br />\n<br />\n<b>Some highlights of Proxmox Mail Gateway 9.1</b><br />\n<ul>\n<li>Several usability improvements for the spam quarantine, available in both the desktop and the mobile-friendly interface:<ul>\n<li>Mark mails...</li>\n</ul></li>\n</ul><br />\n<a class=\"link link--internal\" href=\"https://forum.proxmox.com/threads/proxmox-mail-gateway-9-1-released.184239/\">Read more</a></div>",
+          "url": "https://forum.proxmox.com/threads/proxmox-mail-gateway-9-1-released.184239/",
+          "category": "releases",
+          "vendor": "Proxmox",
+          "product": "Proxmox",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Proxmox Updates",
+          "published": "2026-06-11T17:00:56+00:00"
+        },
+        {
           "title": "New - Download UniconOS (eLux) packaging tool epkg",
           "version": "",
           "summary": "New downloads are available for Citrix UniconOS Download",
@@ -99166,6 +99818,20 @@
           "published": "2026-05-29T23:30:00+00:00"
         },
         {
+          "title": "Proxmox Datacenter Manager 1.1 released!",
+          "version": "",
+          "summary": "<div class=\"bbWrapper\">We are pleased to announce the release of Proxmox Datacenter Manager 1.1!<br />\n<br />\nThis point release focuses on expanding visibility and automation for large-scale, multi-site deployments. Our main focus for this iteration has been introducing integrated automation installation workflows and taking our first major steps toward comprehensive, cross-remote guest management. This helps you manage your virtualized environments safely and efficiently at scale.<br />\n<br />\nProxmox Datacenter Manager 1.1 is based on...<br />\n<br />\n<a class=\"link link--internal\" href=\"https://forum.proxmox.com/threads/proxmox-datacenter-manager-1-1-released.183902/\">Read more</a></div>",
+          "url": "https://forum.proxmox.com/threads/proxmox-datacenter-manager-1-1-released.183902/",
+          "category": "releases",
+          "vendor": "Proxmox",
+          "product": "Proxmox",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Proxmox Updates",
+          "published": "2026-05-28T16:48:12+00:00"
+        },
+        {
           "title": "2026-05-27: New ESXi 8.0 patch (Update 3j) released!",
           "version": "",
           "summary": "For details on imageprofiles and updated VIBs follow the <a href=\"https://esxi-patches.v-front.de/ESXi-8.0.0.html#2026-05-27\">link</a>.",
@@ -99220,6 +99886,20 @@
           "cve": "",
           "source": "Citrix Tools",
           "published": "2026-05-21T23:30:00+00:00"
+        },
+        {
+          "title": "Proxmox Virtual Environment 9.2 available!",
+          "version": "",
+          "summary": "<div class=\"bbWrapper\">We are excited to announce the release of Proxmox Virtual Environment 9.2. This release focuses heavily on platform refinement, stability, and core optimization.<br />\n<br />\nProxmox VE 9.2 is built on the robust Debian 13.5 &quot;Trixie&quot; and ships with Linux kernel 7.0 as the new stable default. In addition to core system enhancements, this update integrates the latest versions of our key underlying technologies, including QEMU 11.0, LXC 7.0, and ZFS 2.4. Storage capabilities have also been advanced with...<br />\n<br />\n<a class=\"link link--internal\" href=\"https://forum.proxmox.com/threads/proxmox-virtual-environment-9-2-available.183741/\">Read more</a></div>",
+          "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-9-2-available.183741/",
+          "category": "releases",
+          "vendor": "Proxmox",
+          "product": "Proxmox",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Proxmox Updates",
+          "published": "2026-05-21T18:04:14+00:00"
         },
         {
           "title": "2026-05-12: ESXi 9.1 (GA) was released.",
@@ -99514,6 +100194,20 @@
           "cve": "",
           "source": "Citrix DaaS Local",
           "published": "2026-04-29T21:00:00+00:00"
+        },
+        {
+          "title": "Proxmox Backup Server 4.2 released!",
+          "version": "",
+          "summary": "<div class=\"bbWrapper\">We&#039;re pleased to announce the release of <b>Proxmox Backup Server 4.2</b>.<br />\n<br />\nThis version is based on Debian 13.4 (&quot;Trixie&quot;), uses Linux kernel 7.0 as the new stable default for improved hardware support, and comes with ZFS 2.4 for reliable, enterprise-grade storage.<br />\n<br />\n<b>Here are the highlights</b><br />\n<ul>\n<li>Move groups and namespaces within a datastore for easier backup reorganization</li>\n<li>Server-side encryption/decryption for sync jobs</li>\n<li>Improved sync performance with concurrent group processing...</li>\n</ul><br />\n<a class=\"link link--internal\" href=\"https://forum.proxmox.com/threads/proxmox-backup-server-4-2-released.183129/\">Read more</a></div>",
+          "url": "https://forum.proxmox.com/threads/proxmox-backup-server-4-2-released.183129/",
+          "category": "releases",
+          "vendor": "Proxmox",
+          "product": "Proxmox",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Proxmox Updates",
+          "published": "2026-04-29T17:26:27+00:00"
         },
         {
           "title": "New - StoreFront 2603",
@@ -100452,6 +101146,20 @@
           "cve": "",
           "source": "Citrix Workspace App Updates",
           "published": "2026-01-12T23:30:00+00:00"
+        },
+        {
+          "title": "New Archive CDN for End-of-Life (EOL) Releases",
+          "version": "",
+          "summary": "<div class=\"bbWrapper\">Today, we announce the availability of a new archive CDN dedicated to the long-term archival of our old and End-of-Life (EOL) releases.<br />\nEffective immediately, this archive hosts all repositories for releases based on <b>Debian 10 (Buster) and older</b>.<br />\n<br />\nThe archive is reachable via the following URLs:<br />\n<ul>\n<li><a class=\"link link--external\" href=\"http://archive.proxmox.com/\" rel=\"noopener\" target=\"_blank\">http://archive.proxmox.com/</a></li>\n<li><a class=\"link link--external\" href=\"https://archive.proxmox.com/\" rel=\"noopener\" target=\"_blank\">https://archive.proxmox.com/</a></li>\n</ul><br />\nTo use the archive for an EOL release, you will need to change the domain in the apt repository configuration...<br />\n<br />\n<a class=\"link link--internal\" href=\"https://forum.proxmox.com/threads/new-archive-cdn-for-end-of-life-eol-releases.178957/\">Read more</a></div>",
+          "url": "https://forum.proxmox.com/threads/new-archive-cdn-for-end-of-life-eol-releases.178957/",
+          "category": "releases",
+          "vendor": "Proxmox",
+          "product": "Proxmox",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Proxmox Updates",
+          "published": "2026-01-09T22:43:29+00:00"
         },
         {
           "title": "New - Citrix Provisioning 2507 LTSR, Cumulative update 1",
@@ -103782,6 +104490,20 @@
           "published": "2026-12-15T01:45:31+00:00"
         },
         {
+          "title": "Proxmox adds Open-E as Solution Provider for high-availability ZFS storage",
+          "version": "",
+          "summary": "",
+          "url": "https://www.proxmox.com/en/about/company-details/press-releases/proxmox-ve-open-e-storage-integration",
+          "category": "blogs",
+          "vendor": "Proxmox",
+          "product": "Proxmox",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Proxmox Press Releases",
+          "published": "2026-12-14T14:58:51+00:00"
+        },
+        {
           "title": "NetScaler WAF Signatures Update v191",
           "version": "",
           "summary": "NetScaler has released a new version of its integrated Web App Firewall signatures to help customers mitigate several CVEs with varying CVSS scores.   CVE-2026-105519: Microsoft Internet Information Services (IIS) is a widely used web server platform for hosting websites, web applications, and services on Windows systems. IIS is affected by an improper path equivalence resolution vulnerability that can bypass ASP.NET Forms authentication and configuration-based access restrictions. Rated CVSS 8.1 (High), the vulnerability affects IIS deployments running on multiple Windows and Windows Server versions prior to the December 2026 security updates. Unauthenticated remote attackers can exploit this flaw through specially crafted HTTP requests to access protected resources and, under specific application configurations, execute arbitrary code on the affected server, potentially resulting in system compromise. The vulnerability is actively exploited and listed in CISA's Known Exploited Vulnerabilities catalog.     Signatures included in v191 Signature rule  CVE ID  Description  998041  CVE-2026-105519  WEB-MISC Microsoft IIS - Authentication Bypass Vulnerability Via Cookieless Session Path Traversal (CVE-2026-105519)    NetScaler customers can quickly import the above signatures to help reduce risk and lower exposure associated with these vulnerabilities. Signatures are compatible with NetScaler (formerly Citrix ADC) software versions 12.1, 13.0, 13.1, and 14.1.  NOTE: Software versions 11.1 and 12.0 are end of life, and you should consider upgrading for continued support. Learn more about the NetScaler software release lifecycle.    If you are already using NetScaler Web App Firewall with the signature auto-update feature enabled, verify that your signature file version is 191 or later and then follow these steps.  Search your signatures for &lt;number&gt;  Select the results with ID   Choose “Enable Rules” and click OK     NetScaler WAF Best Practices NetScaler recommends that WAF users always download the latest signature version, enable signature auto-update, and subscribe to receive signature alert notifications. NetScaler will continue to monitor this dynamic situation and provide updates as new mitigations become available.    Handling false positives If app availability is affected by false positives that result from the above mitigation policies, relaxations can be applied. NetScaler recommends the following modifications to the policy.     Modifications to NetScaler Web App Firewall Policy:  add policy patset exception_list  # (Example: bind policy patset exception_list “/exception_url”)   Prepend the existing WAF policy with:  HTTP.REQ.URL.CONTAINS_ANY(“exception_list”).NOT  # (Example:  set appfw policy my_WAF_policy q^HTTP.REQ.URL.CONTAINS_ANY(“exception_list”).NOT &amp;&amp; &lt;existing rule&gt;^  NOTE: Any endpoint covered by the exception_list may expose the associated assets to risks    Additional Information NetScaler Web App Firewall benefits from a single code base across all its form-factors (physical, virtual, bare-metal, and containers). This signature update applies to all form factors and deployment models of NetScaler Web App Firewall.  Learn more about NetScaler Web App Firewall. Read our alert articles and bot signature articles to learn more about NetScaler WAF signatures, and find out how you can receive signature alert notifications.  Please join the NetScaler Community today and engage with your peers to learn more about how they are protecting their businesses with NetScaler WAF.",
@@ -103936,6 +104658,20 @@
           "published": "2026-12-03T22:35:00+00:00"
         },
         {
+          "title": "Proxmox Datacenter Manager 1.2 streamlines multi-cluster operations with remote folders, guest consoles, and bulk actions",
+          "version": "",
+          "summary": "",
+          "url": "https://www.proxmox.com/en/about/company-details/press-releases/proxmox-datacenter-manager-1-2",
+          "category": "blogs",
+          "vendor": "Proxmox",
+          "product": "Proxmox",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Proxmox Press Releases",
+          "published": "2026-12-02T17:58:46+00:00"
+        },
+        {
           "title": "What is an agentic endpoint? A guide for IT leaders",
           "version": "",
           "summary": "What is an agentic endpoint? A guide for IT leaders",
@@ -103950,6 +104686,20 @@
           "published": "2026-12-01T21:28:58+00:00"
         },
         {
+          "title": "Proxmox welcomes TrueNAS as Solution Provider for OpenZFS-based storage",
+          "version": "",
+          "summary": "",
+          "url": "https://www.proxmox.com/en/about/company-details/press-releases/proxmox-ve-truenas-storage-integration",
+          "category": "blogs",
+          "vendor": "Proxmox",
+          "product": "Proxmox",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Proxmox Press Releases",
+          "published": "2026-12-01T20:49:04+00:00"
+        },
+        {
           "title": "How Do I: Build re-usable configuration templates with Ansible?",
           "version": "",
           "summary": "Most NetScaler Ansible projects start the same way. You write a playbook that creates a load balancing virtual server and a service group, it works, and you can rerun it whenever you need to. But only you run it, from your laptop, against one NetScaler, and the password sits in the inventory file next to the code. When production needs the same load balancer, the quickest option is to copy the playbook and edit it.  Over time those copies drift apart. Nobody can say for certain which one matches production, and the engineer who wrote them may have moved to another team.  This is where many NetScaler automation projects stall: the proof of concept works, but there's no clear path to something a team can share safely across environments.  This article covers the same ground as \"How Do I: Build Reusable NetScaler Configuration Templates with Terraform?\", using Ansible and the netscaler.adc collection instead. If you don't have a NetScaler on Google Cloud yet, start with “How Do I: Provision a NetScaler VPX on Google Cloud Using Terraform?\". which deploys the VPX used here.  In this article, we'll work through four use cases. Each one lives in its own folder under 3-reusable-ansible-config-templates in the NetScaler Automation Toolkit repository. You can dry run, configure, and tear down each one on its own, so start with the one that matches where you are today. Taken in order, each step makes the setup easier for a team to share and safer to run in production, ending with reusable roles that hold your organization's standards and one inventory per environment.   Why does this matter? The cost of a single-playbook, single-engineer setup is not paid on day one. It is paid the first time a run changes something nobody expected, or a change reaches production because someone pointed at the wrong inventory.  Use case  Folder  What it adds  Production-grade property  1. Simple  1-simple  One playbook configures an instance  Repeatable, previewable configuration  2. Secure  2-secure  Credentials in GCP Secret Manager  No secrets on disk or in logs  3. Roles  3-roles  A reusable role with the organisation's conventions  One definition of \"how we build a load balancer\"  4. Inventories per environment  4-inventories-per-environment  Shared roles and playbooks, one inventory per environment  Own credentials and settings per environment, no copied code    Each step keeps everything the previous one gave you and removes one failure mode:  Simple gives you configuration as code that you can preview and rerun, but only from one laptop, with the password in the inventory file.  Secure moves the credentials to Secret Manager, so no password sits on disk or shows up in logs.  Roles define how your organization builds a load balancer in one place. Change a convention in the role and every caller gets it.  Inventories per environment let dev and prod share the same roles and playbooks, while each keeps its own settings and NetScaler credentials.  In every use case, run the playbook with –check –diff before you make a change. It shows exactly what the run would change, attribute by attribute, before anything touches the appliance.    Prerequisites Component  Version / requirement  Notes  ansible-core  2.22  Pinned in requirements.txt  Python  3.13 or later  Tested on 3.14  Netscaler.adc collection  3.0.0  Pinned in requirements.yml; no NITRO SDK needed  Google.cloud collection  1.15.0  Use cases 2–4: gcp_secret_manager lookup  Python packages  requests, google-auth  For the Secret Manager lookup  NetScaler VPX  14.1-73.49  NSIP reachable over 443; one instance serves all four use cases  Backend web servers  Two per environment, Apache on port 80  Each answers Hello from backend service &lt;n&gt;  Google Cloud project  adc-pm-demo  Secret Manager API enabled    You also need:  A Linux or macOS control node. On Windows, use WSL — see the troubleshooting section for the /mnt/c caveat.  A GCP service account key, &lt;SA_KEY_FILE&gt;, with roles/secretmanager.secretAccessor on the secrets. Ansible keeps no state, so no storage role is needed.  The NetScaler public client VIP — the external address mapped to the private VIP 192.168.42.2 — to test traffic from a browser.  Install the control node once, from ansible/configuration/gcp. On Ubuntu, python3-venv is a separate package, and pip refuses to install into the system Python, so activate the virtual environment first:  sudo apt install -y python3-venv python3-pip  python3 -m venv ~/.venvs/netscaler-ansible &amp;&amp; source ~/.venvs/netscaler-ansible/bin/activate  python -m pip install -r requirements.txt  ansible-galaxy collection install -r requirements.yml  Create the secrets once, outside Ansible. Use case 2 and 3 use ns-*; use case 4 adds one pair per environment:  printf '%s' '&lt;COMMON_USER&gt;'     | gcloud secrets create ns-username      --data-file=-  printf '%s' '&lt;COMMON_PASSWORD&gt;' | gcloud secrets create ns-password      --data-file=-  printf '%s' '&lt;DEV_USER&gt;'        | gcloud secrets create dev-ns-username  --data-file=-  printf '%s' '&lt;DEV_PASSWORD&gt;'    | gcloud secrets create dev-ns-password  --data-file=-  printf '%s' '&lt;PROD_USER&gt;'       | gcloud secrets create prod-ns-username --data-file=-  printf '%s' '&lt;PROD_PASSWORD&gt;'   | gcloud secrets create prod-ns-password --data-file=-  Note: In the above command, although the value is piped through stdin to gcloud, the literal &lt;COMMON_USER&gt; is still written in the shell command itself. So, if you're trying to prevent the value appearing in a script, shell history, or CI logs, using an environment variable or silent input is preferable:   read -rsp \"Enter username for COMMON_USER: \" COMMON_USER    printf '%s' \"$COMMON_USER\" | gcloud secrets create ns-username --data-file=-    unset COMMON_USER     Plan your values Use cases 1–3 ship an inventory.yml.example; use case 4 ships a hosts.yml.example per environment. Copy each to its real name and fill it in — both are gitignored.  Value  Example  Used in  Nsip  &lt;NSIP&gt;  All — the same NetScaler throughout  gcp_project / gcp_service_account_file  adc-pm-demo / $HOME/&lt;SA_KEY_FILE&gt;  Use cases 2–4  netscaler_private_vip / cs_vip  192.168.42.2  1–3 on the lbvserver; 4 on the CS vserver  apps_private_ip_addresses / lb_backend_ips  [\"10.156.0.11\", \"10.156.0.10\"]  Backend members  lbvserver_name / lb_lbvserver_name  kk-ans-test-lb / kk-ans-dev-lb  LB creation  `secrets_ns_username_secret  dev-ns-username  Use case 4, per environment  &lt;VIP&gt;  &lt;PUBLIC_CLIENT_VIP&gt;  Public client VIP, for the browser tests    Key considerations before you begin 1. Tear down each use case before the next. All four bind to the same VIP, 192.168.42.2:80, and use cases 1–3 reuse kk-ans-test-lb and kk-ans-test-servicegroup.  2. There is no state file — the NetScaler is the source of truth. Every run reads the live configuration and compares it with what you declared. There is nothing to store, lock, or protect. The flip side: nothing remembers what a run created, so removal is an explicit teardown playbook that declares the same objects absent, and nothing stops two engineers running at once. Serialise runs in your pipeline.  3. --check --diff is your preview. --check asks every module what it would change without changing it. --diff shows the before and after of each attribute and binding. The netscaler.adc modules support both.  4. mode: desired makes bindings declarative. The netscaler.adc modules carry their bindings as options — servicegroup_servicegroupmember_binding, lbvserver_servicegroup_binding, csvserver_cspolicy_binding. With mode: desired, the module binds what is listed and unbinds anything else. A member someone added by hand shows up in –diff as drift, and the next run removes it.  5. Changes are not saved by default. The netscaler.adc modules change the running configuration; their save_config option defaults to false, and the playbooks here leave it that way. If a change must survive a reboot, add save_config: true to module_defaults, set NETSCALER_SAVE_CONFIG=true, or run save ns config on the appliance.  6. Pin everything. Requirements.txt pins ansible-core, and requirements.yml pins both collections. Unpinned versions are how two engineers end up running different module code against the same appliance.   Building it — four use cases Every use case follows the same loop: dry run with –check –diff, configure, verify on the NetScaler and in a browser, then tear down. Run everything from your control node.  Use case 1 — Simple: configure an instance 1-simple is the playbook everybody writes first: a service group and a vserver in one file, with the names written into the tasks.  a) Connection details are declared once for every netscaler.adc module in the play with module_defaults. The modules call NITRO from the control node, so the inventory sets ansible_connection: local — nothing runs on the appliance itself:  module_defaults:    group/netscaler.adc.default_args:      nsip: \"{{ nsip }}\"      nitro_user: \"{{ ns_username }}\"      nitro_pass: \"{{ ns_password }}\"      nitro_protocol: https      validate_certs: false        # ← the appliance still presents its default certificate  b) Members are bound inside the service group task, not one task per member. Pass a list of IP addresses, and mode: desired keeps the bound members equal to that list:  - name: Create the service group and bind the backend members    netscaler.adc.servicegroup:      state: present      servicegroupname: kk-ans-test-servicegroup      servicetype: HTTP      clttimeout: 40      servicegroup_servicegroupmember_binding:        mode: desired              # ← members not in the list are unbound        binding_members: \"{{ servicegroup_members }}\"  The netscaler.adc.lbvserver task follows the same shape: kk-ans-test-lb on netscaler_private_vip:80, round robin, with the service group bound through lbvserver_servicegroup_binding.  c) Prepare the inventory, then dry run. Nothing changes on the appliance; the service group and lbvserver tasks report changed, and –diff shows what they would set:  cd /1-simple  cp inventory.yml.example inventory.yml        # then edit  ansible-playbook site.yml --check --diff     d) Configure, then run the dry run again. The second dry run is the habit worth building: every task reports ok, so code and appliance agree and the playbook is idempotent:  ansible-playbook site.yml     e) Verify on the NetScaler. In the GUI, open Traffic Management &gt; Load Balancing &gt; Virtual Servers. kk-ans-test-lb should be UP on 192.168.42.2:80 with both members bound. Then browse to http://&lt;VIP&gt;/ and refresh: round robin alternates between Hello from backend service 1 and Hello from backend service 2.        f) Look at what it costs. The credentials are in plaintext in inventory.yml:  ns_username: \"nsroot\"  ns_password: \"&lt;NS_PASSWORD&gt;\"     # ← plaintext, next to the code  The gitignore keeps that file out of history, but every engineer keeps a private copy, and nobody can say which password a run used.  g) Tear down. With no state to destroy from, teardown.yml declares the same two objects absent — lbvserver first, then the service group it binds. Dry run it first; it is a change like any other:  ansible-playbook teardown.yml --check --diff  ansible-playbook teardown.yml      Use case 2 — Secure: handle credentials safely 2-secure changes one thing: the credentials come from GCP Secret Manager. The tasks are identical to use case 1 — securing the plumbing does not require touching the NetScaler configuration.    Use case 1  Use case 2  Where the password lives  Inventory.yml, on every laptop  One secret, with versions and an access log  Rotating it  Edit every copy of the inventory  Add a secret version; the next run uses it  What the console and logs show  Whatever a task prints  no_log: true hides the values  Onboarding a colleague  Hand over the password  Grant the service account; no password changes hands    a) Read the credentials once, before any NetScaler task. The inventory no longer holds ns_username or ns_password — only gcp_project and gcp_service_account_file:  pre_tasks:    - name: Read the NetScaler credentials from GCP Secret Manager      ansible.builtin.set_fact:        ns_username: \"{{ lookup('google.cloud.gcp_secret_manager', key='ns-username', project=gcp_project,                         auth_kind='serviceaccount', service_account_file=gcp_service_account_file) }}\"        ns_password: \"{{ lookup('google.cloud.gcp_secret_manager', key='ns-password', project=gcp_project,                         auth_kind='serviceaccount', service_account_file=gcp_service_account_file) }}\"      no_log: true                 # ← keeps the values out of the console and every log callback  module_defaults is unchanged — it still reads ns_username and ns_password, now set from Secret Manager. The password exists in memory for the duration of the run and nowhere else.  b) Prepare the inventory and dry run. The secret lookup runs first, then the same NetScaler tasks report what they would change:  cd /2-secure  cp inventory.yml.example inventory.yml        # then edit  ansible-playbook site.yml --check --diff     c) Configure, then dry run again to confirm changed=0:  ansible-playbook site.yml     d) Verify exactly as in use case 1: kk-ans-test-lb is UP, and http://&lt;VIP&gt;/ answers from both backends.  e) Check where the credentials live. In the Google Cloud console, open Security &gt; Secret Manager. ns-username and ns-password are the only copy, with versions and a rotation path.       f) Tear down. teardown.yml reads the same secrets, then removes the same two objects:  ansible-playbook teardown.yml --check --diff  ansible-playbook teardown.yml      Use case 3 — Roles: reusable code that fits the organisation's logic Use cases 1 and 2 describe this load balancer. A role describes how this organisation builds load balancers, which is the thing you actually want to reuse.    Use case 2  Use case 3  Object names  Written into the tasks  Inputs, set in the inventory  HTTP, port 80, round robin, timeout 40  Repeated in every playbook  Defined once in the role's vars/  A missing or misspelt input  Fails halfway, against the appliance  Fails before the first NetScaler call  Removal  A second, hand-maintained task list  The same role with lb_state: absent    The role follows the standard Ansible layout, and each file has one job:  roles/lb/  ├── defaults/main.yml         # optional inputs: lb_state, lb_backend_ips  ├── vars/main.yml             # the organisation's conventions  ├── meta/argument_specs.yml   # the input contract, checked before any task  ├── meta/main.yml             # role metadata  └── tasks/      ├── main.yml              # includes present.yml or absent.yml from lb_state      ├── present.yml           # build: members, service group, lbvserver      └── absent.yml            # remove: lbvserver, then service group  a) The tasks move into tasks/present.yml unchanged, except that the names and settings become variables:  - name: \"LB | Create lbvserver {{ lb_lbvserver_name }} and bind the service group\"    netscaler.adc.lbvserver:      state: present      name: \"{{ lb_lbvserver_name }}\"              # ← was kk-ans-test-lb      ipv46: \"{{ lb_vip }}\"      port: \"{{ lb_port }}\"      servicetype: \"{{ lb_servicetype }}\"      lbmethod: \"{{ lb_method }}\"  b) The organisation's conventions live in vars/main.yml. Role vars outrank inventory and play vars, so a caller cannot override them by accident. Change the timeout once here and every caller gets it:  lb_servicetype: HTTP  lb_port: 80  lb_method: ROUNDROBIN  lb_clttimeout: 40  lb_member_port: 80  lb_member_weight: 1  c) The role validates its inputs before any task runs. meta/argument_specs.yml declares the required inputs, their types, and the allowed values of lb_state — a missing name fails the run before it reaches the NetScaler:  argument_specs:    main:      options:        lb_state:             { type: str, choices: [present, absent] }        lb_vip:               { type: str, required: true }        lb_lbvserver_name:    { type: str, required: true }        lb_servicegroup_name: { type: str, required: true }        lb_backend_ips:       { type: list, elements: str }  d) The playbook shrinks to a single role call. Secrets are read as in use case 2, and teardown.yml is the same call with lb_state: absent:  roles:    - role: lb      vars:        lb_vip: \"{{ netscaler_private_vip }}\"        lb_lbvserver_name: \"{{ lbvserver_name }}\"        lb_servicegroup_name: \"{{ servicegroup_name }}\"        lb_backend_ips: \"{{ apps_private_ip_addresses }}\"  e) Prepare the inventory and dry run. The argument validation now runs first, and the task names carry the lb role prefix:  cd /3-roles  cp inventory.yml.example inventory.yml        # then edit  ansible-playbook site.yml --check --diff     f) Configure, then dry run again to confirm changed=0:  ansible-playbook site.yml     g) Verify on the NetScaler and in the browser as before. The vserver carries whatever name you set in lbvserver_name.  h) Tear down with the same role, in reverse:  ansible-playbook teardown.yml --check --diff  ansible-playbook teardown.yml        Use case 4 — Inventories per environment: the production-ready layout Use case 3 gave you one reusable role, but one inventory still describes one environment. To run dev and prod, you would copy the directory — and you are back to copies that drift. Use case 4 applies the standard Ansible multi-environment pattern: code is shared, environments are data.  4-inventories-per-environment/  ├── ansible.cfg                       # roles_path; no default inventory  ├── inventories/  │   ├── dev/  │   │   ├── hosts.yml                 # where: the NetScaler and its NSIP (gitignored)  │   │   └── group_vars/all.yml        # what: this environment's settings (committed)  │   ├── prod/                         # same shape as dev  │   └── common/                       # shared content switching layer  ├── playbooks/  │   ├── configure_lb.yml / remove_lb.yml    # every environment  │   └── configure_cs.yml / remove_cs.yml    # common only  └── roles/      ├── secrets/                      # reads one environment's credentials      ├── lb/                           # the load balancer standard      └── cs/                           # the content switching standard  One NetScaler serves all three inventories, each with its own NetScaler user:  Inventory  Creates  NetScaler credential (Secret Manager)  dev  kk-ans-dev-lb + service group, non-addressable  dev-ns-username / dev-ns-password  prod  kk-ans-prod-lb + service group, non-addressable  prod-ns-username / prod-ns-password  common  kk-ans-common-cs on the VIP  ns-username / ns-password    common is not an environment. It owns the VIP, routes http://&lt;VIP&gt;/dev/ and http://&lt;VIP&gt;/prod/ to their lbvservers, strips the prefix before the request reaches the backend (/dev/x becomes /x), and sends / and any other path to dev.  What makes this production ready:  Property  How the layout delivers it  Organisation standards in one place  Each role's vars/ holds the conventions; meta/argument_specs.yml is the contract every caller must meet  No copied code  Four shared playbooks; dev and prod differ only in group_vars  Environment isolation  Each inventory reads its own secret pair, so dev never holds the prod password, and the appliance audits each environment's user separately  No accidental prod changes  ansible.cfg has no default inventory — every run names its environment with -i  Reviewable change  group_vars hold no secrets and are committed, so an environment change is a pull request  Drift detection  Every binding uses mode: desired, so a dry run shows any manual change  Adding staging  A new folder under inventories/, a pair of secrets, one route — no new code    a) Environments are data. group_vars/all.yml sets the role inputs directly, so the playbooks carry no variable mapping:  secrets_gcp_project: \"adc-pm-demo\"  secrets_ns_username_secret: \"dev-ns-username\"  secrets_ns_password_secret: \"dev-ns-password\"    lb_lbvserver_name: \"kk-ans-dev-lb\"  lb_servicegroup_name: \"kk-ans-dev-servicegroup\"  lb_backend_ips:    - \"10.156.0.11\"    - \"10.156.0.10\"  b) Playbooks are shared. configure_lb.yml is the same file for dev, prod, and any environment you add. The inventory you pass decides which one it changes:  roles:    - secrets   # sets ns_username / ns_password from this environment's secrets    - lb        # inputs come from inventories/&lt;env&gt;/group_vars/all.yml  c) The roles carry the standards. The secrets role wraps the lookup from use case 2 and is now reused by every playbook. The lb role is the one from use case 3, with one addition: without lb_vip, it omits ipv46 and port, creating a non-addressable lbvserver that only content switching can reach. The cs role builds one action, one policy, and one prefix-stripping rewrite per route with loop, enables the LB, CS, and REWRITE features, and binds everything to the CS vserver with mode: desired:  - name: CS | Create one content switching policy per route    netscaler.adc.cspolicy:      state: present      policyname: \"{{ cs_vserver_name }}-{{ item.name }}-pol\"      rule: 'HTTP.REQ.URL.PATH.EQ(\"{{ item.path }}\") || HTTP.REQ.URL.PATH.STARTSWITH(\"{{ item.path }}/\")'      action: \"{{ cs_vserver_name }}-{{ item.name }}-act\"    loop: \"{{ cs_routes }}\"  d) The shared layer references environments; it does not copy them. common/group_vars/all.yml declares the routes against dev_env and prod_env, and configure_cs.yml loads the dev and prod group_vars under those names. A rename in dev reaches the routes automatically:  cs_routes:    - { name: dev,  path: /dev,  lbvserver_name: \"{{ dev_env.lb_lbvserver_name }}\",  priority: 100 }    - { name: prod, path: /prod, lbvserver_name: \"{{ prod_env.lb_lbvserver_name }}\", priority: 110 }  e) The appliance enforces the order. Before building anything, configure_cs.yml asks NITRO whether each target lbvserver exists, and stops if one is missing. The check is a read-only GET, so it runs even during –check, and no_log hides the credentials it carries:  - name: Pre-flight | Look up the dev and prod lbvservers on the NetScaler    ansible.builtin.uri:      url: \"https://{{ nsip }}/nitro/v1/config/lbvserver/{{ item.lbvserver_name }}\"      status_code: [200, 404]    check_mode: false    no_log: true    register: preflight    loop: \"{{ cs_routes }}\"  f) Prepare each inventory. Only hosts.yml is created by hand; the settings are already committed. On WSL (Windows) export ANSIBLE_CONFIG so Ansible finds roles/:  cd /4-inventories-per-environment  for env in dev prod common; do cp inventories/$env/hosts.yml.example inventories/$env/hosts.yml; done  export ANSIBLE_CONFIG=$PWD/ansible.cfg       g) Dry run and configure dev. The secrets role reads dev-ns-*, and the lb tasks create only kk-ans-dev-* objects:  ansible-playbook -i inventories/dev playbooks/configure_lb.yml --check --diff  ansible-playbook -i inventories/dev playbooks/configure_lb.yml      h) Dry run and configure prod with the same playbook. Its output shows only kk-ans-prod-* objects and prod-ns-* secrets:  ansible-playbook -i inventories/prod playbooks/configure_lb.yml --check --diff  ansible-playbook -i inventories/prod playbooks/configure_lb.yml      i) Dry run and configure common. The pre-flight passes, then the run enables the features and builds the two routes, the two rewrites, and the CS vserver with its bindings:  ansible-playbook -i inventories/common playbooks/configure_cs.yml     j) Verify on the NetScaler. kk-ans-common-cs is UP on 192.168.42.2:80 with both CS policies, both rewrite policies, and kk-ans-dev-lb as the default. Both lbvservers are non-addressable:  show cs vserver kk-ans-common-cs      ← two CS policies, two rewrite policies, default kk-ans-dev-lb  show lb vserver kk-ans-dev-lb         ← 0.0.0.0:0, UP      k) Test the traffic. Each path lands on its own environment's backends:  curl http://&lt;VIP&gt;/dev/     # ← dev backend  curl http://&lt;VIP&gt;/prod/    # ← prod backend  curl http://&lt;VIP&gt;/         # ← dev backend, through the fallback         l) Tear down in reverse order. common references both lbvservers, so it goes first:  ansible-playbook -i inventories/common playbooks/remove_cs.yml  ansible-playbook -i inventories/prod   playbooks/remove_lb.yml  ansible-playbook -i inventories/dev    playbooks/remove_lb.yml      Verify it worked Three checks that the structure — not just the configuration — is sound.  Every environment is clean. Before you tear down, dry run each inventory. All of them reporting changed=0 means code and appliance agree everywhere:  ansible-playbook -i inventories/prod playbooks/configure_lb.yml --check --diff    # ← changed=0 failed=0  Isolation holds. A dry run of prod after a change in dev's group_vars reports changed=0. Prod's run never reads dev's settings or credentials.  Drift is visible. In the GUI, bind an extra member to kk-ans-prod-servicegroup — the kind of quick fix someone makes during an incident. A prod dry run shows it as a binding to remove, and the next run restores what the code declares.   Common mistakes to avoid  Mistake  What happens  Fix  Running two use cases at once  Duplicate object or VIP errors on the NetScaler  Tear down before moving on  Configuring without a dry run  Changes nobody reviewed reach the appliance  –check –diff first, every time  Forgetting no_log on the secret lookup  The password prints in the console and in job logs  no_log: true on every task that touches a secret  Using mode: bind for members  Members removed from the list stay bound; drift is invisible  mode: desired  Putting conventions in defaults/  Any inventory can silently override the timeout or LB method  Conventions in vars/main.yml; inputs in defaults/  A default inventory in ansible.cfg  A forgotten -i changes whichever environment is the default  No default; every run names its inventory  Copying the playbook per environment  The copies drift apart  One playbook, one inventory per environment  Tearing down dev or prod before common  CS actions are left targeting a missing lbvserver  remove_cs.yml first  Leaving collections unpinned  Engineers and pipelines run different module code  Pin in requirements.yml   If something goes wrong a) ansible.cfg is ignored — Ansible warns it is being run in a world writable directory. Every folder under /mnt/c is world-writable in WSL. Use case 4 then reports the role 'secrets' was not found, and use cases 1–3 find no hosts. Clone the repository into the WSL filesystem, or point at the file explicitly:  export ANSIBLE_CONFIG=$PWD/ansible.cfg  b) error: externally-managed-environment from pip. Pip ran against the system Python. Activate the virtual environment first, and never use sudo pip:  source ~/.venvs/netscaler-ansible/bin/activate &amp;&amp; which python  c) couldn't resolve module/action 'netscaler.adc.lbvserver'. The collection is not installed for this environment. Install it from requirements.yml, then confirm the version:  ansible-galaxy collection install -r requirements.yml  ansible-galaxy collection list netscaler.adc  d) 403 or Permission denied from the gcp_secret_manager lookup. The service account lacks roles/secretmanager.secretAccessor on that secret, or the secret name in the inventory is wrong. Run the following command as your own user account:  gcloud secrets add-iam-policy-binding dev-ns-username \\    --member=serviceAccount:&lt;SA_EMAIL&gt; --role=roles/secretmanager.secretAccessor  e) Login failed or 401 from a netscaler.adc module. The secret holds a wrong or rotated password, or the user lacks permission for that object. Read the secret's latest version and log in to the GUI with it to confirm.  f) The run stops at argument validation. A required role input is missing or has the wrong type — for example, lb_lbvserver_name is not set in that inventory's group_vars. The error names the input; nothing reached the appliance.  g) configure_cs.yml stops at Pre-flight | Stop unless every target lbvserver exists. Dev or prod has not been configured yet. Run configure_lb.yml against both, then retry.  h) A second dry run still reports changed. The module and the appliance disagree on a value's format. Read the –diff to see which attribute differs, and match the value the appliance returns.  i) /dev/ reaches the dev backend unchanged. The Rewrite feature is off, so the policies are bound but never evaluated. The cs role enables it; re-run configure_cs.yml and check:  show ns feature                                    ← Rewrite should be ON  show rewrite policy kk-ans-common-cs-dev-strip-pol ← Hits should increase per request  j) The wrong environment got changed. Re-run that environment's configure_lb.yml to restore what its group_vars declare, then dry run to confirm changed=0. The appliance has no undo and Ansible keeps no record of the previous state, so take a NetScaler configuration backup before large changes.   Where to go next You now have a step-by-step path from a single playbook to a setup a team can share: start simple, move the credentials into Secret Manager, extract a role, then give each environment its own inventory. None of these steps changed the NetScaler configuration itself. They changed how that configuration is stored, shared, and applied.  To keep your code and your appliances in sync, dry run every inventory on a regular schedule and look into any change you didn't expect.  From here, natural next steps include:  A CI/CD pipeline that dry runs on every pull request and configures on merge, with an approval step before inventories/prod.  A separate Google Cloud service account per environment, so dev credentials can't read prod secrets.  If you manage NetScaler with Terraform instead, \"How Do I: Build Reusable NetScaler Configuration Templates with Terraform?\" walks through the same four steps using modules, remote state, and one directory per environment. Both articles use the NetScaler VPX deployed in \"How Do I: Provision a NetScaler VPX on Google Cloud Using Terraform?\".  In the next article in this series, \"How Do I: Convert Existing NetScaler Configurations to IaC Using nsconf2iac?\", we'll look at how to bring configurations you already have under code.  Full Lab Code  NetScaler Automation Toolkit  NetScaler ADC Ansible collection on GitHub  NetScaler ADC Ansible collection on Galaxy  Ansible — sample setup: inventories per environment  Ansible — validating role arguments  Ansible — check mode and diff mode  Which step is your team on today, passwords in the inventory, or a copy of the playbook per environment?",
@@ -103962,6 +104712,20 @@
           "cve": "",
           "source": "Citrix Tech Zone Blogs",
           "published": "2026-12-01T01:44:59+00:00"
+        },
+        {
+          "title": "Proxmox Virtual Environment 9.3 with focus on improved Enterprise storage experience",
+          "version": "",
+          "summary": "",
+          "url": "https://www.proxmox.com/en/about/company-details/press-releases/proxmox-virtual-environment-9-3",
+          "category": "blogs",
+          "vendor": "Proxmox",
+          "product": "Proxmox",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Proxmox Press Releases",
+          "published": "2026-11-25T17:57:58+00:00"
         },
         {
           "title": "Why cost cutting falls short in financial services IT",
@@ -104258,6 +105022,20 @@
           "published": "2026-11-06T01:21:01+00:00"
         },
         {
+          "title": "Proxmox expands enterprise storage options with Everpure FlashArray",
+          "version": "",
+          "summary": "",
+          "url": "https://www.proxmox.com/en/about/company-details/press-releases/proxmox-ve-everpure-flasharray",
+          "category": "blogs",
+          "vendor": "Proxmox",
+          "product": "Proxmox",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Proxmox Press Releases",
+          "published": "2026-11-05T21:24:03+00:00"
+        },
+        {
           "title": "Tokenomics: AI token spend control in Citrix SecurSpaces",
           "version": "",
           "summary": "Ask any platform owner what their organization spent on AI last quarter, and they can usually give you a precise number. Ask them which teams spent it, what models they ran, or what value those tokens delivered, and the room goes quiet.  AI token spend has quickly become one of the fastest-growing and least accountable lines in the modern engineering budget. Citrix SecurSpaces fixes this by tagging AI traffic directly at the source with user, project, and workspace metadata. The result? Total visibility into who is using what, and actual accountability for the spend.  Why AI costs outgrew traditional FinOpsEnterprise software costs used to be predictable because they were measurable. Cloud infrastructure went through the same growing pains years ago, spawning the entire discipline of FinOps. AI spending is following the same arc - just at breakneck speed, and without the right tooling in place.  Three main factors make tracking AI spend uniquely difficult:  Consumption isn't provisioned: Unlike servers or software seats, teams don't request tokens through procurement. A single developer prompt-engineering an agent can burn through millions of tokens in a single afternoon.  Usage rarely matches intent: A runaway retry loop, an inflated system prompt, or a massive context window can turn a trivial task into an expensive run. The developer sees a working result; finance sees an unexplained cost spike.  Data is siloed across vendors: Organizations routinely mix tools—GitHub Copilot in the IDE, Claude through a desktop agent, OpenAI in dev setups. Every vendor offers a dashboard, but each dashboard only knows about its own small piece of the pie.  When your CFO asks what caused last week's spending surge, you shouldn't have to spend a week stitching together vendor spreadsheets.  Capping spend isn't the answerWhen costs spike, the first reaction is often to panic and apply hard caps - limit daily budgets, restrict model access, and hope costs drop. But blunt caps are a hammer where you need a scalpel. They can't distinguish between a team shipping high-ROI product features and a team stuck in an infinite test loop.  The root issue isn't the total bill; it's attribution. Without attribution, usage grows unchecked with zero ownership. Finance can't allocate or forecast, so every budget discussion defaults back to arbitrary limits that throttle developer productivity.  With proper attribution, spending turns into a series of intentional business decisions. You can spot high-volume projects, evaluate whether a cheaper model would do the job, and charge costs back to individual team budgets—which changes developer behavior far more effectively than a company memo ever will.  Closing the visibility gapTraditional control points weren't built for AI traffic:  Endpoint &amp; VDI tools see a process opening an outbound TLS connection but have no idea what model or token count is involved.  Network controls see encrypted traffic headed to an AI host, but no cost metadata.  Provider dashboards show token counts but tie them to static API keys rather than individual engineers or project codes.  To bridge this gap, you need a system that captures traffic where user identity is already known, appends that context to every outgoing request, and hands it off to an AI gateway to enforce policy and export metrics.  That is precisely how Citrix SecurSpaces and the AI Gateway work together:   Because attribution happens inside the proxy, the setup remains completely provider-agnostic. Models, pricing, and gateway preferences will inevitably change over time - your underlying visibility infrastructure shouldn't have to.  Choosing an AI gateway Because Citrix SecurSpaces forwards requests with standard HTTP headers, you can pair it with whichever AI Gateway fits your stack:  1. NetScaler AI Gateway (Supported, Enterprise Native)  If you already rely on NetScaler for application delivery, extending it to LLM traffic is the most seamless path. It provides commercial support under your existing Citrix agreement, giving you a single pane of glass for both workspace management and traffic routing.  Token-Aware Rate Limiting: Rate-limit based on actual token consumption (TOKEN_RATE) using the x-user-id header provided by Citrix SecurSpaces, ensuring heavy prompt runs are throttled fairly without blocking light queries.  Built-in Observability: Native tracking for input, output, total tokens, tokens/min, and latency, with direct streaming to Splunk or Prometheus.  2. Agent Router (Open-Source, Flexible)  Formerly known as Envoy AI Gateway, Agent Router is an open-source project under the Agentic AI Foundation. It’s ideal for engineering teams looking for broad provider coverage and hands-on control over custom routing rules (including GitHub Copilot).  What the metadata headers look like Citrix SecurSpaces injects three simple HTTP headers into every outgoing AI request:  Metadata header  Default key Question answered User  x-user-id  Which developer originated the request? Project  x-project-id  Which product or business unit owns the spend? Workspace  x-workspace-id  Which dev environment hosted the session?  (Note: By default, x-project-id uses human-readable project names for easy reporting but can be toggled to numeric IDs if project names are internal or sensitive.)  What you can report on Because Citrix SecurSpaces focuses solely on request attribution and identity injection, it leaves logging and analytics to your AI Gateway. Citrix SecurSpaces tags and forwards requests without storing prompt text or payload contents, preserving code privacy.  Your reporting fidelity depends on the AI Gateway you choose, but a typical production stack provides rich visibility into usage metrics:  Standardized metric export: Open-source options like Agent Router emit OpenTelemetry-compliant Prometheus counters for input, output, and combined tokens - fully labeled by model and provider. NetScaler AI Gateway exports similar token counters, along with per-minute velocity and latency metrics, and streams natively to Splunk or Prometheus.  Pre-built dashboards: Citrix SecurSpaces includes a Grafana dashboard template ready to import. You can filter or slice every panel by model, project_id, or user_id.  Key dashboard metrics: Token Totals: Aggregate breakdown of input (prompt), output (completion), reasoning, and cached tokens.  Consumption Velocity: Real-time token consumption rates per minute across providers.  Performance &amp; Traffic: Total request rates, p95/p99 latency, and average token footprint per query.  Guardrail Enforcement: Rate-limit breach events, highlighting which users or projects hit token throttles.  Cost Allocation Breakdown: Dedicated visual panels showing exact spend distributions by developer, team project, or model choice.  High availability &amp; fail-safe routing:  Citrix SecurSpaces constantly monitors your AI Gateway's health. If an outage occurs, you can set traffic to either Fail-Open (bypassing the gateway to prevent developer downtime at the cost of temporary metrics loss) or Fail-Closed (blocking traffic to ensure unmonitored requests never slip through).  From raw data to predictable budgets Once you have clean attribution data streaming into Grafana or Splunk, you can take four concrete actions:  Shift to fair chargebacks: Share usage visibility with team leads first. After a quarter of established baselines, transition to actual budget chargebacks. Self-policing kicks in fast once teams see their actual impact.  Right-sizing model usage: Developers naturally default to flagship models for every task. Grouping token metrics by model makes it obvious where lighter, cheaper models (or cached prompts) could be routed instead.  Targeted guardrails: Instead of blunt global caps, set token rate limits per project or user. You restrict edge-case runaway loops without disrupting productive engineers.  Data-backed forecasting: Predict the cost of onboarding 50 new developers based on historical, per-user token consumption rather than finger-in-the-wind estimates.  How to get started You don't need to roll this out across your entire enterprise on day one.  Pick your highest-volume AI project.  Set up AI Gateway routing in Citrix SecurSpaces for that specific workspace (configuring the Gateway address, headers, provider endpoints, and health checks).  Observe one week of baseline traffic before setting any rate limits or policies.  Most organizations find surprising insights in their first 7 days, and decisions based on real data are always better than guessing.",
@@ -104410,6 +105188,20 @@
           "cve": "",
           "source": "Omnissa Tech Zone Blogs",
           "published": "2026-11-03T19:24:56+00:00"
+        },
+        {
+          "title": "Proxmox and Lightbits partner on native storage integration for Proxmox VE",
+          "version": "",
+          "summary": "",
+          "url": "https://www.proxmox.com/en/about/company-details/press-releases/proxmox-ve-lightbits-storage-integration",
+          "category": "blogs",
+          "vendor": "Proxmox",
+          "product": "Proxmox",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Proxmox Press Releases",
+          "published": "2026-10-29T00:18:17+00:00"
         },
         {
           "title": "How Do I: Plan and Execute NetScaler Upgrades with Console Upgrade Jobs?",
@@ -104986,6 +105778,20 @@
           "published": "2026-09-04T14:00:00+00:00"
         },
         {
+          "title": "Proxmox VE achieves Omnissa Horizon Ready Hypervisor Certification",
+          "version": "",
+          "summary": "",
+          "url": "https://www.proxmox.com/en/about/company-details/press-releases/proxmox-ve-omnissa-horizon-ready",
+          "category": "blogs",
+          "vendor": "Proxmox",
+          "product": "Proxmox",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Proxmox Press Releases",
+          "published": "2026-09-04T12:49:31+00:00"
+        },
+        {
           "title": "Microsoft Azure Virtual Desktop Hybrid is now generally available",
           "version": "",
           "summary": "<p><strong>Extend Azure Virtual Desktop to your on-premises environment. Run desktops where you need them. Manage on-premises session hosts from Azure. </strong></p>\n<p>Many organizations want to modernize their virtual desktop infrastructure but face practical constraints that make a full cloud migration difficult in the near term. Whether it's moving beyond the technical and operational limitations of their existing environment or bringing a more modern Windows experience to their users, organizations are looking for solutions that give them options without creating disruptions.</p>\n<p>Azure Virtual Desktop Hybrid addresses this challenge by enabling customers to bring the cloud-managed benefits of Azure Virtual Desktop to their existing on-premises environments while continuing to use current hardware, hypervisors, and operational processes.</p>\n<p>Today, we are announcing the <strong>general availability of Azure Virtual Desktop Hybrid</strong>, bringing the power of Azure Virtual Desktop to on-premises and edge environments.</p>\n<p>With Azure Virtual Desktop Hybrid, organizations can run session hosts in their own datacenter and on their own hypervisor using <strong>Azure Arc</strong>, while continuing to leverage the centralized <strong>control plane of Azure Virtual Desktop</strong>. This enables a consistent management and user experience, without requiring a full migration to the cloud.</p>\n<h4>Architecture overview</h4>\n<p>Azure Virtual Desktop Hybrid uses the following architecture:</p>\n<ul>\n<li><strong>Session hosts</strong> run in your datacenter on your hypervisor of choice.</li>\n<li><strong>Azure Arc</strong> connects those machines to Azure.</li>\n</ul>\n<p class=\"lia-indent-padding-left-30px\">The <strong>Azure Virtual Desktop Hybrid extension configures Azure Arc VMs</strong> as Azure Virtual Desktop session hosts.</p>\n<ul>\n<li>The<strong> Azure Virtual Desktop cloud service</strong> provides session brokering and user connectivity.</li>\n<li>Users access desktops and apps through <strong>Windows App</strong>.</li>\n</ul>\n<p>All communication is outbound over HTTPS, reducing network complexity and eliminating the need for inbound connectivity.</p>\n<img />\n<h4>Pricing model</h4>\n<p>Azure Virtual Desktop Hybrid is designed with a per-user pricing model that requires OS user entitlement licensing. To learn more about pricing and licensing entitlements for Azure Virtual Desktop, please visit: <a class=\"lia-external-url\" href=\"http://aka.ms/AVDPricingPage\" rel=\"noopener\" target=\"_blank\">aka.ms/AVDPricingPage</a>.</p>\n<p>Infrastructure costs (compute, storage, and networking) remain within the customer’s on-premises environment.</p>\n<h4>Feedback from customers and partners</h4>\n<p>Since preview, Azure Virtual Desktop Hybrid has generated interest from organizations modernizing legacy VDI and RDS environments. Customers are adopting Azure Virtual Desktop Hybrid to:</p>\n<ul>\n<li>Extend Azure Virtual Desktop into existing environments using VMware vSphere, Nutanix AHV, and Hyper-V hypervisors</li>\n<li>Enable phased cloud migration strategies that can occur on an organizations timetable of choice</li>\n<li>Maintain control over infrastructure while adopting cloud services through the security of on-premises hardware</li>\n</ul>\n<p>Partners are playing a key role in enabling these scenarios by:</p>\n<ul>\n<li>Helping customers confirm application and performance viability on Azure Virtual Desktop session hosts</li>\n<li>Delivering solutions that provide VM management and provisioning</li>\n<li>Additional session host management functionality (monitoring, performance optimization, etc.) to their Azure Virtual Desktop Hybrid estate</li>\n</ul>\n<h4>Partner perspectives</h4>\n<p><strong>Login VSI</strong></p>\n<blockquote>\n<p>\"Azure Virtual Desktop Hybrid reflects where enterprise end-user computing is heading toward models that respect the infrastructure organizations already depend on while opening the door to cloud innovation. From years of working with VDI teams, we know adoption succeeds when it meets organizations where they are, and together Microsoft and Login VSI give them exactly that, with Hydra providing the same consistent management layer across their cloud and on-premises Azure Virtual Desktop all-in-one. We are glad to support Microsoft and our shared customers as more of them make the move.\" <em>said John Vigeant, CEO, Login VSI</em></p>\n</blockquote>\n<p><strong>Nerdio</strong></p>\n<blockquote>\n<p>\"Many organizations aren't ready to fully move to the cloud today due to compliance requirements, cost constraints, and existing infrastructure investments. Azure Virtual Desktop Hybrid gives companies a more flexible path towards Windows 365, while Nerdio provides the desktop orchestration, automation, visibility, and operational controls IT teams need to modernize efficiently,\"<em> said Scott Manchester, Chief Product and Technology Officer, Nerdio</em></p>\n</blockquote>\n<p><strong>Nutanix</strong></p>\n<blockquote>\n<p>\"The general availability of Azure Virtual Desktop Hybrid marks an important milestone for customers seeking greater flexibility where desktops and data reside. Together, Microsoft and Nutanix enable organizations to combine the Azure modern desktop control plane with the performance, compliance, and operational control of Nutanix AHV. As a launch ecosystem partner, Nutanix is proud to help customers modernize VDI with more choice than ever before.\"<em> said Tarkan Maner, President and CCO, Nutanix</em></p>\n</blockquote>\n<h4>Deploy Azure Virtual Desktop Hybrid from the Azure portal</h4>\n<p>To get started with Azure Virtual Desktop Hybrid:</p>\n<ol>\n<li><strong>Create your VM using your preferred methods</strong></li>\n<li><a class=\"lia-external-url\" href=\"https://learn.microsoft.com/azure/network-watcher/connection-monitor-connected-machine-agent?tabs=WindowsScript\" rel=\"noopener\" target=\"_blank\"><strong>Install and configure Azure Arc</strong></a></li>\n<li><strong>Install the Azure Virtual Desktop Hybrid extension</strong></li>\n<li><strong>Select a host pool for the session host</strong></li>\n</ol>\n<p>These steps can be completed directly from the Azure portal and allow you to bring existing infrastructure into Azure Virtual Desktop.</p>\n<img />\n<h4>Get started today</h4>\n<ul>\n<li><strong><a class=\"lia-external-url\" href=\"https://www.microsoft.com/windows-365/reserve?msockid=0021ad7896ec68c6314fba79975669af\" rel=\"noopener\" target=\"_blank\">Sign up for Azure</a></strong> to begin deploying Azure Virtual Desktop Hybrid.</li>\n<li><strong>Read the </strong><a class=\"lia-external-url\" href=\"https://learn.microsoft.com/azure/virtual-desktop/hybrid-overview\" rel=\"noopener\" target=\"_blank\"><strong>Azure Virtual Desktop Hybrid documentation</strong></a> to explore architecture and deployment guidance.</li>\n<li><strong>Learn more about partner solutions</strong> from <a class=\"lia-external-url\" href=\"https://www.loginvsi.com/resources/blog/hydra-for-microsoft-azure-virtual-desktop-hybrid-on-hyper-v-reaches-general-availability/\" rel=\"noopener\" target=\"_blank\">Login VSI</a>, <a class=\"lia-external-url\" href=\"https://getnerdio.com/blog/nerdio-manager-now-supports-microsoft-azure-virtual-desktop-hybrid-one-platform-for-every-windows-cloud-deployment/\" rel=\"noopener\" target=\"_blank\">Nerdio</a>, and <a class=\"lia-external-url\" href=\"https://www.nutanix.com/blog/nutanix-support-for-azure-virtual-desktop-hybrid-is-now-generally-available\" rel=\"noopener\" target=\"_blank\">Nutanix</a> to accelerate your implementation.</li>\n</ul>\n<blockquote>\n<p>\"With Azure Virtual Desktop Hybrid, customers can modernize how they deliver Windows experiences without needing to transform everything at once. It provides the flexibility organizations need today and provides a path to <a class=\"lia-external-url\" href=\"https://www.microsoft.com/windows-365?msockid=2dd14b7c63126e3f12ff5ac76712600d\" rel=\"noopener\" target=\"_blank\">Windows 365</a> tomorrow,” <em>said Bhavya Chopra, Partner Director, Product Management Windows Cloud Experiences</em></p>\n</blockquote>\n<h4>Complement Azure Virtual Desktop Hybrid with Windows 365 Reserve</h4>\n<p>For customers using Azure Virtual Desktop Hybrid as part of a phased journey to Windows 365, Windows 365 Reserve provides a way to experience Windows 365 while workloads continue to run on existing on- premises session hosts. A temporary, preconfigured Reserve Cloud PC helps employees remain productive when their primary device or on-premises environment is unavailable, including during outages, ransomware incidents, or planned transitions. <a class=\"lia-external-url\" href=\"https://www.microsoft.com/windows-365/reserve?msockid=0021ad7896ec68c6314fba79975669af\" rel=\"noopener\" target=\"_blank\">Learn more about Windows 365 Reserve</a>.</p>",
@@ -104998,6 +105804,20 @@
           "cve": "",
           "source": "AVD What's New",
           "published": "2026-09-02T23:14:16+00:00"
+        },
+        {
+          "title": "Proxmox expands Enterprise Support to 24/7 and launches Proxmox North America Inc.",
+          "version": "",
+          "summary": "",
+          "url": "https://www.proxmox.com/en/about/company-details/press-releases/proxmox-24-7-support-and-proxmox-north-america",
+          "category": "blogs",
+          "vendor": "Proxmox",
+          "product": "Proxmox",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Proxmox Press Releases",
+          "published": "2026-09-02T14:37:25+00:00"
         },
         {
           "title": "Omnissa marks fourth year as a leader in Gartner DaaS report",
@@ -105280,6 +106100,20 @@
           "published": "2026-08-06T22:03:39+00:00"
         },
         {
+          "title": "Proxmox Virtual Environment launches official Arm64 Support",
+          "version": "",
+          "summary": "",
+          "url": "https://www.proxmox.com/en/about/company-details/press-releases/proxmox-virtual-environment-launches-official-arm64-support",
+          "category": "blogs",
+          "vendor": "Proxmox",
+          "product": "Proxmox",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Proxmox Press Releases",
+          "published": "2026-08-05T12:17:51+00:00"
+        },
+        {
           "title": "Expanded Workspace ONE offerings in FedRAMP",
           "version": "",
           "summary": "Expanded Workspace ONE offerings in FedRAMP",
@@ -105306,6 +106140,20 @@
           "cve": "",
           "source": "Omnissa Tech Zone Blogs",
           "published": "2026-07-29T20:06:00+00:00"
+        },
+        {
+          "title": "Proxmox VE delivers high-availability infrastructure management for NVIDIA Mission Control AI factories",
+          "version": "",
+          "summary": "",
+          "url": "https://www.proxmox.com/en/about/company-details/press-releases/proxmox-ve-for-nvidia-mission-control-ai-factories",
+          "category": "blogs",
+          "vendor": "Proxmox",
+          "product": "Proxmox",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Proxmox Press Releases",
+          "published": "2026-07-28T14:10:42+00:00"
         },
         {
           "title": "Omnissa Monitor unifies visibility for on-premises Horizon 8",
@@ -105476,6 +106324,20 @@
           "published": "2026-06-23T19:49:35+00:00"
         },
         {
+          "title": "Proxmox welcomes Zabbix as Solution Provider for comprehensive infrastructure monitoring",
+          "version": "",
+          "summary": "",
+          "url": "https://www.proxmox.com/en/about/company-details/press-releases/zabbix",
+          "category": "blogs",
+          "vendor": "Proxmox",
+          "product": "Proxmox",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Proxmox Press Releases",
+          "published": "2026-06-23T14:24:20+00:00"
+        },
+        {
           "title": "Federal efficiency: Maximize productivity and cut IT costs",
           "version": "",
           "summary": "Federal efficiency: Maximize productivity and cut IT costs",
@@ -105516,6 +106378,20 @@
           "cve": "",
           "source": "Omnissa Tech Zone Blogs",
           "published": "2026-06-11T18:00:00+00:00"
+        },
+        {
+          "title": "Proxmox Mail Gateway 9.1 released",
+          "version": "",
+          "summary": "",
+          "url": "https://www.proxmox.com/en/about/company-details/press-releases/proxmox-mail-gateway-9-1",
+          "category": "blogs",
+          "vendor": "Proxmox",
+          "product": "Proxmox",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Proxmox Press Releases",
+          "published": "2026-06-11T12:00:00+00:00"
         },
         {
           "title": "Omnissa earns 2nd Leader position in Gartner DEX report",
@@ -105588,6 +106464,20 @@
           "published": "2026-05-29T19:35:02+00:00"
         },
         {
+          "title": "Proxmox Datacenter Manager 1.1 available",
+          "version": "",
+          "summary": "",
+          "url": "https://www.proxmox.com/en/about/company-details/press-releases/proxmox-datacenter-manager-1-1",
+          "category": "blogs",
+          "vendor": "Proxmox",
+          "product": "Proxmox",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Proxmox Press Releases",
+          "published": "2026-05-28T13:17:43+00:00"
+        },
+        {
           "title": "Workspace ONE launches new macOS app repository",
           "version": "",
           "summary": "Workspace ONE launches new macOS app repository",
@@ -105628,6 +106518,20 @@
           "cve": "",
           "source": "Omnissa Tech Zone Blogs",
           "published": "2026-05-22T20:10:50+00:00"
+        },
+        {
+          "title": "Proxmox Virtual Environment 9.2 with Dynamic Load Balancer released",
+          "version": "",
+          "summary": "",
+          "url": "https://www.proxmox.com/en/about/company-details/press-releases/proxmox-virtual-environment-9-2",
+          "category": "blogs",
+          "vendor": "Proxmox",
+          "product": "Proxmox",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Proxmox Press Releases",
+          "published": "2026-05-21T12:32:09+00:00"
         },
         {
           "title": "Omnissa achieves FedRAMP High ATO for Workspace ONE",
@@ -105770,6 +106674,34 @@
           "published": "2026-05-01T23:15:06+00:00"
         },
         {
+          "title": "Proxmox Backup Server 4.2 released",
+          "version": "",
+          "summary": "",
+          "url": "https://www.proxmox.com/en/about/company-details/press-releases/proxmox-backup-server-4-2",
+          "category": "blogs",
+          "vendor": "Proxmox",
+          "product": "Proxmox",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Proxmox Press Releases",
+          "published": "2026-04-28T15:44:29+00:00"
+        },
+        {
+          "title": "Proxmox expands storage options for enterprises with native StorPool integration",
+          "version": "",
+          "summary": "",
+          "url": "https://www.proxmox.com/en/about/company-details/press-releases/storpool",
+          "category": "blogs",
+          "vendor": "Proxmox",
+          "product": "Proxmox",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Proxmox Press Releases",
+          "published": "2026-04-27T14:08:00+00:00"
+        },
+        {
           "title": "DEX for mobile isn’t new, getting it right is.",
           "version": "",
           "summary": "DEX for mobile isn’t new, getting it right is.",
@@ -105852,6 +106784,20 @@
           "cve": "",
           "source": "AVD What's New",
           "published": "2026-04-16T21:00:12+00:00"
+        },
+        {
+          "title": "Proxmox and Kasm Technologies partner to deliver secure, open-source VDI and web-native workspaces",
+          "version": "",
+          "summary": "",
+          "url": "https://www.proxmox.com/en/about/company-details/press-releases/kasm-en",
+          "category": "blogs",
+          "vendor": "Proxmox",
+          "product": "Proxmox",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Proxmox Press Releases",
+          "published": "2026-04-15T17:32:15+00:00"
         },
         {
           "title": "ITE and Omnissa shape Singapore’s future workforce",
@@ -106146,6 +107092,20 @@
           "cve": "",
           "source": "Omnissa Tech Zone Blogs",
           "published": "2026-03-04T04:11:27+00:00"
+        },
+        {
+          "title": "Proxmox expands enterprise ecosystem with native NAKIVO integration to simplify data center modernization",
+          "version": "",
+          "summary": "",
+          "url": "https://www.proxmox.com/en/about/company-details/press-releases/nakivo",
+          "category": "blogs",
+          "vendor": "Proxmox",
+          "product": "Proxmox",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Proxmox Press Releases",
+          "published": "2026-03-03T22:31:44+00:00"
         },
         {
           "title": "Boost Horizon performance with special UEM & DEX bundle",
