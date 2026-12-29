@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T23:54:12.189840+00:00",
+  "generated": "2026-12-29T00:09:10.011204+00:00",
   "article_count": 7416,
   "days_to_keep": 365,
   "latest_releases": [
@@ -105845,7 +105845,7 @@
           "cvss": "",
           "cve": "",
           "source": "Citrix Tech Zone Blogs",
-          "published": "2026-12-29T04:53:26+00:00"
+          "published": "2026-12-29T04:53:00+00:00"
         },
         {
           "title": "Notice of Security Incident: Citrix Endpoint Management Cloud Service",
