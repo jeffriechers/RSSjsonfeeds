@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-29T09:54:08.354880+00:00",
-  "article_count": 7417,
+  "generated": "2026-12-29T10:09:08.673464+00:00",
+  "article_count": 7411,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -4360,7 +4360,7 @@
     {
       "title": "Prerequisites for FSLogix - FSLogix",
       "version": "",
-      "summary": "Prerequisites Summarize this article for me In this article Important An upcoming change to Windows, included in the April 2026 Windows Server update, the default Kerberos encryption type is changing from RC4 to AES-SHA1. Note We recommend customers upgrade to the latest version of FSLogix as quickly as... FSLogix provides hotfix releases that.",
+      "summary": "Prerequisites Summarize this article for me In this article Important An upcoming change to Windows, included in the April 2026 Windows Server update, the default Kerberos encryption type is changing from RC4 to AES-SHA1.  ...rs upgrade to the latest version of FSLogix as quickly as their deployment processFSLogix provides hotfix releases that.",
       "url": "https://learn.microsoft.com/en-us/fslogix/overview-prerequisites",
       "category": "releases",
       "vendor": "Microsoft",
@@ -5014,90 +5014,6 @@
       "cve": "",
       "source": "Citrix DaaS Local",
       "published": "2025-12-29T21:00:00+00:00"
-    },
-    {
-      "title": "New - Citrix Virtual Apps and Desktops 7 2511, All Editions",
-      "version": "",
-      "summary": "New downloads are available for Citrix DaaS Local",
-      "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-alleditions-2511.html",
-      "category": "releases",
-      "vendor": "Citrix",
-      "product": "Citrix DaaS",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Citrix DaaS Local",
-      "published": "2025-12-29T10:00:00+00:00"
-    },
-    {
-      "title": "New - Citrix Virtual Apps and Desktops 7 2511, Premium Edition Components",
-      "version": "",
-      "summary": "New downloads are available for Citrix DaaS Local",
-      "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/edition-software/premium-2511.html",
-      "category": "releases",
-      "vendor": "Citrix",
-      "product": "Citrix DaaS",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Citrix DaaS Local",
-      "published": "2025-12-29T10:00:00+00:00"
-    },
-    {
-      "title": "New - Citrix Virtual Desktops 7 2511, Standard Edition Components",
-      "version": "",
-      "summary": "New downloads are available for Citrix DaaS Local",
-      "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/edition-software/cvd-standard-2511.html",
-      "category": "releases",
-      "vendor": "Citrix",
-      "product": "Citrix DaaS",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Citrix DaaS Local",
-      "published": "2025-12-29T10:00:00+00:00"
-    },
-    {
-      "title": "New - Citrix Virtual Apps and Desktops 7 2511, Advanced Edition Components",
-      "version": "",
-      "summary": "New downloads are available for Citrix DaaS Local",
-      "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/edition-software/advanced-2511.html",
-      "category": "releases",
-      "vendor": "Citrix",
-      "product": "Citrix DaaS",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Citrix DaaS Local",
-      "published": "2025-12-29T10:00:00+00:00"
-    },
-    {
-      "title": "New - Linux Virtual Delivery Agent 2511",
-      "version": "",
-      "summary": "New downloads are available for Citrix DaaS Local",
-      "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/linux-vda-2511.html",
-      "category": "releases",
-      "vendor": "Citrix",
-      "product": "Citrix DaaS",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Citrix DaaS Local",
-      "published": "2025-12-29T10:00:00+00:00"
-    },
-    {
-      "title": "New - StoreFront 2511",
-      "version": "",
-      "summary": "New downloads are available for Citrix StoreFront Local",
-      "url": "http://www.citrix.com/downloads/storefront/product-software/storefront-2511.html",
-      "category": "releases",
-      "vendor": "Citrix",
-      "product": "StoreFront",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Citrix StoreFront Local",
-      "published": "2025-12-29T10:00:00+00:00"
     }
   ],
   "release_activity": [
@@ -5111,7 +5027,7 @@
     },
     {
       "product": "Citrix DaaS",
-      "count": 63
+      "count": 58
     },
     {
       "product": "UniconOS",
@@ -5142,12 +5058,12 @@
       "count": 9
     },
     {
-      "product": "StoreFront",
+      "product": "NetScaler Console",
       "count": 8
     },
     {
-      "product": "NetScaler Console",
-      "count": 8
+      "product": "StoreFront",
+      "count": 7
     },
     {
       "product": "Provisioning Services",
@@ -102032,7 +101948,7 @@
         {
           "title": "Prerequisites for FSLogix - FSLogix",
           "version": "",
-          "summary": "Prerequisites Summarize this article for me In this article Important An upcoming change to Windows, included in the April 2026 Windows Server update, the default Kerberos encryption type is changing from RC4 to AES-SHA1. Note We recommend customers upgrade to the latest version of FSLogix as quickly as... FSLogix provides hotfix releases that.",
+          "summary": "Prerequisites Summarize this article for me In this article Important An upcoming change to Windows, included in the April 2026 Windows Server update, the default Kerberos encryption type is changing from RC4 to AES-SHA1.  ...rs upgrade to the latest version of FSLogix as quickly as their deployment processFSLogix provides hotfix releases that.",
           "url": "https://learn.microsoft.com/en-us/fslogix/overview-prerequisites",
           "category": "releases",
           "vendor": "Microsoft",
@@ -102686,90 +102602,6 @@
           "cve": "",
           "source": "Citrix DaaS Local",
           "published": "2025-12-29T21:00:00+00:00"
-        },
-        {
-          "title": "New - Citrix Virtual Apps and Desktops 7 2511, All Editions",
-          "version": "",
-          "summary": "New downloads are available for Citrix DaaS Local",
-          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/product-software/citrix-virtual-apps-and-desktops-alleditions-2511.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Citrix DaaS",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix DaaS Local",
-          "published": "2025-12-29T10:00:00+00:00"
-        },
-        {
-          "title": "New - Citrix Virtual Apps and Desktops 7 2511, Premium Edition Components",
-          "version": "",
-          "summary": "New downloads are available for Citrix DaaS Local",
-          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/edition-software/premium-2511.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Citrix DaaS",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix DaaS Local",
-          "published": "2025-12-29T10:00:00+00:00"
-        },
-        {
-          "title": "New - Citrix Virtual Desktops 7 2511, Standard Edition Components",
-          "version": "",
-          "summary": "New downloads are available for Citrix DaaS Local",
-          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/edition-software/cvd-standard-2511.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Citrix DaaS",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix DaaS Local",
-          "published": "2025-12-29T10:00:00+00:00"
-        },
-        {
-          "title": "New - Citrix Virtual Apps and Desktops 7 2511, Advanced Edition Components",
-          "version": "",
-          "summary": "New downloads are available for Citrix DaaS Local",
-          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/edition-software/advanced-2511.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Citrix DaaS",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix DaaS Local",
-          "published": "2025-12-29T10:00:00+00:00"
-        },
-        {
-          "title": "New - Linux Virtual Delivery Agent 2511",
-          "version": "",
-          "summary": "New downloads are available for Citrix DaaS Local",
-          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/linux-vda-2511.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Citrix DaaS",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix DaaS Local",
-          "published": "2025-12-29T10:00:00+00:00"
-        },
-        {
-          "title": "New - StoreFront 2511",
-          "version": "",
-          "summary": "New downloads are available for Citrix StoreFront Local",
-          "url": "http://www.citrix.com/downloads/storefront/product-software/storefront-2511.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "StoreFront",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix StoreFront Local",
-          "published": "2025-12-29T10:00:00+00:00"
         }
       ]
     },
