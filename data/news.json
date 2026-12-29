@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-29T18:09:12.108962+00:00",
-  "article_count": 7411,
+  "generated": "2026-12-29T18:24:10.806879+00:00",
+  "article_count": 7412,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -5102,6 +5102,20 @@
     "security": {
       "title": "Security Advisories",
       "items": [
+        {
+          "title": "CVE-2018-8256 Microsoft PowerShell Remote Code Execution Vulnerability",
+          "version": "",
+          "summary": "Updated an acknowledgement. This is an informational change only.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2018-8256",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2018-8256",
+          "source": "Microsoft CVE",
+          "published": "2026-12-29T21:00:00+00:00"
+        },
         {
           "title": "CVE-2026-69572 Windows SMB Client Information Disclosure Vulnerability",
           "version": "",
@@ -40481,6 +40495,34 @@
           "published": "2026-12-07T14:14:23+00:00"
         },
         {
+          "title": "Chromium CVE-2026-91745: Use after free",
+          "version": "",
+          "summary": "Information published.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-91745",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2026-91745",
+          "source": "Microsoft CVE",
+          "published": "2026-12-06T14:32:02+00:00"
+        },
+        {
+          "title": "Chromium CVE-2026-91728: Integer overflow",
+          "version": "",
+          "summary": "Information published.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-91728",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2026-91728",
+          "source": "Microsoft CVE",
+          "published": "2026-12-06T14:31:54+00:00"
+        },
+        {
           "title": "Chromium CVE-2026-87625: Use after free in V8",
           "version": "",
           "summary": "Information published.",
@@ -59213,6 +59255,20 @@
           "published": "2026-11-10T21:00:00+00:00"
         },
         {
+          "title": "CVE-2026-62694 Windows Installer Elevation of Privilege Vulnerability",
+          "version": "",
+          "summary": "Updated an acknowledgement. This is an informational change only.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62694",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2026-62694",
+          "source": "Microsoft CVE",
+          "published": "2026-11-10T21:00:00+00:00"
+        },
+        {
           "title": "CVE-2026-85360 Windows Kernel Elevation of Privilege Vulnerability",
           "version": "",
           "summary": "Updated an acknowledgement. This is an informational change only.",
@@ -59307,6 +59363,20 @@
           "severity": "",
           "cvss": "",
           "cve": "CVE-2026-69492",
+          "source": "Microsoft CVE",
+          "published": "2026-11-10T21:00:00+00:00"
+        },
+        {
+          "title": "CVE-2026-56172 Windows VHD miniport driver Elevation of Privilege Vulnerability",
+          "version": "",
+          "summary": "Updated an acknowledgement. This is an informational change only.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-56172",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2026-56172",
           "source": "Microsoft CVE",
           "published": "2026-11-10T21:00:00+00:00"
         },
@@ -69527,6 +69597,20 @@
           "severity": "",
           "cvss": "",
           "cve": "CVE-2026-32176",
+          "source": "Microsoft CVE",
+          "published": "2026-10-14T19:00:00+00:00"
+        },
+        {
+          "title": "CVE-2026-62755 Windows DHCP Client Elevation of Privilege Vulnerability",
+          "version": "",
+          "summary": "Updated an acknowledgement. This is an informational change only.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62755",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2026-62755",
           "source": "Microsoft CVE",
           "published": "2026-10-14T19:00:00+00:00"
         },
@@ -89369,6 +89453,20 @@
           "published": "2026-10-12T13:44:03+00:00"
         },
         {
+          "title": "CVE-2026-68880 Windows Win32k Elevation of Privilege Vulnerability",
+          "version": "",
+          "summary": "Updated an acknowledgement. This is an informational change only.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-68880",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2026-68880",
+          "source": "Microsoft CVE",
+          "published": "2026-10-09T19:00:00+00:00"
+        },
+        {
           "title": "CVE-2026-69277 Microsoft Local Security Authority (LSA) Server Elevation of Privilege Vulnerability",
           "version": "",
           "summary": "Updated an acknowledgement. This is an informational change only.",
@@ -89407,6 +89505,20 @@
           "severity": "",
           "cvss": "",
           "cve": "CVE-2026-50696",
+          "source": "Microsoft CVE",
+          "published": "2026-10-09T19:00:00+00:00"
+        },
+        {
+          "title": "CVE-2026-62688 Windows MIDI Service Module Elevation of Privileges Vulnerability",
+          "version": "",
+          "summary": "Updated an acknowledgement. This is an informational change only.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62688",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2026-62688",
           "source": "Microsoft CVE",
           "published": "2026-10-09T19:00:00+00:00"
         },
@@ -89827,6 +89939,20 @@
           "severity": "",
           "cvss": "",
           "cve": "CVE-2026-50677",
+          "source": "Microsoft CVE",
+          "published": "2026-10-09T19:00:00+00:00"
+        },
+        {
+          "title": "CVE-2026-50375 DirectX Graphics Kernel Elevation of Privilege Vulnerability",
+          "version": "",
+          "summary": "Updated an acknowledgement. This is an informational change only.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50375",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2026-50375",
           "source": "Microsoft CVE",
           "published": "2026-10-09T19:00:00+00:00"
         },
@@ -90657,90 +90783,6 @@
           "published": "2026-09-29T21:17:13+00:00"
         },
         {
-          "title": "CVE-2026-62694 Windows Installer Elevation of Privilege Vulnerability",
-          "version": "",
-          "summary": "Updated an acknowledgement. This is an informational change only.",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62694",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-62694",
-          "source": "Microsoft CVE",
-          "published": "2026-09-29T19:00:00+00:00"
-        },
-        {
-          "title": "CVE-2026-56172 Windows VHD miniport driver Elevation of Privilege Vulnerability",
-          "version": "",
-          "summary": "Updated an acknowledgement. This is an informational change only.",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-56172",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-56172",
-          "source": "Microsoft CVE",
-          "published": "2026-09-29T19:00:00+00:00"
-        },
-        {
-          "title": "CVE-2026-68880 Windows Win32k Elevation of Privilege Vulnerability",
-          "version": "",
-          "summary": "Updated an acknowledgement. This is an informational change only.",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-68880",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-68880",
-          "source": "Microsoft CVE",
-          "published": "2026-09-29T19:00:00+00:00"
-        },
-        {
-          "title": "CVE-2026-62688 Windows MIDI Service Module Elevation of Privileges Vulnerability",
-          "version": "",
-          "summary": "Updated an acknowledgement. This is an informational change only.",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62688",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-62688",
-          "source": "Microsoft CVE",
-          "published": "2026-09-29T19:00:00+00:00"
-        },
-        {
-          "title": "CVE-2026-62755 Windows DHCP Client Elevation of Privilege Vulnerability",
-          "version": "",
-          "summary": "Updated an acknowledgement. This is an informational change only.",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62755",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-62755",
-          "source": "Microsoft CVE",
-          "published": "2026-09-29T19:00:00+00:00"
-        },
-        {
-          "title": "CVE-2026-50375 DirectX Graphics Kernel Elevation of Privilege Vulnerability",
-          "version": "",
-          "summary": "Updated an acknowledgement. This is an informational change only.",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50375",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-50375",
-          "source": "Microsoft CVE",
-          "published": "2026-09-29T19:00:00+00:00"
-        },
-        {
           "title": "CVE-2026-69307 Windows USB Audio Class driver (usbaudio.sys) Elevation of Privilege Vulnerability",
           "version": "",
           "summary": "Updated an acknowledgement. This is an informational change only.",
@@ -90851,34 +90893,6 @@
           "cve": "CVE-2026-57095",
           "source": "Microsoft CVE",
           "published": "2026-09-29T19:00:00+00:00"
-        },
-        {
-          "title": "Chromium CVE-2026-91728: Integer overflow",
-          "version": "",
-          "summary": "Information published.",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-91728",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-91728",
-          "source": "Microsoft CVE",
-          "published": "2026-09-29T13:46:34+00:00"
-        },
-        {
-          "title": "Chromium CVE-2026-91745: Use after free",
-          "version": "",
-          "summary": "Information published.",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-91745",
-          "category": "security",
-          "vendor": "Microsoft",
-          "product": "Microsoft CVE",
-          "severity": "",
-          "cvss": "",
-          "cve": "CVE-2026-91745",
-          "source": "Microsoft CVE",
-          "published": "2026-09-29T13:46:17+00:00"
         },
         {
           "title": "[CRITICAL 9.5] CVE-2026-88771",
