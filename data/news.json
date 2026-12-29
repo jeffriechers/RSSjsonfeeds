@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-29T20:54:10.599323+00:00",
-  "article_count": 7417,
+  "generated": "2026-12-29T21:09:14.205066+00:00",
+  "article_count": 7416,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -4360,7 +4360,7 @@
     {
       "title": "Prerequisites for FSLogix - FSLogix",
       "version": "",
-      "summary": "Prerequisites Summarize this article for me In this article Important An upcoming change to Windows, included in the April 2026 Windows Server update, the default Kerberos encryption type is changing from RC4 to AES-SHA1.  ...rs upgrade to the latest version of FSLogix as quickly as their deployment processFSLogix provides hotfix releases that.",
+      "summary": "Prerequisites Summarize this article for me In this article Important An upcoming change to Windows, included in the April 2026 Windows Server update, the default Kerberos encryption type is changing from RC4 to AES-SHA1. Note We recommend customers upgrade to the latest version of FSLogix as quickly as... FSLogix provides hotfix releases that.",
       "url": "https://learn.microsoft.com/en-us/fslogix/overview-prerequisites",
       "category": "releases",
       "vendor": "Microsoft",
@@ -5000,20 +5000,6 @@
       "cve": "",
       "source": "Citrix DaaS Local",
       "published": "2025-12-30T21:00:00+00:00"
-    },
-    {
-      "title": "New - Citrix Virtual Delivery Agent for macOS 2511",
-      "version": "",
-      "summary": "New downloads are available for Citrix DaaS Local",
-      "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/mac-vda-2511.html",
-      "category": "releases",
-      "vendor": "Citrix",
-      "product": "Citrix DaaS",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Citrix DaaS Local",
-      "published": "2025-12-29T21:00:00+00:00"
     }
   ],
   "release_activity": [
@@ -5027,7 +5013,7 @@
     },
     {
       "product": "Citrix DaaS",
-      "count": 58
+      "count": 57
     },
     {
       "product": "UniconOS",
@@ -102032,7 +102018,7 @@
         {
           "title": "Prerequisites for FSLogix - FSLogix",
           "version": "",
-          "summary": "Prerequisites Summarize this article for me In this article Important An upcoming change to Windows, included in the April 2026 Windows Server update, the default Kerberos encryption type is changing from RC4 to AES-SHA1.  ...rs upgrade to the latest version of FSLogix as quickly as their deployment processFSLogix provides hotfix releases that.",
+          "summary": "Prerequisites Summarize this article for me In this article Important An upcoming change to Windows, included in the April 2026 Windows Server update, the default Kerberos encryption type is changing from RC4 to AES-SHA1. Note We recommend customers upgrade to the latest version of FSLogix as quickly as... FSLogix provides hotfix releases that.",
           "url": "https://learn.microsoft.com/en-us/fslogix/overview-prerequisites",
           "category": "releases",
           "vendor": "Microsoft",
@@ -102672,20 +102658,6 @@
           "cve": "",
           "source": "Citrix DaaS Local",
           "published": "2025-12-30T21:00:00+00:00"
-        },
-        {
-          "title": "New - Citrix Virtual Delivery Agent for macOS 2511",
-          "version": "",
-          "summary": "New downloads are available for Citrix DaaS Local",
-          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/mac-vda-2511.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Citrix DaaS",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix DaaS Local",
-          "published": "2025-12-29T21:00:00+00:00"
         }
       ]
     },
