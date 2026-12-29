@@ -1,8 +1,22 @@
 {
-  "generated": "2026-12-29T08:09:11.067105+00:00",
-  "article_count": 7416,
+  "generated": "2026-12-29T08:24:08.644669+00:00",
+  "article_count": 7417,
   "days_to_keep": 365,
   "latest_releases": [
+    {
+      "title": "New - Session Recording Agent for Endpoint Devices 2701",
+      "version": "",
+      "summary": "New downloads are available for Citrix DaaS Local",
+      "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/session-recording-agent-for-endpoint-devices-2701.html",
+      "category": "releases",
+      "vendor": "Citrix",
+      "product": "Citrix DaaS",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Citrix DaaS Local",
+      "published": "2026-12-28T21:00:00+00:00"
+    },
     {
       "title": "New - Citrix Probe Agent 2611",
       "version": "",
@@ -5097,7 +5111,7 @@
     },
     {
       "product": "Citrix DaaS",
-      "count": 62
+      "count": 63
     },
     {
       "product": "UniconOS",
@@ -97661,6 +97675,20 @@
     "releases": {
       "title": "Product Releases & Updates",
       "items": [
+        {
+          "title": "New - Session Recording Agent for Endpoint Devices 2701",
+          "version": "",
+          "summary": "New downloads are available for Citrix DaaS Local",
+          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/session-recording-agent-for-endpoint-devices-2701.html",
+          "category": "releases",
+          "vendor": "Citrix",
+          "product": "Citrix DaaS",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Citrix DaaS Local",
+          "published": "2026-12-28T21:00:00+00:00"
+        },
         {
           "title": "New - Citrix Probe Agent 2611",
           "version": "",
