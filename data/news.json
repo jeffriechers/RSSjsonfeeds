@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T15:54:11.982652+00:00",
+  "generated": "2026-12-29T16:09:07.054949+00:00",
   "article_count": 7411,
   "days_to_keep": 365,
   "latest_releases": [
@@ -105565,7 +105565,7 @@
         {
           "title": "[Launched] Generally Available: IPv6 support for Application Gateway WAF",
           "version": "",
-          "summary": "Pv6 support for Azure Application Gateway Web Application Firewall (WAF) is now generally available. WAF inspects and enforces policy on IPv6 traffic in dual-stack Application Gateway v2 deployments, so you can adopt IPv6 with the same protection you use",
+          "summary": "IPv6 support for Azure Application Gateway Web Application Firewall (WAF) is now generally available. WAF inspects and enforces policy on IPv6 traffic in dual-stack Application Gateway v2 deployments, so you can adopt IPv6 with the same protection you use",
           "url": "https://azure.microsoft.com/updates?id=573861",
           "category": "cloud",
           "vendor": "Microsoft",
