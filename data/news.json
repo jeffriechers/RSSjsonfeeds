@@ -1,8 +1,22 @@
 {
-  "generated": "2026-12-30T15:24:11.058041+00:00",
-  "article_count": 8361,
+  "generated": "2026-12-30T15:39:08.170894+00:00",
+  "article_count": 8362,
   "days_to_keep": 365,
   "latest_releases": [
+    {
+      "title": "7zip",
+      "version": "26.7.0",
+      "summary": "7-Zip is a file archiver with a high compression ratio.",
+      "url": "https://community.chocolatey.org/packages/7zip/26.7.0",
+      "category": "releases",
+      "vendor": "Chocolatey",
+      "product": "7zip",
+      "severity": "",
+      "cvss": "",
+      "cve": "",
+      "source": "Chocolatey Packages",
+      "published": "2026-12-30T17:09:59+00:00"
+    },
     {
       "title": "New - Session Recording Agent for Endpoint Devices 2701",
       "version": "",
@@ -5686,6 +5700,10 @@
     {
       "product": "GoogleChrome",
       "count": 2
+    },
+    {
+      "product": "7zip",
+      "count": 1
     },
     {
       "product": "winscp",
@@ -105823,6 +105841,20 @@
     "releases": {
       "title": "Product Releases & Updates",
       "items": [
+        {
+          "title": "7zip",
+          "version": "26.7.0",
+          "summary": "7-Zip is a file archiver with a high compression ratio.",
+          "url": "https://community.chocolatey.org/packages/7zip/26.7.0",
+          "category": "releases",
+          "vendor": "Chocolatey",
+          "product": "7zip",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Chocolatey Packages",
+          "published": "2026-12-30T17:09:59+00:00"
+        },
         {
           "title": "New - Session Recording Agent for Endpoint Devices 2701",
           "version": "",
