@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-30T20:54:10.767944+00:00",
-  "article_count": 8362,
+  "generated": "2026-12-30T21:09:14.075551+00:00",
+  "article_count": 8361,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -5616,20 +5616,6 @@
       "cve": "",
       "source": "Citrix PVS",
       "published": "2026-01-06T10:00:00+00:00"
-    },
-    {
-      "title": "New - Citrix Probe Agent 2511",
-      "version": "",
-      "summary": "New downloads are available for Citrix DaaS Local",
-      "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/app-probe-agent-2511.html",
-      "category": "releases",
-      "vendor": "Citrix",
-      "product": "Citrix DaaS",
-      "severity": "",
-      "cvss": "",
-      "cve": "",
-      "source": "Citrix DaaS Local",
-      "published": "2025-12-30T21:00:00+00:00"
     }
   ],
   "release_activity": [
@@ -5643,7 +5629,7 @@
     },
     {
       "product": "Citrix DaaS",
-      "count": 58
+      "count": 57
     },
     {
       "product": "UniconOS",
@@ -111454,20 +111440,6 @@
           "cve": "",
           "source": "Citrix PVS",
           "published": "2026-01-06T10:00:00+00:00"
-        },
-        {
-          "title": "New - Citrix Probe Agent 2511",
-          "version": "",
-          "summary": "New downloads are available for Citrix DaaS Local",
-          "url": "http://www.citrix.com/downloads/citrix-virtual-apps-and-desktops/components/app-probe-agent-2511.html",
-          "category": "releases",
-          "vendor": "Citrix",
-          "product": "Citrix DaaS",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix DaaS Local",
-          "published": "2025-12-30T21:00:00+00:00"
         }
       ]
     },
