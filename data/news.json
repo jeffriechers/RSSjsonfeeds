@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-30T22:24:09.917352+00:00",
-  "article_count": 8361,
+  "generated": "2026-12-30T22:39:11.913986+00:00",
+  "article_count": 8363,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -5708,6 +5708,34 @@
     "security": {
       "title": "Security Advisories",
       "items": [
+        {
+          "title": "CVE-2026-142746 Windows Universal Plug and Play (UPnP) Device Host Information Disclosure Vulnerability",
+          "version": "",
+          "summary": "Updated an acknowledgement. This is an informational change only.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142746",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2026-142746",
+          "source": "Microsoft CVE",
+          "published": "2026-12-30T21:00:00+00:00"
+        },
+        {
+          "title": "CVE-2026-145337 Remote Desktop Client Spoofing Vulnerability",
+          "version": "",
+          "summary": "Added FAQ information. This is an informational change only.",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145337",
+          "category": "security",
+          "vendor": "Microsoft",
+          "product": "Microsoft CVE",
+          "severity": "",
+          "cvss": "",
+          "cve": "CVE-2026-145337",
+          "source": "Microsoft CVE",
+          "published": "2026-12-30T21:00:00+00:00"
+        },
         {
           "title": "CVE-2018-8256 Microsoft PowerShell Remote Code Execution Vulnerability",
           "version": "",
