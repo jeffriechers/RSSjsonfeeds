@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-30T09:39:07.785614+00:00",
-  "article_count": 7416,
+  "generated": "2026-12-30T09:54:10.695986+00:00",
+  "article_count": 7417,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -105749,6 +105749,20 @@
     "blogs": {
       "title": "Product Blogs & Vendor News",
       "items": [
+        {
+          "title": "Proxmox extends 24/7 support to Standard plans",
+          "version": "",
+          "summary": "",
+          "url": "https://www.proxmox.com/en/about/company-details/press-releases/proxmox-extends-24-7-support",
+          "category": "blogs",
+          "vendor": "Proxmox",
+          "product": "Proxmox",
+          "severity": "",
+          "cvss": "",
+          "cve": "",
+          "source": "Proxmox Press Releases",
+          "published": "2026-12-30T14:28:50+00:00"
+        },
         {
           "title": "NetScaler WAF Signatures Update v192",
           "version": "",
