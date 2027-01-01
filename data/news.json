@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-31T23:54:07.304933+00:00",
-  "article_count": 8363,
+  "generated": "2027-01-01T00:09:08.407223+00:00",
+  "article_count": 8362,
   "days_to_keep": 365,
   "latest_releases": [
     {
@@ -119523,20 +119523,6 @@
           "cve": "",
           "source": "Citrix Cloud What's New",
           "published": "2026-04-01T00:00:00+00:00"
-        },
-        {
-          "title": "SAML using Entra ID for Guest and B2B identities",
-          "version": "",
-          "summary": "Citrix Cloud now supports store authentication for guest and B2B user identities using Entra ID as a SAML provider. For more information, see SAML using Entra ID for Guest and B2B identities for store authentication .",
-          "url": "https://docs.citrix.com/us/en/citrix-cloud/citrix-cloud-overview/whats-new.html#january-2026",
-          "category": "cloud",
-          "vendor": "Citrix",
-          "product": "Citrix Cloud",
-          "severity": "",
-          "cvss": "",
-          "cve": "",
-          "source": "Citrix Cloud What's New",
-          "published": "2026-01-01T00:00:00+00:00"
         }
       ]
     },
